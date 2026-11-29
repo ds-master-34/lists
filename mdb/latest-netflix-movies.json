@@ -1557,6 +1557,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1517868",
+    "tmdbId": 1517868,
+    "imdbId": "tt37675037",
+    "type": "movie",
+    "title": "Maddie's Secret",
+    "overview": "A plucky dishwasher leaps to viral superstardom at a trendy food content creation company. While her life seems picturesque — complete with an adoring husband, ride-or-die best friend and a cupboard full of woman-owned ethically-sourced chili crisp to boot — mounting professional pressures threaten to reawaken a hidden secret from her troubled past.",
+    "year": "2026",
+    "rating": 5.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/39RIvioR4KJWMnzjjZGUWOoQxzv.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5gAkimGDnvnBnFrqCZQt2Zdtd6y.png",
+    "certificate": "NR",
+    "runTimeMinutes": 100,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1397385",
     "tmdbId": 1397385,
     "imdbId": "tt34888871",
@@ -1954,6 +1975,28 @@
       "CO"
     ],
     "originalLanguage": "es"
+  },
+  {
+    "id": "1316427",
+    "tmdbId": 1316427,
+    "imdbId": "tt35512499",
+    "type": "movie",
+    "title": "7 Dogs",
+    "overview": "Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.",
+    "year": "2026",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7cHPvy3aF1mDMX1zqmZRt8YE7Vr.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vUP2j5czwucOwalv0iSlJsUoHit.png",
+    "certificate": "R",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "EG",
+      "SA"
+    ],
+    "originalLanguage": "ar"
   },
   {
     "id": "1636593",
@@ -4163,49 +4206,6 @@
     "secondaryGenre": "Comedy",
     "originCountries": [
       "ZA"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1576166",
-    "tmdbId": 1576166,
-    "imdbId": "tt38884553",
-    "type": "movie",
-    "title": "I Wish You Had Told Me",
-    "overview": "When a young missionary uncovers his late father's long-held secret, he travels from the Philippines to Spain in search of his dad's forbidden love.",
-    "year": "2025",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/AgcxVitzCNFA9DSGaw2oR8O0TVC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vexA4DDCcs4Wi26IaUEEK9bU8z.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ccJLNyKLXyAcq0FxPhbrZB9P8W3.png",
-    "certificate": "15",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "PH",
-      "ES"
-    ],
-    "originalLanguage": "tl"
-  },
-  {
-    "id": "1593419",
-    "tmdbId": 1593419,
-    "imdbId": "tt39115217",
-    "type": "movie",
-    "title": "The Making of Jay Kelly",
-    "overview": "From the immersive opening shot to the emotional final line, go behind the scenes with director Noah Baumbach, George Clooney, Adam Sandler and more.",
-    "year": "2025",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/wdYWaCYcTmyAgTN2AHCrjYPi0cp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tgjK8Uk6N8TzwjpkKAx1jcyrdit.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rEf6oOwn6RDGG5wl1xzVzDIzGa1.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }
