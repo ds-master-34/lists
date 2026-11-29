@@ -1,5 +1,26 @@
 [
   {
+    "id": "300523",
+    "tmdbId": 300523,
+    "imdbId": "tt38336631",
+    "type": "tv",
+    "title": "The Blue Road",
+    "overview": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
+    "year": "2026",
+    "rating": 7.96,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jjVu38OY11pNEHQrFNWp2kH6TX5.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "308007",
     "tmdbId": 308007,
     "imdbId": "tt36786185",
@@ -5838,6 +5859,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "270973",
+    "tmdbId": 270973,
+    "imdbId": "tt33350486",
+    "type": "tv",
+    "title": "Aaron Rodgers: Enigma",
+    "overview": "Follow NFL quarterback Aaron Rodgers as he rebounds from an Achilles injury in this sports series chronicling the defining moments of his life and career.",
+    "year": "2024",
+    "rating": 6.875,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zeJSoA63LjtdJJYLrhC2rwuCg5d.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hgML68Iji8YT5MynaI5yHhF2NI8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sUXWNyMJwuCaAgkj5NqLeVlkQBo.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 66,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "225467",
     "tmdbId": 225467,
     "imdbId": "tt27787158",
@@ -6277,47 +6319,5 @@
       "GB"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "251941",
-    "tmdbId": 251941,
-    "imdbId": "tt21433690",
-    "type": "tv",
-    "title": "St. Denis Medical",
-    "overview": "An eclectic group of underfunded yet dedicated doctors and nurses navigates caring for patients — and each other — while keeping it all together at an Oregon hospital.",
-    "year": "2024",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iwnF4lZKBdHoCICtdIcXQdbuc2f.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dtACf4sRA640q4l6oLyfMy75Viy.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/n4NK2M3mvQfMjIYeTv67liQg6ZQ.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 22,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "230448",
-    "tmdbId": 230448,
-    "imdbId": "tt27539317",
-    "type": "tv",
-    "title": "Mr. Plankton",
-    "overview": "A man plagued by misfortune and his ex, the unluckiest bride-to-be, are forced to accompany one another on the final journey of his life.",
-    "year": "2024",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ugWl7rqoJsJSOC410tzctQf2cYN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7LmwKWqnd0sYLQvz0VvjdW5J8sN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/iFparapxy2524J5wLlmrv7IXsbW.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 77,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
   }
 ]
