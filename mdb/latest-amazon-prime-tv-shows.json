@@ -2429,6 +2429,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "226259",
+    "tmdbId": 226259,
+    "imdbId": "tt27589772",
+    "type": "tv",
+    "title": "Blue Ridge: The Series",
+    "overview": "Former Green Beret, Justin Wise, leaves his dangerous life to be near his ex-wife and young daughter. As sheriff of a small, sleepy town cut out of the Blue Ridge Mountains, his quiet life is soon disrupted as he tries to keep the mountain community safe from violence and corruption.",
+    "year": "2024",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9Q5rWbRdBAKRNLm9uMmyInL4fSH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wWNbKtHwiqPYV0iu8hzmz29CZHP.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4zM7lBCa8b7VIRg4IMgomya2290.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "197460",
     "tmdbId": 197460,
     "imdbId": "tt19520308",
@@ -4194,26 +4215,5 @@
       "CN"
     ],
     "originalLanguage": "zh"
-  },
-  {
-    "id": "215229",
-    "tmdbId": 215229,
-    "imdbId": "tt23826450",
-    "type": "tv",
-    "title": "Forest of the Missing",
-    "overview": "Near the Franco-German border, in the heart of the Black Forest and the binational military base; 12 bodies are found in a mass grave. All the victims are men, both French and German.",
-    "year": "2022",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jabfaK4MIOLWIi2Uwqp5XNnfyU4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7RyoFunDebsPC2mipGeaGhUUMDy.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 55,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "BE"
-    ],
-    "originalLanguage": "fr"
   }
 ]
