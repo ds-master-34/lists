@@ -1,5 +1,27 @@
 [
   {
+    "id": "1153576",
+    "tmdbId": 1153576,
+    "imdbId": "tt27419420",
+    "type": "movie",
+    "title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "year": "2026",
+    "rating": 6.424,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US",
+      "JP"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1458300",
     "tmdbId": 1458300,
     "imdbId": "tt36413910",
@@ -36,6 +58,27 @@
     "runTimeMinutes": 105,
     "primaryGenre": "Romance",
     "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1280115",
+    "tmdbId": 1280115,
+    "imdbId": "tt32213169",
+    "type": "movie",
+    "title": "Way of the Warrior Kid",
+    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+    "year": "2026",
+    "rating": 7.996,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mCfaqYhkDzWKqijmIGWFwtSyllY.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 107,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
@@ -295,6 +338,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1401433",
+    "tmdbId": 1401433,
+    "imdbId": "tt29870331",
+    "type": "movie",
+    "title": "Appofeniacs",
+    "overview": "When Duke goes on a frenzy of reckless deepfake creations, his callous disregard of consequences shows how, with a few clicks of an app on a phone, anyone can create a deceiving video of an unsuspecting victim and ruin their life… or end it.",
+    "year": "2026",
+    "rating": 5.75,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6uKZM73i8HnR3wmrGWzxHtjmvYb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1SlHgHdWLvGowW91Uy4tfWfrbFf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xVWVNt8jM4uIQxfq15nM0oztVMC.png",
+    "certificate": "R",
+    "runTimeMinutes": 91,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Thriller",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1599668",
     "tmdbId": 1599668,
     "imdbId": "tt20564678",
@@ -312,6 +376,27 @@
     "secondaryGenre": "",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1654086",
+    "tmdbId": 1654086,
+    "imdbId": "tt42643242",
+    "type": "movie",
+    "title": "The Influencer Project",
+    "overview": "Influencer Chiara King travels to Copenhagen with a documentary crew promising an unfiltered look behind the glamorous business of online fame. But as the cameras and her devoted fans follow her every move, someone else is watching too. When an obsessive stalker begins closing in, the documentary mutates into something far more terrifying, blurring the line between content and evidence, follower and predator, fact and fiction.",
+    "year": "2026",
+    "rating": 5.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3yolfJrhMf8XvfKVlBB6Zetn2wS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/q4WeLp7kmLAvHYpzQXEzlZWJMsn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/suf6tOUW8vF4KtWb9to0rjWl9mz.png",
+    "certificate": "R",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "",
+    "originCountries": [
+      "DK"
     ],
     "originalLanguage": "en"
   },
