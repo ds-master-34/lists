@@ -148,6 +148,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "10510",
+    "tmdbId": 10510,
+    "imdbId": "tt0110527",
+    "type": "movie",
+    "title": "Miracle on 34th Street",
+    "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
+    "year": "1994",
+    "rating": 6.762,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6GO3dbrLjWlijQiwEMGzsRVMg6L.png",
+    "certificate": "PG",
+    "runTimeMinutes": 114,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "8871",
     "tmdbId": 8871,
     "imdbId": "tt0170016",
@@ -232,6 +253,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "5255",
+    "tmdbId": 5255,
+    "imdbId": "tt0338348",
+    "type": "movie",
+    "title": "The Polar Express",
+    "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+    "year": "2004",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bRwL50GcGVhEQ7EAOgdlfuOAemq.png",
+    "certificate": "G",
+    "runTimeMinutes": 100,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1585",
     "tmdbId": 1585,
     "imdbId": "tt0038650",
@@ -247,27 +289,6 @@
     "runTimeMinutes": 131,
     "primaryGenre": "Drama",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1465063",
-    "tmdbId": 1465063,
-    "imdbId": "tt36583977",
-    "type": "movie",
-    "title": "Forgotten Island",
-    "overview": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
-    "year": "2026",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/barJMlk3d6jiiMy3AbqjhBPH0Yw.png",
-    "certificate": "U",
-    "runTimeMinutes": 109,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -337,6 +358,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "940009",
+    "tmdbId": 940009,
+    "imdbId": "tt18270542",
+    "type": "movie",
+    "title": "Ray Gunn",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "year": "2026",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yzDKOxdMbb7eioRYtuQKSnH1GKT.png",
+    "certificate": "PG",
+    "runTimeMinutes": 119,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1465063",
+    "tmdbId": 1465063,
+    "imdbId": "tt36583977",
+    "type": "movie",
+    "title": "Forgotten Island",
+    "overview": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/barJMlk3d6jiiMy3AbqjhBPH0Yw.png",
+    "certificate": "U",
+    "runTimeMinutes": 109,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1084244",
     "tmdbId": 1084244,
     "imdbId": "tt29355505",
@@ -394,27 +457,6 @@
     "runTimeMinutes": 132,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "5255",
-    "tmdbId": 5255,
-    "imdbId": "tt0338348",
-    "type": "movie",
-    "title": "The Polar Express",
-    "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-    "year": "2004",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bRwL50GcGVhEQ7EAOgdlfuOAemq.png",
-    "certificate": "G",
-    "runTimeMinutes": 100,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -568,27 +610,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "940009",
-    "tmdbId": 940009,
-    "imdbId": "tt18270542",
-    "type": "movie",
-    "title": "Ray Gunn",
-    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-    "year": "2026",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/yzDKOxdMbb7eioRYtuQKSnH1GKT.png",
-    "certificate": "PG",
-    "runTimeMinutes": 119,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Science Fiction",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1684294",
     "tmdbId": 1684294,
     "imdbId": "tt46666760",
@@ -604,6 +625,27 @@
     "runTimeMinutes": 85,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "803796",
+    "tmdbId": 803796,
+    "imdbId": "tt14205554",
+    "type": "movie",
+    "title": "KPop Demon Hunters",
+    "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+    "year": "2025",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mzHotrzOHHvGN4B8fyVQ55h7Z25.png",
+    "certificate": "U/A 7+",
+    "runTimeMinutes": 96,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Music",
     "originCountries": [
       "US"
     ],
@@ -646,6 +688,27 @@
     "runTimeMinutes": 108,
     "primaryGenre": "Adventure",
     "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1327819",
+    "tmdbId": 1327819,
+    "imdbId": "tt26443616",
+    "type": "movie",
+    "title": "Hoppers",
+    "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fl1x8jxKs38eFQyQndApSPX6Fux.png",
+    "certificate": "U/A 7+",
+    "runTimeMinutes": 104,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -757,6 +820,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "9021",
+    "tmdbId": 9021,
+    "imdbId": "tt0304669",
+    "type": "movie",
+    "title": "The Santa Clause 2",
+    "overview": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig.",
+    "year": "2002",
+    "rating": 6.005,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ycQyXPqcTOgBNVDCTBTHBqsAbOk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bGSBTyHXDUxEMtd4VuBqvZOpq45.png",
+    "certificate": "G",
+    "runTimeMinutes": 104,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "569094",
     "tmdbId": 569094,
     "imdbId": "tt9362722",
@@ -772,27 +856,6 @@
     "runTimeMinutes": 140,
     "primaryGenre": "Animation",
     "secondaryGenre": "Action",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1327819",
-    "tmdbId": 1327819,
-    "imdbId": "tt26443616",
-    "type": "movie",
-    "title": "Hoppers",
-    "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-    "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fl1x8jxKs38eFQyQndApSPX6Fux.png",
-    "certificate": "U/A 7+",
-    "runTimeMinutes": 104,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -1068,27 +1131,6 @@
     "runTimeMinutes": 81,
     "primaryGenre": "Family",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "11846",
-    "tmdbId": 11846,
-    "imdbId": "tt0101862",
-    "type": "movie",
-    "title": "Father of the Bride",
-    "overview": "George Banks is an ordinary, middle-class man whose 22 year-old daughter Annie has decided to marry a man from an upper-class family, but George can't think of what life would be like without his daughter. His wife tries to make him happy for Annie, but when the wedding takes place at their home and a foreign wedding planner takes over the ceremony, he becomes slightly insane.",
-    "year": "1991",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hWUUxtDEhbmii3vrcnPmP5eehPS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wgRG3Vrpcnahbu6KLvkJyPxHi0y.png",
-    "certificate": "PG",
-    "runTimeMinutes": 105,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -1746,6 +1788,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "809",
+    "tmdbId": 809,
+    "imdbId": "tt0298148",
+    "type": "movie",
+    "title": "Shrek 2",
+    "overview": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
+    "year": "2004",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3xIgLhQhqQOeRXbYIOi4rYkFulH.png",
+    "certificate": "PG",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "10588",
     "tmdbId": 10588,
     "imdbId": "tt0312528",
@@ -1805,6 +1868,28 @@
     "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1129104",
+    "tmdbId": 1129104,
+    "imdbId": "tt11662534",
+    "type": "movie",
+    "title": "Flavia",
+    "overview": "The adventures of 11-year-old Flavia de Luce, who is both an amateur detective and a master poisoner. When she discovers a dead body in her family’s decaying British manor house and her father is accused of the murder, Flavia launches her own investigation to uncover family secrets and bring the true murderer to justice.",
+    "year": "2026",
+    "rating": 5.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6t9nSqZpD1mlT9DLugyZNmC3SsQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tEA9enzRGfGm3oAgU1PgobJArzr.png",
+    "certificate": "PG",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US",
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -1872,6 +1957,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "11528",
+    "tmdbId": 11528,
+    "imdbId": "tt0108037",
+    "type": "movie",
+    "title": "The Sandlot",
+    "overview": "During a summer of friendship and adventure, one boy becomes a part of the gang, nine boys become a team and their leader becomes a legend by confronting the terrifying mystery beyond the right field wall.",
+    "year": "1993",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mT7EdprRuIvlgFNyFclMOjbmSF7.png",
+    "certificate": "PG",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "37135",
     "tmdbId": 37135,
     "imdbId": "tt0120855",
@@ -1908,6 +2014,48 @@
     "runTimeMinutes": 90,
     "primaryGenre": "Action",
     "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "11846",
+    "tmdbId": 11846,
+    "imdbId": "tt0101862",
+    "type": "movie",
+    "title": "Father of the Bride",
+    "overview": "George Banks is an ordinary, middle-class man whose 22 year-old daughter Annie has decided to marry a man from an upper-class family, but George can't think of what life would be like without his daughter. His wife tries to make him happy for Annie, but when the wedding takes place at their home and a foreign wedding planner takes over the ceremony, he becomes slightly insane.",
+    "year": "1991",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hWUUxtDEhbmii3vrcnPmP5eehPS.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wgRG3Vrpcnahbu6KLvkJyPxHi0y.png",
+    "certificate": "PG",
+    "runTimeMinutes": 105,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "929340",
+    "tmdbId": 929340,
+    "imdbId": "tt17220704",
+    "type": "movie",
+    "title": "A Christmas Story Christmas",
+    "overview": "Follows Ralphie, now adult, who returns to the house on Cleveland Street to give his kids a magical Christmas like the one he had as a child, reconnecting with childhood friends, and reconciling the passing of his Old Man.",
+    "year": "2022",
+    "rating": 6.304,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5QeoDiiIFY9VF87Rm79WpCFZbwf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/txIt41UgDBJsZ7W33bhXjdqUIv8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/txgpBsWqwGBpD1SeS7UdZ2jXXYd.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -2056,27 +2204,6 @@
     "runTimeMinutes": 69,
     "primaryGenre": "Family",
     "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "399174",
-    "tmdbId": 399174,
-    "imdbId": "tt5104604",
-    "type": "movie",
-    "title": "Isle of Dogs",
-    "overview": "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
-    "year": "2018",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/goMGTcitprGu7YD6VZS4lUUwzRA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3wjTSGzfxVqUlkdmXsXJ4g1CX4y.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 101,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -2293,6 +2420,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "399174",
+    "tmdbId": 399174,
+    "imdbId": "tt5104604",
+    "type": "movie",
+    "title": "Isle of Dogs",
+    "overview": "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
+    "year": "2018",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/goMGTcitprGu7YD6VZS4lUUwzRA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3wjTSGzfxVqUlkdmXsXJ4g1CX4y.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "502356",
     "tmdbId": 502356,
     "imdbId": "tt6718170",
@@ -2335,27 +2483,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "809",
-    "tmdbId": 809,
-    "imdbId": "tt0298148",
-    "type": "movie",
-    "title": "Shrek 2",
-    "overview": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
-    "year": "2004",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3xIgLhQhqQOeRXbYIOi4rYkFulH.png",
-    "certificate": "PG",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1151039",
     "tmdbId": 1151039,
     "imdbId": "tt28309594",
@@ -2371,6 +2498,27 @@
     "runTimeMinutes": 112,
     "primaryGenre": "Comedy",
     "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9487",
+    "tmdbId": 9487,
+    "imdbId": "tt0120623",
+    "type": "movie",
+    "title": "A Bug's Life",
+    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
+    "year": "1998",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
+    "certificate": "G",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -2482,6 +2630,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "175574",
+    "tmdbId": 175574,
+    "imdbId": "tt1621039",
+    "type": "movie",
+    "title": "Free Birds",
+    "overview": "Two turkeys from opposite sides of the tracks must put aside their differences and team up to travel back in time to change the course of history—and get turkey off the holiday menu for good.",
+    "year": "2013",
+    "rating": 5.908,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gnSU2wUBq2gTkBEkxY8C1d1fXAQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bYCYL5mVX4unStJy34wWuofVq2O.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kgHBNsvjL7pvoDh5yXjvwqKQjFc.png",
+    "certificate": "PG",
+    "runTimeMinutes": 91,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "802217",
     "tmdbId": 802217,
     "imdbId": "tt11540284",
@@ -2560,27 +2729,6 @@
     "runTimeMinutes": 99,
     "primaryGenre": "Adventure",
     "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "420817",
-    "tmdbId": 420817,
-    "imdbId": "tt6139732",
-    "type": "movie",
-    "title": "Aladdin",
-    "overview": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
-    "year": "2019",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1zxVrk9T2TZhWUfy8n00lOc2htB.png",
-    "certificate": "U",
-    "runTimeMinutes": 127,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
@@ -2667,28 +2815,6 @@
     "secondaryGenre": "Family",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1129104",
-    "tmdbId": 1129104,
-    "imdbId": "tt11662534",
-    "type": "movie",
-    "title": "Flavia",
-    "overview": "The adventures of 11-year-old Flavia de Luce, who is both an amateur detective and a master poisoner. When she discovers a dead body in her family’s decaying British manor house and her father is accused of the murder, Flavia launches her own investigation to uncover family secrets and bring the true murderer to justice.",
-    "year": "2026",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6t9nSqZpD1mlT9DLugyZNmC3SsQ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tEA9enzRGfGm3oAgU1PgobJArzr.png",
-    "certificate": "PG",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US",
-      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -2924,27 +3050,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "11528",
-    "tmdbId": 11528,
-    "imdbId": "tt0108037",
-    "type": "movie",
-    "title": "The Sandlot",
-    "overview": "During a summer of friendship and adventure, one boy becomes a part of the gang, nine boys become a team and their leader becomes a legend by confronting the terrifying mystery beyond the right field wall.",
-    "year": "1993",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mT7EdprRuIvlgFNyFclMOjbmSF7.png",
-    "certificate": "PG",
-    "runTimeMinutes": 101,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1022964",
     "tmdbId": 1022964,
     "imdbId": "tt21328106",
@@ -3065,6 +3170,27 @@
     "runTimeMinutes": 110,
     "primaryGenre": "Action",
     "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "420817",
+    "tmdbId": 420817,
+    "imdbId": "tt6139732",
+    "type": "movie",
+    "title": "Aladdin",
+    "overview": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
+    "year": "2019",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1zxVrk9T2TZhWUfy8n00lOc2htB.png",
+    "certificate": "U",
+    "runTimeMinutes": 127,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
@@ -3491,27 +3617,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "9487",
-    "tmdbId": 9487,
-    "imdbId": "tt0120623",
-    "type": "movie",
-    "title": "A Bug's Life",
-    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
-    "year": "1998",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
-    "certificate": "G",
-    "runTimeMinutes": 95,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "508943",
     "tmdbId": 508943,
     "imdbId": "tt12801262",
@@ -3758,6 +3863,27 @@
     "runTimeMinutes": 94,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "13187",
+    "tmdbId": 13187,
+    "imdbId": "tt0059026",
+    "type": "movie",
+    "title": "A Charlie Brown Christmas",
+    "overview": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas.",
+    "year": "1965",
+    "rating": 7.68,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
+    "certificate": "NR",
+    "runTimeMinutes": 25,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -4016,21 +4142,63 @@
     "originalLanguage": "en"
   },
   {
-    "id": "73723",
-    "tmdbId": 73723,
-    "imdbId": "tt1482459",
+    "id": "6844",
+    "tmdbId": 6844,
+    "imdbId": "tt0049833",
     "type": "movie",
-    "title": "The Lorax",
-    "overview": "A 12-year-old boy searches for the one thing that will enable him to win the affection of the girl of his dreams. To find it he must discover the story of the Lorax, the grumpy yet charming creature who fights to protect his world.",
-    "year": "2012",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/71FjlP0qZPc1iymcHf8u5vXfH50.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uDnH6pbssgi03d1BvHgI630UFF2.png",
+    "title": "The Ten Commandments",
+    "overview": "Escaping death, a Hebrew infant is raised in a royal household to become a prince. Upon discovery of his true heritage, Moses embarks on a personal quest to reclaim his destiny as the leader and liberator of the Hebrew people.",
+    "year": "1956",
+    "rating": 7.796,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3Ei59AR64x6dMZfWobPCkZjbqTL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3e3dVaVrla2GH6CWKbNRjTvk3s8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3mPnZMhHei1phhfnh5XKyhGxDsT.png",
+    "certificate": "G",
+    "runTimeMinutes": 220,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "History",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "330457",
+    "tmdbId": 330457,
+    "imdbId": "tt4520988",
+    "type": "movie",
+    "title": "Frozen II",
+    "overview": "Elsa, Anna, Kristoff and Olaf head far into the forest to learn the truth about an ancient mystery of their kingdom.",
+    "year": "2019",
+    "rating": 7.217,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AoSZyb37ljMAxw0RdeQEBHKtgcc.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uVLjCFRS4cv1mFijWkzeKeI16DL.png",
     "certificate": "PG",
-    "runTimeMinutes": 86,
+    "runTimeMinutes": 103,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "976573",
+    "tmdbId": 976573,
+    "imdbId": "tt15789038",
+    "type": "movie",
+    "title": "Elemental",
+    "overview": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy will discover something elemental: how much they have in common.",
+    "year": "2023",
+    "rating": 7.581,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aYT1V9U0LjgCosicUA3oLnFF53x.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
     "primaryGenre": "Animation",
-    "secondaryGenre": "Family",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
