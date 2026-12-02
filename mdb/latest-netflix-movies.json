@@ -1,5 +1,26 @@
 [
   {
+    "id": "1480665",
+    "tmdbId": 1480665,
+    "imdbId": "tt37267166",
+    "type": "movie",
+    "title": "The Hunchback, Soul of Paris",
+    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+    "year": "2026",
+    "rating": 6.531,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hYC6e1iagZeagj67E1cWGpvRpz2.png",
+    "certificate": "R",
+    "runTimeMinutes": 106,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "FR"
+    ],
+    "originalLanguage": "fr"
+  },
+  {
     "id": "1802703",
     "tmdbId": 1802703,
     "imdbId": "tt47597255",
@@ -1998,6 +2019,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1318413",
+    "tmdbId": 1318413,
+    "imdbId": "tt32547691",
+    "type": "movie",
+    "title": "Pressure",
+    "overview": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Thriller",
+    "secondaryGenre": "History",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1580803",
     "tmdbId": 1580803,
     "imdbId": "tt37762750",
@@ -2836,6 +2878,27 @@
     "runTimeMinutes": 75,
     "primaryGenre": "Documentary",
     "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1226863",
+    "tmdbId": 1226863,
+    "imdbId": "tt28650488",
+    "type": "movie",
+    "title": "The Super Mario Galaxy Movie",
+    "overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+    "year": "2026",
+    "rating": 8.162,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pwZhO2AYoZfq9pwxahTTSuxbVhn.png",
+    "certificate": "PG",
+    "runTimeMinutes": 98,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -4145,68 +4208,5 @@
       "GB"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "1435092",
-    "tmdbId": 1435092,
-    "imdbId": "tt35766629",
-    "type": "movie",
-    "title": "Goodbye June",
-    "overview": "Four siblings' lives change drastically when their ailing mother takes a turn for the worse over the holiday season.",
-    "year": "2025",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9MJifKtwH3hSDPSqguyvFfgdmtA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/atTZkd7Y6FS7Nht7lShnf5ClEWx.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 116,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1580353",
-    "tmdbId": 1580353,
-    "imdbId": "tt38938597",
-    "type": "movie",
-    "title": "The Fakenapping",
-    "overview": "Failed entrepreneur and struggling dad Sattam finds himself tangled in a madcap scheme when he decides to repay his debts — by kidnapping his own father.",
-    "year": "2025",
-    "rating": 4.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/oByEpwQEU0gtSzVO8nVTyu8fmjm.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/eEDdB6oNp1be8U5HuyrXl8uLOR7.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 85,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "SA"
-    ],
-    "originalLanguage": "ar"
-  },
-  {
-    "id": "1196207",
-    "tmdbId": 1196207,
-    "imdbId": "tt38895441",
-    "type": "movie",
-    "title": "The Night My Dad Saved Christmas 2",
-    "overview": "When Santa vanishes during a chaotic Christmas, a quirky actor tries to replace him. A father, his teen son and special friends must rescue Santa to save Christmas.",
-    "year": "2025",
-    "rating": 4.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/n1YtLc6viVt93gOdU8SX7mnq22y.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/X5N8GliuEHrKBydQnKcztqT7AV.jpg",
-    "logoUrl": null,
-    "certificate": "10",
-    "runTimeMinutes": 93,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "ES"
-    ],
-    "originalLanguage": "es"
   }
 ]
