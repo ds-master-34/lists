@@ -820,27 +820,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "157950",
-    "tmdbId": 157950,
-    "imdbId": "tt18258908",
-    "type": "tv",
-    "title": "NCIS: Sydney",
-    "overview": "The brilliant and eclectic team of U.S. NCIS Agents and the Australian Federal Police (AFP) are grafted into a multi-national taskforce to keep naval crimes in check in the most contested patch of ocean on the planet.",
-    "year": "2023",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9HumTe8VKGfH6PSgfRxoDEPYzDK.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cNXgTF1xNDGfO0OB9KefEk6zOMt.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "AU"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "157732",
     "tmdbId": 157732,
     "imdbId": "tt15399640",
@@ -2076,6 +2055,27 @@
     "runTimeMinutes": 40,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "342451",
+    "tmdbId": 342451,
+    "imdbId": "tt4093826",
+    "type": "tv",
+    "title": "Twin Peaks (2017)",
+    "overview": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
+    "year": "2017",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yN14QZxPZIlIGKj444FzGhmCiZz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tOpF7nsmzn9FQ7ZSyUZaeKoAEXw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gAA3nI3yN4os3Z3GbrJxy9KQwOF.svg",
+    "certificate": "",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
     "originCountries": [
       "US"
     ],
