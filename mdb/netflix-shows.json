@@ -1,5 +1,26 @@
 [
   {
+    "id": "340615",
+    "tmdbId": 340615,
+    "imdbId": "tt33004920",
+    "type": "tv",
+    "title": "The Trials of Karen Read",
+    "overview": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
+    "year": "2026",
+    "rating": 5.667,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yHXSFo0IIJh75JMFNoZwCwIHrIK.png",
+    "certificate": "NC16",
+    "runTimeMinutes": 51,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Documentary",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "300523",
     "tmdbId": 300523,
     "imdbId": "tt38336631",
@@ -6298,26 +6319,5 @@
       "IT"
     ],
     "originalLanguage": "it"
-  },
-  {
-    "id": "247034",
-    "tmdbId": 247034,
-    "imdbId": "tt31490551",
-    "type": "tv",
-    "title": "The Listeners",
-    "overview": "An English teacher begins to hear a low humming sound that no one else around her can hear.",
-    "year": "2024",
-    "rating": 5.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5rpHENE6dIigVWy0TDpXTgLtIEp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iVra0pGeGH2DyNIMPdbLujHKguA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uXRkuExh89rVvWZ0kipFWD29L31.png",
-    "certificate": "15",
-    "runTimeMinutes": 56,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   }
 ]
