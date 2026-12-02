@@ -610,27 +610,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1684294",
-    "tmdbId": 1684294,
-    "imdbId": "tt46666760",
-    "type": "movie",
-    "title": "Three Generations, One Christmas",
-    "overview": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank—a legendary song-and-dance man—prepares to sell the family’s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving — and how faith, family, and home can quietly lead us back to where we belong.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/z7q3dah78by61ufMSaF0tqlZqUq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4SaOeGPnXblIq22xVMnf9KXDr5v.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 85,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "803796",
     "tmdbId": 803796,
     "imdbId": "tt14205554",
@@ -757,21 +736,21 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1665375",
-    "tmdbId": 1665375,
-    "imdbId": "tt41054296",
+    "id": "324857",
+    "tmdbId": 324857,
+    "imdbId": "tt4633694",
     "type": "movie",
-    "title": "Christmas at Moose Lake",
-    "overview": "",
-    "year": "2026",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uFjFmStwWjMj4YEorQB5L8ZHDJA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gnS065uDJjHxFRc71bBkViiChCU.jpg",
-    "logoUrl": null,
-    "certificate": "G",
-    "runTimeMinutes": 0,
-    "primaryGenre": "Romance",
-    "secondaryGenre": "Comedy",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+    "year": "2018",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xrM5rEtoW0Hd0QXmy5b4WBGZuHd.png",
+    "certificate": "U",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action",
     "originCountries": [
       "US"
     ],
@@ -898,27 +877,6 @@
     "runTimeMinutes": 104,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "324857",
-    "tmdbId": 324857,
-    "imdbId": "tt4633694",
-    "type": "movie",
-    "title": "Spider-Man: Into the Spider-Verse",
-    "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
-    "year": "2018",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/xrM5rEtoW0Hd0QXmy5b4WBGZuHd.png",
-    "certificate": "U",
-    "runTimeMinutes": 117,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action",
     "originCountries": [
       "US"
     ],
@@ -1200,6 +1158,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1684294",
+    "tmdbId": 1684294,
+    "imdbId": "tt46666760",
+    "type": "movie",
+    "title": "Three Generations, One Christmas",
+    "overview": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank—a legendary song-and-dance man—prepares to sell the family’s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving — and how faith, family, and home can quietly lead us back to where we belong.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z7q3dah78by61ufMSaF0tqlZqUq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4SaOeGPnXblIq22xVMnf9KXDr5v.jpg",
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 85,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "920",
     "tmdbId": 920,
     "imdbId": "tt0317219",
@@ -1467,6 +1446,27 @@
     "runTimeMinutes": 109,
     "primaryGenre": "Animation",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "839033",
+    "tmdbId": 839033,
+    "imdbId": "tt14824600",
+    "type": "movie",
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
+    "year": "2024",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dP5SyBPleX9ieesbHPy2oeZMRZY.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 134,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
@@ -1809,27 +1809,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "10588",
-    "tmdbId": 10588,
-    "imdbId": "tt0312528",
-    "type": "movie",
-    "title": "The Cat in the Hat",
-    "overview": "During a rainy day, and while their mother is out, Conrad and Sally, and their pet fish, are visited by the mischievous Cat in the Hat. Fun soon turns to mayhem, and the siblings must figure out how to rid themselves of the maniacal Cat.",
-    "year": "2003",
-    "rating": 4.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ihOd5W6qOgrBSLj0uDTnGs8k1aa.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gN7otp6ZA6762W3QB2ScWJYJI6i.png",
-    "certificate": "PG",
-    "runTimeMinutes": 82,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "11007",
     "tmdbId": 11007,
     "imdbId": "tt0349205",
@@ -1993,6 +1972,27 @@
     "runTimeMinutes": 88,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "10386",
+    "tmdbId": 10386,
+    "imdbId": "tt0129167",
+    "type": "movie",
+    "title": "The Iron Giant",
+    "overview": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices.",
+    "year": "1999",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aRDVgsUm92eSqq0ANujZFo7hkvr.png",
+    "certificate": "PG",
+    "runTimeMinutes": 86,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -2168,6 +2168,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1665375",
+    "tmdbId": 1665375,
+    "imdbId": "tt41054296",
+    "type": "movie",
+    "title": "Christmas at Moose Lake",
+    "overview": "",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uFjFmStwWjMj4YEorQB5L8ZHDJA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gnS065uDJjHxFRc71bBkViiChCU.jpg",
+    "logoUrl": null,
+    "certificate": "G",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "12155",
     "tmdbId": 12155,
     "imdbId": "tt1014759",
@@ -2225,6 +2246,27 @@
     "runTimeMinutes": 127,
     "primaryGenre": "Action",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "10588",
+    "tmdbId": 10588,
+    "imdbId": "tt0312528",
+    "type": "movie",
+    "title": "The Cat in the Hat",
+    "overview": "During a rainy day, and while their mother is out, Conrad and Sally, and their pet fish, are visited by the mischievous Cat in the Hat. Fun soon turns to mayhem, and the siblings must figure out how to rid themselves of the maniacal Cat.",
+    "year": "2003",
+    "rating": 4.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ihOd5W6qOgrBSLj0uDTnGs8k1aa.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gN7otp6ZA6762W3QB2ScWJYJI6i.png",
+    "certificate": "PG",
+    "runTimeMinutes": 82,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -2483,6 +2525,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "9016",
+    "tmdbId": 9016,
+    "imdbId": "tt0133240",
+    "type": "movie",
+    "title": "Treasure Planet",
+    "overview": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure.",
+    "year": "2002",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gq5U32W6ohl1j3hhwzDzOwIMz6K.png",
+    "certificate": "PG",
+    "runTimeMinutes": 96,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1151039",
     "tmdbId": 1151039,
     "imdbId": "tt28309594",
@@ -2561,27 +2624,6 @@
     "runTimeMinutes": 110,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "10386",
-    "tmdbId": 10386,
-    "imdbId": "tt0129167",
-    "type": "movie",
-    "title": "The Iron Giant",
-    "overview": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices.",
-    "year": "1999",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/aRDVgsUm92eSqq0ANujZFo7hkvr.png",
-    "certificate": "PG",
-    "runTimeMinutes": 86,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -2756,27 +2798,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "9016",
-    "tmdbId": 9016,
-    "imdbId": "tt0133240",
-    "type": "movie",
-    "title": "Treasure Planet",
-    "overview": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure.",
-    "year": "2002",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gq5U32W6ohl1j3hhwzDzOwIMz6K.png",
-    "certificate": "PG",
-    "runTimeMinutes": 96,
-    "primaryGenre": "Science Fiction",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "433",
     "tmdbId": 433,
     "imdbId": "tt0058331",
@@ -2945,6 +2966,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "939243",
+    "tmdbId": 939243,
+    "imdbId": "tt18259086",
+    "type": "movie",
+    "title": "Sonic the Hedgehog 3",
+    "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
+    "year": "2024",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6eq5WtD9e4Oh2KzCu14x9hQaFc9.png",
+    "certificate": "PG",
+    "runTimeMinutes": 110,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "177572",
     "tmdbId": 177572,
     "imdbId": "tt2245084",
@@ -2987,27 +3029,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "839033",
-    "tmdbId": 839033,
-    "imdbId": "tt14824600",
-    "type": "movie",
-    "title": "The Lord of the Rings: The War of the Rohirrim",
-    "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
-    "year": "2024",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dP5SyBPleX9ieesbHPy2oeZMRZY.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 134,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "9444",
     "tmdbId": 9444,
     "imdbId": "tt0118617",
@@ -3023,27 +3044,6 @@
     "runTimeMinutes": 94,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1022789",
-    "tmdbId": 1022789,
-    "imdbId": "tt22022452",
-    "type": "movie",
-    "title": "Inside Out 2",
-    "overview": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
-    "year": "2024",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/h40hblm8J1if7T2CBMjCD85HwuD.png",
-    "certificate": "U",
-    "runTimeMinutes": 97,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -3113,27 +3113,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "511869",
-    "tmdbId": 511869,
-    "imdbId": "tt0101188",
-    "type": "movie",
-    "title": "A Rugrats Vacation",
-    "overview": "The adults decide to bring the babies and Angelica to Las Vegas on vacation. Tommy convinces the babies to help him find the tigers. Angelica hopes to sing while in Las Vegas.",
-    "year": "1997",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/py4O1OIEUbFtp2DdDWMbxS62mb8.jpg",
-    "backdropUrl": null,
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 30,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "44896",
     "tmdbId": 44896,
     "imdbId": "tt1192628",
@@ -3155,27 +3134,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "939243",
-    "tmdbId": 939243,
-    "imdbId": "tt18259086",
-    "type": "movie",
-    "title": "Sonic the Hedgehog 3",
-    "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
-    "year": "2024",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6eq5WtD9e4Oh2KzCu14x9hQaFc9.png",
-    "certificate": "PG",
-    "runTimeMinutes": 110,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Science Fiction",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "420817",
     "tmdbId": 420817,
     "imdbId": "tt6139732",
@@ -3191,6 +3149,27 @@
     "runTimeMinutes": 127,
     "primaryGenre": "Adventure",
     "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "511869",
+    "tmdbId": 511869,
+    "imdbId": "tt0101188",
+    "type": "movie",
+    "title": "A Rugrats Vacation",
+    "overview": "The adults decide to bring the babies and Angelica to Las Vegas on vacation. Tommy convinces the babies to help him find the tigers. Angelica hopes to sing while in Las Vegas.",
+    "year": "1997",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/py4O1OIEUbFtp2DdDWMbxS62mb8.jpg",
+    "backdropUrl": null,
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 30,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -3491,27 +3470,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "950",
-    "tmdbId": 950,
-    "imdbId": "tt0438097",
-    "type": "movie",
-    "title": "Ice Age: The Meltdown",
-    "overview": "Diego, Manny and Sid return in this sequel to the hit animated movie Ice Age. This time around, the deep freeze is over, and the ice-covered earth is starting to melt, which will destroy the trio's cherished valley. The impending disaster prompts them to reunite and warn all the other beasts about the desperate situation.",
-    "year": "2006",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uUrf35PJ25ySkkfc2PwpIxkutbc.png",
-    "certificate": "PG",
-    "runTimeMinutes": 91,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1537084",
     "tmdbId": 1537084,
     "imdbId": "tt38353919",
@@ -3743,27 +3701,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "519182",
-    "tmdbId": 519182,
-    "imdbId": "tt7510222",
-    "type": "movie",
-    "title": "Despicable Me 4",
-    "overview": "Gru and Lucy and their girls—Margo, Edith and Agnes—welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
-    "year": "2024",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/89h1vVNsvFejMxhbrxPO9raMnbl.png",
-    "certificate": "PG",
-    "runTimeMinutes": 94,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "501929",
     "tmdbId": 501929,
     "imdbId": "tt7979580",
@@ -3842,27 +3779,6 @@
     "runTimeMinutes": 106,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "8355",
-    "tmdbId": 8355,
-    "imdbId": "tt1080016",
-    "type": "movie",
-    "title": "Ice Age: Dawn of the Dinosaurs",
-    "overview": "Times are changing for Manny the moody mammoth, Sid the motor mouthed sloth and Diego the crafty saber-toothed tiger. Life heats up for our heroes when they meet some new and none-too-friendly neighbors – the mighty dinosaurs.",
-    "year": "2009",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Ybbh8TrO8bkEfQXDedekLwVDfA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/Ah3FPcKZKe8jMU4G58fuVrxIz7m.png",
-    "certificate": "PG",
-    "runTimeMinutes": 94,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
