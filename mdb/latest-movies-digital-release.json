@@ -2720,47 +2720,5 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "787844",
-    "tmdbId": 787844,
-    "imdbId": "tt12308018",
-    "type": "movie",
-    "title": "Newborn",
-    "overview": "After serving seven years in solitary confinement, Chris Newborn seeks to rebuild his life and reconnect with his family only to find that freedom has become a terrifying psychological battleground.",
-    "year": "2026",
-    "rating": 5.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/g3fTSiQ19uIpYDHVAHLHvgLwzPD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/skyvaf7uhxMrQNIy3NZSN77SswS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/nsC0WqUyPrUgM0pwRjSfvICewWc.png",
-    "certificate": "R",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Thriller",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "949838",
-    "tmdbId": 949838,
-    "imdbId": "tt36304003",
-    "type": "movie",
-    "title": "72 HOURS",
-    "overview": "To save his career, a 40-year-old ad exec joins a crew of twentysomethings for a wild Miami bachelor party after they mistakenly add him to a group chat.",
-    "year": "2026",
-    "rating": 5.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/8lXCGyMGP5ZWDHMVM7NIYoYKLLf.png",
-    "certificate": "A",
-    "runTimeMinutes": 105,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
