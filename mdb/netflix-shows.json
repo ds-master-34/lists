@@ -5732,6 +5732,27 @@
     "originalLanguage": "pl"
   },
   {
+    "id": "260471",
+    "tmdbId": 260471,
+    "imdbId": "tt31614348",
+    "type": "tv",
+    "title": "Shifting Gears",
+    "overview": "Matt is a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter Riley and her teenage kids move into his house, the real restoration begins.",
+    "year": "2025",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tZnI8fWCtmJ9doCYSJwoJBITBiV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hAJR7oNvHPJnnhIgVtBxpbfuqtH.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "277805",
     "tmdbId": 277805,
     "imdbId": "tt29632046",
@@ -6298,26 +6319,5 @@
       "GB"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "254827",
-    "tmdbId": 254827,
-    "imdbId": "tt15114854",
-    "type": "tv",
-    "title": "Adoration",
-    "overview": "When a 16-year-old girl vanishes, secrets come to light and disrupt a small community as her friends and family try to re-create her last movements.",
-    "year": "2024",
-    "rating": 5.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/c47MDCjdqzMYGmH3cgjWT3skSHJ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yMVk9neWlcYTtm3WgW0Zlnolbps.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/p7tFrZjmxks3FiXFoieQyrkhOGT.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "IT"
-    ],
-    "originalLanguage": "it"
   }
 ]
