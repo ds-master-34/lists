@@ -1,5 +1,26 @@
 [
   {
+    "id": "869152",
+    "tmdbId": 869152,
+    "imdbId": "tt37547793",
+    "type": "movie",
+    "title": "Titans",
+    "overview": "Small-time gangster Antony Yakuza teams up with young programmer Anwar to pull off a major heist, with mysterious driver Rejimon joining them. But Rejimon is not who he seems, and their simple crime soon turns into a strange, unpredictable journey where reality itself begins to blur.",
+    "year": "2026",
+    "rating": 0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sjVZFosphZzsiTHjMaUM5aR9Lrt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8K8HK0rckGTWN7e7cGUpRooEZuT.jpg",
+    "logoUrl": null,
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 126,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "ml"
+  },
+  {
     "id": "1740967",
     "tmdbId": 1740967,
     "imdbId": "tt43986787",
@@ -8375,27 +8396,6 @@
     "runTimeMinutes": 124,
     "primaryGenre": "Crime",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "IN"
-    ],
-    "originalLanguage": "ml"
-  },
-  {
-    "id": "1169164",
-    "tmdbId": 1169164,
-    "imdbId": "tt18235054",
-    "type": "movie",
-    "title": "Michael's Coffee House",
-    "overview": "Vincent, a promising young IT Professional is striving to maintain the balance between his love life and his dream project. Vincent has been avoiding a serious commitment with Jasmine. Will he manage it?",
-    "year": "2021",
-    "rating": 4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/w7Hg7tNOXrsaJVJK8bfnSqlBINY.jpg",
-    "backdropUrl": null,
-    "logoUrl": null,
-    "certificate": "U",
-    "runTimeMinutes": 141,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Thriller",
     "originCountries": [
       "IN"
     ],
