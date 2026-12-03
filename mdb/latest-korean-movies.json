@@ -464,27 +464,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "1131759",
-    "tmdbId": 1131759,
-    "imdbId": "tt30254719",
-    "type": "movie",
-    "title": "Omniscient Reader: The Prophecy",
-    "overview": "Kim Dok-ja, an ordinary man in his 20s, is the only reader of an obscure web novel titled \"Three Ways to Survive the Apocalypse\". After having read the last chapter, the novel suddenly becomes reality, and its omnipotent hero Yu Jung-hyeok appears before Kim. As the only person who knows how to survive in this world, Kim and his companions strive to save the world by writing his own, new ending.",
-    "year": "2025",
-    "rating": 6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uXdKubg6wHG9poAsKweUM1zQpdy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mZGsJUzQ4dONUBccxhImBqxaSQt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ePLjU3D6kikFDHzYLTOy2Dmwibt.png",
-    "certificate": "NR",
-    "runTimeMinutes": 120,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "1247002",
     "tmdbId": 1247002,
     "imdbId": "tt34509472",
@@ -563,6 +542,27 @@
     "runTimeMinutes": 91,
     "primaryGenre": "Horror",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "1131759",
+    "tmdbId": 1131759,
+    "imdbId": "tt30254719",
+    "type": "movie",
+    "title": "Omniscient Reader: The Prophecy",
+    "overview": "Kim Dok-ja, an ordinary man in his 20s, is the only reader of an obscure web novel titled \"Three Ways to Survive the Apocalypse\". After having read the last chapter, the novel suddenly becomes reality, and its omnipotent hero Yu Jung-hyeok appears before Kim. As the only person who knows how to survive in this world, Kim and his companions strive to save the world by writing his own, new ending.",
+    "year": "2025",
+    "rating": 6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uXdKubg6wHG9poAsKweUM1zQpdy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mZGsJUzQ4dONUBccxhImBqxaSQt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ePLjU3D6kikFDHzYLTOy2Dmwibt.png",
+    "certificate": "NR",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "KR"
     ],
