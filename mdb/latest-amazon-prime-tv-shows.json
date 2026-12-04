@@ -700,6 +700,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "308606",
+    "tmdbId": 308606,
+    "imdbId": "tt39318088",
+    "type": "tv",
+    "title": "Pelayo: Más Allá Del Límite",
+    "overview": "An immersive, three-episode docuseries narrated in the first person by Pelayo Gayol, revealing the darkest side of drug trafficking, not as a distant phenomenon, but as a global system that transforms violence into a business. It's a journey of no return to the heart of a silent war where looking the other way is no longer an option. Gayol leaves his role as an instructor to try to understand the roots of the conflict from the frontlines.",
+    "year": "2026",
+    "rating": 6.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fNxvkDtJKUXIPZaVHVSNacktBRV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2VCSUWfJSE5nrMpSBquiZtpHUUP.jpg",
+    "logoUrl": null,
+    "certificate": "TV-14",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "ES"
+    ],
+    "originalLanguage": "es"
+  },
+  {
     "id": "280948",
     "tmdbId": 280948,
     "imdbId": "tt39137681",
@@ -4193,26 +4214,5 @@
       "BE"
     ],
     "originalLanguage": "fr"
-  },
-  {
-    "id": "215069",
-    "tmdbId": 215069,
-    "imdbId": "tt23569850",
-    "type": "tv",
-    "title": "The Confession",
-    "overview": "When Patricia Hall vanishes from the small Yorkshire town of Pudsey, her husband Keith becomes a suspect, caught in a storm of rumour and suspicion. Only after a year, when Keith Hall falls in love with a beautiful stranger, does the terrible truth about his wife's disappearance seem to emerge in a shocking series of twists and revelations.",
-    "year": "2022",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xeK3jIUctittNCYdYmJCAAlr3TV.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wgLrT4F0NpI0sYCsSMyQIe1bGuy.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wlkiyKeSxrteVLf0XCurFWDVm1E.png",
-    "certificate": "12",
-    "runTimeMinutes": 55,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   }
 ]
