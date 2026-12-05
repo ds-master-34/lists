@@ -1,5 +1,26 @@
 [
   {
+    "id": "1379537",
+    "tmdbId": 1379537,
+    "imdbId": "tt34382912",
+    "type": "movie",
+    "title": "The Gallerist",
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "year": "2026",
+    "rating": 6.317,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png",
+    "certificate": "R",
+    "runTimeMinutes": 94,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1588626",
     "tmdbId": 1588626,
     "imdbId": "tt34691287",
@@ -40,6 +61,27 @@
       "FR"
     ],
     "originalLanguage": "fr"
+  },
+  {
+    "id": "1811599",
+    "tmdbId": 1811599,
+    "imdbId": "tt50307351",
+    "type": "movie",
+    "title": "Tyson Fury",
+    "overview": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+    "year": "2026",
+    "rating": 6.833,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/viuWhk08L3KJXHpLOgf8A7ZSSQ.png",
+    "certificate": "15",
+    "runTimeMinutes": 103,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "1802703",
@@ -4164,47 +4206,5 @@
       "AR"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "1584125",
-    "tmdbId": 1584125,
-    "imdbId": "tt38985973",
-    "type": "movie",
-    "title": "Breakdown: 1975",
-    "overview": "In 1975, as America faced social and political upheaval, filmmakers turned chaos into art.",
-    "year": "2025",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6LirpQnBmBpAOa5Me1lBCBBy90e.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lHSLTzz1rW3XcfJYTyCSdaPmosr.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cyUtxsXueahDmnijhz2seuHi0hk.png",
-    "certificate": "R",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1584619",
-    "tmdbId": 1584619,
-    "imdbId": "tt38984577",
-    "type": "movie",
-    "title": "Murder in Monaco",
-    "overview": "Monaco, 1999. One of the world's richest men dies in his penthouse. This documentary unpacks the mysterious murder of billionaire banker, Edmond Safra.",
-    "year": "2025",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/hW93OYJnnHwGaGa4S2mNxlEhgsF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tlyKdcUn2qIBXpnCLw1uEqsRz8w.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fVa6uBGbPuecHDDMb0ASTfA6uDB.png",
-    "certificate": "R",
-    "runTimeMinutes": 90,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Documentary",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   }
 ]
