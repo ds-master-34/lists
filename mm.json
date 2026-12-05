@@ -1,5 +1,26 @@
 [
   {
+    "id": "1861446",
+    "tmdbId": 1861446,
+    "imdbId": "tt42273710",
+    "type": "movie",
+    "title": "Bolagolam",
+    "overview": "Inspired by real events, Bolagolam follows a village's emotional fight to reclaim their children's lost playground, exploring dreams, loss, and the power of community spirit.",
+    "year": "2026",
+    "rating": 8.9,
+    "posterUrl": null,
+    "backdropUrl": null,
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 0,
+    "primaryGenre": "",
+    "secondaryGenre": "",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "ml"
+  },
+  {
     "id": "869152",
     "tmdbId": 869152,
     "imdbId": "tt37547793",
@@ -8375,27 +8396,6 @@
     "runTimeMinutes": 121,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
-    "originCountries": [
-      "IN"
-    ],
-    "originalLanguage": "ml"
-  },
-  {
-    "id": "948262",
-    "tmdbId": 948262,
-    "imdbId": "tt24949806",
-    "type": "movie",
-    "title": "Kurukkan",
-    "overview": "A self deprecating police officer who is down on luck and hasn't had any career promotion's tries to frame an innocent to make fame, but it backfires on him.",
-    "year": "2023",
-    "rating": 5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mdAFicId7O2kzlSpASzQobb1Nez.jpg",
-    "backdropUrl": null,
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bWEeVYAbNMmcwfC6EKoq0wWbpvT.png",
-    "certificate": "UA",
-    "runTimeMinutes": 124,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "IN"
     ],

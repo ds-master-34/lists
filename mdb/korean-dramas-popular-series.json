@@ -1218,6 +1218,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "241454",
+    "tmdbId": 241454,
+    "imdbId": "tt30446769",
+    "type": "tv",
+    "title": "Love Next Door",
+    "overview": "A woman attempting to reboot her life returns to Korea and becomes entangled with her childhood friend — with whom she shares a complicated history.",
+    "year": "2024",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hikbLeofw2epfaEJptSkQ6b22IV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/blNanzce8lKnrfjDqWLdPNPy7mo.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/8DZoBQ7U0EwnFSJbAOGX3v4cOEL.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 73,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "311648",
     "tmdbId": 311648,
     "imdbId": "tt47661704",
@@ -3817,6 +3838,27 @@
     "runTimeMinutes": 59,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "73575",
+    "tmdbId": 73575,
+    "imdbId": "tt7208182",
+    "type": "tv",
+    "title": "Temperature of Love",
+    "overview": "An aspiring screenwriter's online romance with a French chef turns complicated when a persistent business partner vies for her attention.",
+    "year": "2017",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/li5g58aDqpZ30OJTh6pDt3prDq7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cfkNKnDfV7YMkosOaNxXTReEXHt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xTbSBgmdvX6f7BD3RQv37KEK07D.png",
+    "certificate": "15",
+    "runTimeMinutes": 20,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
