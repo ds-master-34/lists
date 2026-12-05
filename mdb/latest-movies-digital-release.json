@@ -1,5 +1,26 @@
 [
   {
+    "id": "1379537",
+    "tmdbId": 1379537,
+    "imdbId": "tt34382912",
+    "type": "movie",
+    "title": "The Gallerist",
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "year": "2026",
+    "rating": 6.317,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png",
+    "certificate": "R",
+    "runTimeMinutes": 94,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1596248",
     "tmdbId": 1596248,
     "imdbId": "tt39151344",
