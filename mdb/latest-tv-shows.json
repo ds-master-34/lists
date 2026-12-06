@@ -1,5 +1,26 @@
 [
   {
+    "id": "288672",
+    "tmdbId": 288672,
+    "imdbId": "tt36475261",
+    "type": "tv",
+    "title": "Pride and Prejudice",
+    "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dM6yg0hDcbnfFIMea4OBQI7ZC2p.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 55,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "294607",
     "tmdbId": 294607,
     "imdbId": "tt37433759",
@@ -41,6 +62,27 @@
       "NL"
     ],
     "originalLanguage": "nl"
+  },
+  {
+    "id": "338930",
+    "tmdbId": 338930,
+    "imdbId": "tt36951910",
+    "type": "tv",
+    "title": "Always on Call",
+    "overview": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1hKxh1khhTRsWbo2N5AA36DSDub.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "NO"
+    ],
+    "originalLanguage": "no"
   },
   {
     "id": "171802",
@@ -760,6 +802,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "316702",
+    "tmdbId": 316702,
+    "imdbId": "tt49692512",
+    "type": "tv",
+    "title": "Final Table",
+    "overview": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another.",
+    "year": "2026",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vq16te42JYLeIsvuA6rfQVy9cJt.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 70,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "322267",
     "tmdbId": 322267,
     "imdbId": "tt39469996",
@@ -1389,6 +1452,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "317326",
+    "tmdbId": 317326,
+    "imdbId": "tt47983833",
+    "type": "tv",
+    "title": "Fool in Love",
+    "overview": "A powerful heir uses business to pursue an aristocrat, only to become hopelessly entangled in a romantic trap of his own making.",
+    "year": "2026",
+    "rating": 9.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/og09XyCKi1XKPgcD9OfSrObIbxW.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/f9079w2qmvWTFgsQPfqmdrxpxSe.png",
+    "certificate": "น 18+",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "TH"
+    ],
+    "originalLanguage": "th"
   },
   {
     "id": "335813",
@@ -4126,90 +4210,6 @@
     "runTimeMinutes": 12,
     "primaryGenre": "Animation",
     "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "324346",
-    "tmdbId": 324346,
-    "imdbId": "tt37094589",
-    "type": "tv",
-    "title": "Ms. X",
-    "overview": "A suburban mom and her high school friend plot to frighten her unfaithful husband straight, but their scheme spirals into murder, trapping her between law enforcement, drug lords, and ruthless PTA moms.",
-    "year": "2026",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/rrAWtZvOPNyNqaUqXCjLUC9syKL.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7FmZR8StH8We4okj3yykrW1WltD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dfiZT2pOpQbcM2jDEGCYmQ8UQDm.png",
-    "certificate": "MA 15+",
-    "runTimeMinutes": 49,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "NZ"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "204137",
-    "tmdbId": 204137,
-    "imdbId": "tt21057046",
-    "type": "tv",
-    "title": "The Doomies",
-    "overview": "When best friends Bobby and Romy mistakenly open up a gateway to another world, they turn their sleepy coastal town into a hotspot for terrifying creatures of doom. Roped into an epic supernatural mystery, they will cross paths with the so-called “Chosen One” and do battle with both literal and inner monsters.",
-    "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zTUuiutD2Kj8lwd552uX8dzxA24.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dT7ARI93vfbP1Tf8fuVfDFMyQqE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pSjgrVQwOItiEyrpzqEtkey8E9O.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 23,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "286360",
-    "tmdbId": 286360,
-    "imdbId": "tt36270432",
-    "type": "tv",
-    "title": "Notes from the Last Row",
-    "overview": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dtugCr76ebFCPKU0QS5GZY2uKn0.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 70,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "295780",
-    "tmdbId": 295780,
-    "imdbId": "tt37543147",
-    "type": "tv",
-    "title": "Life, Larry and the Pursuit of Unhappiness: An Almost History of America",
-    "overview": "An improvised, comedic approach to major events in American history in celebration of the 250th anniversary of the founding of the United States.",
-    "year": "2026",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/eA8lwlHAuFQrZzek25xgGZCgImu.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Fbrrf2jaYJ8s3nnnuhhvvDjTZN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/f4fIoY9ZPLlICJaPxyLz0Bwq9f1.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],

@@ -84,6 +84,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "939541",
+    "tmdbId": 939541,
+    "imdbId": "tt42588704",
+    "type": "movie",
+    "title": "Christmas at the Kringles",
+    "overview": "After moving to a quiet suburban neighborhood, the Seversons meet the Kringles, a family that celebrates Christmas year-round. When Mark, the father, discovers the Kringles' sinister yuletide intentions, he teams up with a badass Santa in a high-stakes, action-packed fight to save his family.",
+    "year": "2026",
+    "rating": 4.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1cKyJiS4uDmJxGcA8bdIN6zfPIy.png",
+    "certificate": "R",
+    "runTimeMinutes": 100,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Horror",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1255833",
     "tmdbId": 1255833,
     "imdbId": "tt28535715",
@@ -2801,48 +2822,6 @@
     "certificate": "NR",
     "runTimeMinutes": 100,
     "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1481343",
-    "tmdbId": 1481343,
-    "imdbId": "tt36958312",
-    "type": "movie",
-    "title": "The Devil's Mouth",
-    "overview": "A group of college friends' Thailand adventure turns deadly when they become trapped in submerged caves with a dangerous predator. As oxygen runs low, past conflicts emerge in their desperate fight for survival.",
-    "year": "2026",
-    "rating": 4.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lH8k9uCWYn2b2gsYleqYBDPbWa8.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pLyaH6k69OJHnONSmN3R7Peh6HE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tICAPKYhZHtit6ofppC2ieEzhdp.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 106,
-    "primaryGenre": "Horror",
-    "secondaryGenre": "Thriller",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1284465",
-    "tmdbId": 1284465,
-    "imdbId": "tt32273171",
-    "type": "movie",
-    "title": "The Death of Robin Hood",
-    "overview": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
-    "year": "2026",
-    "rating": 6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1Pr3QdRyUJGiHOZ5pEByAiXLGSo.png",
-    "certificate": "A",
-    "runTimeMinutes": 123,
-    "primaryGenre": "Adventure",
     "secondaryGenre": "Drama",
     "originCountries": [
       "US"
