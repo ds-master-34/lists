@@ -2757,6 +2757,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "283938",
+    "tmdbId": 283938,
+    "imdbId": "tt43650242",
+    "type": "tv",
+    "title": "Even the Student Council Has Its Holes!",
+    "overview": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
+    "certificate": "16",
+    "runTimeMinutes": 24,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
+  },
+  {
     "id": "292742",
     "tmdbId": 292742,
     "imdbId": "tt36984433",
@@ -3129,6 +3150,27 @@
     "runTimeMinutes": 11,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1667",
+    "tmdbId": 1667,
+    "imdbId": "tt0072562",
+    "type": "tv",
+    "title": "Saturday Night Live",
+    "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an opening monologue and performs in sketches with the cast, and features performances by a musical guest.",
+    "year": "1975",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "News",
     "originCountries": [
       "US"
     ],
@@ -4881,6 +4923,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1104",
+    "tmdbId": 1104,
+    "imdbId": "tt0804503",
+    "type": "tv",
+    "title": "Mad Men",
+    "overview": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
+    "year": "2007",
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/A5lVyejMsP5G7rAJBwU9ug3Wzou.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "4608",
     "tmdbId": 4608,
     "imdbId": "tt0496424",
@@ -5007,6 +5070,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "284736",
+    "tmdbId": 284736,
+    "imdbId": "tt35826715",
+    "type": "tv",
+    "title": "Boston Blue",
+    "overview": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
+    "year": "2025",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pH5p7NcPc86pWd0zvu0t8Jg8cfl.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "312580",
+    "tmdbId": 312580,
+    "imdbId": "tt39443954",
+    "type": "tv",
+    "title": "The Grim Lover",
+    "overview": "Framed for murder following his partner's untimely death, a man finds an unlikely ally in the Grim Reaper, who looks eerily familiar to the man he lost.",
+    "year": "2026",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/461840Wir47SR56MU6jWYnaLSDm.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 66,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "TH"
+    ],
+    "originalLanguage": "th"
+  },
+  {
     "id": "215943",
     "tmdbId": 215943,
     "imdbId": "tt15557874",
@@ -5063,6 +5168,27 @@
     "certificate": "TV-14",
     "runTimeMinutes": 45,
     "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1419",
+    "tmdbId": 1419,
+    "imdbId": "tt1219024",
+    "type": "tv",
+    "title": "Castle",
+    "overview": "After a serial killer imitates the plots of his novels, successful mystery novelist Richard \"Rick\" Castle receives permission from the Mayor of New York City to tag along with an NYPD homicide investigation team for research purposes.",
+    "year": "2009",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sNShZeUjNJPTIpn4OTNtyA8NqmK.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
     "originCountries": [
       "US"
