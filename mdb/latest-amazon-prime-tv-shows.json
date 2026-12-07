@@ -1838,6 +1838,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "237330",
+    "tmdbId": 237330,
+    "imdbId": "tt29688734",
+    "type": "tv",
+    "title": "Pluto",
+    "overview": "After a successful twin falls into a coma following a wedding-night accident, her overlooked sister must pose as her to break up with the lover she secretly left behind—only to discover the woman is blind and unaware of the truth.",
+    "year": "2024",
+    "rating": 8.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i4umoWmqGjVIMyAQYLL64lJcLoS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f9HEPtPmW22z9dRhWmG9k76P8V.jpg",
+    "logoUrl": null,
+    "certificate": "น 13+",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "TH"
+    ],
+    "originalLanguage": "th"
+  },
+  {
     "id": "235974",
     "tmdbId": 235974,
     "imdbId": "tt29436224",
@@ -2867,6 +2888,27 @@
       "ES"
     ],
     "originalLanguage": "es"
+  },
+  {
+    "id": "232812",
+    "tmdbId": 232812,
+    "imdbId": "tt28486727",
+    "type": "tv",
+    "title": "Boyhood",
+    "overview": "Jang Byeong-tae is a small and weak boy living in Onyang in South Chungcheong Province. He's at the bottom of the school's social ladder and when he transfers to the neighboring Buyeo Agricultural High School, he faces an unexpected incident that becomes a turning point in his life.",
+    "year": "2023",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AeqV7Oy6KWQC5PnXn5FYqMxYnTC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7eUsF9aZ4LxZURA9O5rWALSsfNe.jpg",
+    "logoUrl": null,
+    "certificate": "19",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "112388",
@@ -4172,47 +4214,5 @@
       "GB"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "138289",
-    "tmdbId": 138289,
-    "imdbId": "tt23788802",
-    "type": "tv",
-    "title": "Wild Bloom",
-    "overview": "During the 1990s, Xu Ban Xia is a woman with vision and strength who overcomes many obstacles in the male-dominated steel industry to carve out a place for herself. Xu Ban Xia's mother died during childbirth while her father never cared for her. In spite of this, Xu Ban Xia has grown tough, proud and fearless in the face of challenges.  Xu Ban Xia and her good friends Xiao Chen and Tong Xiao Qi venture into the transport of scrap steel. In an industry where men have an absolute advantage, Xu Ban Xia relies on her adventurous spirit and pragmatic attitude to weather many untold hardships and even survives death. She eventually opens up an international steel import business. Xu Banxia develops a keen sense for the market to gradually expands their business, pushing herself to grow in her field while also finding love.",
-    "year": "2022",
-    "rating": 8.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/h8rC5JOmnlCb41sqYnSVM9toecf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8nxdy7sqAk7zjUPBXrhLcSux4po.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 45,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "CN"
-    ],
-    "originalLanguage": "zh"
-  },
-  {
-    "id": "215229",
-    "tmdbId": 215229,
-    "imdbId": "tt23826450",
-    "type": "tv",
-    "title": "Forest of the Missing",
-    "overview": "Near the Franco-German border, in the heart of the Black Forest and the binational military base; 12 bodies are found in a mass grave. All the victims are men, both French and German.",
-    "year": "2022",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jabfaK4MIOLWIi2Uwqp5XNnfyU4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7RyoFunDebsPC2mipGeaGhUUMDy.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 55,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "BE"
-    ],
-    "originalLanguage": "fr"
   }
 ]
