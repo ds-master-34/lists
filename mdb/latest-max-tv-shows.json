@@ -1,5 +1,26 @@
 [
   {
+    "id": "305245",
+    "tmdbId": 305245,
+    "imdbId": "tt38961437",
+    "type": "tv",
+    "title": "Silent Night",
+    "overview": "Follow the aftermath of a brutal Christmas Eve crime and its impact on a rural Polish community.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bbCCaAlzJkCv8C8AFr8l1rBWJyt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
     "id": "336418",
     "tmdbId": 336418,
     "imdbId": "tt46683025",
@@ -210,6 +231,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "311731",
+    "tmdbId": 311731,
+    "imdbId": "tt39368539",
+    "type": "tv",
+    "title": "Monsters of God",
+    "overview": "Filmmaker Eric Goode follows his first love — reptiles — into the dark underworld of exotic animal smuggling. In this billion-dollar global network, everyone is chasing the ultimate prize, whether it be owning the rarest of species, claiming the biggest fortunes, or taking down the most elusive criminals. As he digs deeper, Goode uncovers a labyrinth of outlaw traffickers, bombastic collectors, and the dogged law enforcement agents on their tails.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jmwdx7qsfiXUZP2C22DkGpcjd1o.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gQUA5I6dOC17soO3BLagbztB6v2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/8OGS05jZSfQKbKl4FE5mCy0IL6A.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "296756",
     "tmdbId": 296756,
     "imdbId": "tt37692332",
@@ -376,6 +418,27 @@
       "FR"
     ],
     "originalLanguage": "fr"
+  },
+  {
+    "id": "302162",
+    "tmdbId": 302162,
+    "imdbId": "tt39387632",
+    "type": "tv",
+    "title": "Song of the Samurai - Chapter: Youthful Days in Edo",
+    "overview": "A live-action adaptation that translates this deep legacy to the screen. Set in Kyoto at the end of the Edo period, the story depicts the intense and passionate lives of the Shinsengumi - the iconic samurai force that defended Kyoto in the final years of Japan's shogunate - through spectacular action and a bold interpretation based on historical facts. The story follows street brawler Toshizo Hijikata (Yuki Yamada), who finds a new kind of family in Isami Kondo and Soji Okita. Hijikata and his comrades in the Shinsengumi forge a bond of loyalty - tested by betrayal, illness, and war - as they fight not only their enemies but their own ideals.",
+    "year": "2026",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5iQbtu5VLlZoKiWtLGEFeiRkDDP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pdenjEfBr6m3mlbWofJS0pAEQkf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3ibWIBoIdrfC12xCk1SluQ6i5Pu.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "254953",
@@ -722,7 +785,7 @@
     "title": "Haha, You Clowns",
     "overview": "Join the Campbell boys, three doting teenagers and their tenderhearted dad, as they live, laugh, love their way into your living rooms. They're big dudes with big feelings who are learning to navigate life in the wake of their mother's death, sensing her presence in everyday adventures.",
     "year": "2025",
-    "rating": 7.6,
+    "rating": 7.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/5baap1Y3pED0HltMRnUDW6w9Bny.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/b0ms0pwRZql7bP8WaV83nV93Hjz.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/r9WdgZE42vJMCeFzLM5LHtlhyQw.png",
@@ -1818,7 +1881,7 @@
     "title": "Baby Assassins Everyday!",
     "overview": "Two socially awkward young women live a seemingly laid-back life in a shared house with others - when they're not working as elite assassins.",
     "year": "2024",
-    "rating": 7.7,
+    "rating": 7.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/aqNpIMxxDIomyyJy9lYjDRHQ2op.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/zWzQGSZJzbtZUFkJ9iTAp81BwGG.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/jGTfCgAJCuY46CbI2pJG2rosFiu.png",
@@ -4139,69 +4202,6 @@
     "runTimeMinutes": 42,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "115626",
-    "tmdbId": 115626,
-    "imdbId": "tt13649314",
-    "type": "tv",
-    "title": "Irma Vep",
-    "overview": "Mira is an American movie star disillusioned by her career and a recent breakup, who comes to France to star as “Irma Vep” in a remake of the French silent film classic, “Les Vampires.” Set against the backdrop of a lurid crime thriller, Mira struggles as the distinctions between herself and the character she plays begin to blur and merge.",
-    "year": "2022",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gVST8KoYxV8A0ZtlitzEaKeE5L2.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kT6PP4pMAh2kGgKgyQpvlPY1Gai.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/peJuWRo0nf5qC0QfLJFSdIOmenL.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "201320",
-    "tmdbId": 201320,
-    "imdbId": "tt20601626",
-    "type": "tv",
-    "title": "PCC, Secret Power",
-    "overview": "A piercing four-part docuseries exploring the rise of Brazil’s largest crime organization, Primeiro Comando da Capital – better known as the PCC.\n\nThe First Command of the Capital (PCC) holds the hegemony of crime in São Paulo, but also an international presence. Narrated by the \"brothers\", the secret of the PCC's power is revealed in its structure: a masonry of crime, implacable in your ideals.",
-    "year": "2022",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/knWnRrzCf1DOWAr4ee3FweVVuCC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r8obOnHqrjOgeHBc7MAgZoGvfvG.jpg",
-    "logoUrl": null,
-    "certificate": "TV-MA",
-    "runTimeMinutes": 52,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "BR"
-    ],
-    "originalLanguage": "pt"
-  },
-  {
-    "id": "201123",
-    "tmdbId": 201123,
-    "imdbId": "tt12899886",
-    "type": "tv",
-    "title": "George Carlin's American Dream",
-    "overview": "A look at the life and work of legendary comedian George Carlin.",
-    "year": "2022",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/Ab2MuFKz1DaOiMmofxwZbxyf6Pe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8OGGM7clS3CN4n2pTEZs6tRll4n.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/NtPg3z9EeSbAScxxYFcMw0G4O5.png",
-    "certificate": "M18",
-    "runTimeMinutes": 105,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
