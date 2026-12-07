@@ -3607,7 +3607,7 @@
     "title": "A Grand Biltmore Christmas",
     "overview": "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.",
     "year": "2026",
-    "rating": 6,
+    "rating": 7.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/em5acPtD6VbZA5VjPcn1d7a2Ou7.png",
@@ -4364,7 +4364,7 @@
     "title": "Eternals",
     "overview": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.",
     "year": "2021",
-    "rating": 6.733,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/wxGRKkxzdEntLkK5ulrw8co4T6.png",
@@ -4385,7 +4385,7 @@
     "title": "Evil Dead Burn",
     "overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
     "year": "2026",
-    "rating": 7.532,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/kl8vB2c5XMs68dtP9gjDGUP9Tsj.png",
@@ -4457,6 +4457,27 @@
     "runTimeMinutes": 137,
     "primaryGenre": "Action",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "49538",
+    "tmdbId": 49538,
+    "imdbId": "tt1270798",
+    "type": "movie",
+    "title": "X-Men: First Class",
+    "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+    "year": "2011",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AbyvHmfBLOWjA0vL29hK83KnLFc.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 132,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
     ],
@@ -4589,6 +4610,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "609681",
+    "tmdbId": 609681,
+    "imdbId": "tt10676048",
+    "type": "movie",
+    "title": "The Marvels",
+    "overview": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
+    "year": "2023",
+    "rating": 5.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fLiEU12qHCs2xP73OgLFVVObS1k.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 105,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "361743",
     "tmdbId": 361743,
     "imdbId": "tt1745960",
@@ -4673,6 +4715,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "4348",
+    "tmdbId": 4348,
+    "imdbId": "tt0414387",
+    "type": "movie",
+    "title": "Pride & Prejudice",
+    "overview": "A story of love and life among the landed English gentry during the Georgian era. Mr. Bennet is a gentleman living in Hertfordshire with his overbearing wife and five daughters, but if he dies their house will be inherited by a distant cousin whom they have never met, so the family's future happiness and security is dependent on the daughters making good marriages.",
+    "year": "2005",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vuyRQbu5GHZcZ1Ky6SXLjO0QHnb.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 128,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Romance",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "429617",
     "tmdbId": 429617,
     "imdbId": "tt6320628",
@@ -4736,6 +4799,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "2609",
+    "tmdbId": 2609,
+    "imdbId": "tt0093748",
+    "type": "movie",
+    "title": "Planes, Trains and Automobiles",
+    "overview": "An irritable marketing executive, Neal Page, is heading home to Chicago for Thanksgiving when a number of delays force him to travel with a well meaning but overbearing shower curtain ring salesman, Del Griffith.",
+    "year": "1987",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fwi2cET87xArJCb8MdbWq2BZO3n.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4f8JBqvWyPObKTrjvJnp9BeOUyY.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/v0h4s8o1pmfqE7zJBjVCsbfllzC.png",
+    "certificate": "R",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "102899",
     "tmdbId": 102899,
     "imdbId": "tt0478970",
@@ -4751,6 +4835,27 @@
     "runTimeMinutes": 117,
     "primaryGenre": "Science Fiction",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "11324",
+    "tmdbId": 11324,
+    "imdbId": "tt1130884",
+    "type": "movie",
+    "title": "Shutter Island",
+    "overview": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+    "year": "2010",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rbZvGN1A1QyZuoKzhCw8QPmf2q0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
+    "certificate": "R",
+    "runTimeMinutes": 138,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Thriller",
     "originCountries": [
       "US"
     ],
@@ -4836,6 +4941,27 @@
     "runTimeMinutes": 113,
     "primaryGenre": "Horror",
     "secondaryGenre": "Thriller",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "860508",
+    "tmdbId": 860508,
+    "imdbId": "tt11561116",
+    "type": "movie",
+    "title": "The Whisper Man",
+    "overview": "When his young son vanishes, a widower enlists help from his estranged father, a retired detective who put away the serial killer now linked to the case.",
+    "year": "2026",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/j8Wy7e1yuJfTsC3LU0nAQKV44RJ.png",
+    "certificate": "A",
+    "runTimeMinutes": 111,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -4963,6 +5089,132 @@
     "runTimeMinutes": 137,
     "primaryGenre": "Science Fiction",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1265609",
+    "tmdbId": 1265609,
+    "imdbId": "tt15940132",
+    "type": "movie",
+    "title": "War Machine",
+    "overview": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/blz9cHsWGjt4abdqKDdZLQEczN8.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 110,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "AU"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "454467",
+    "tmdbId": 454467,
+    "imdbId": "tt5097410",
+    "type": "movie",
+    "title": "Noelle",
+    "overview": "Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
+    "year": "2019",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AtwEQgJ07mzy7WvfQcLfjdKgaXT.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
+    "certificate": "G",
+    "runTimeMinutes": 100,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "299537",
+    "tmdbId": 299537,
+    "imdbId": "tt4154664",
+    "type": "movie",
+    "title": "Captain Marvel",
+    "overview": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
+    "year": "2019",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/93xWYZfgqcFE1svEgSlBBXS5Zlm.png",
+    "certificate": "UA",
+    "runTimeMinutes": 124,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "585",
+    "tmdbId": 585,
+    "imdbId": "tt0198781",
+    "type": "movie",
+    "title": "Monsters, Inc.",
+    "overview": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
+    "year": "2001",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/grDBSGzGzDDvKezYNQWB65MkJXu.png",
+    "certificate": "G",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "22",
+    "tmdbId": 22,
+    "imdbId": "tt0325980",
+    "type": "movie",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "overview": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead.",
+    "year": "2003",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/o0s0xqUcaWWv0Kh3QYmfxSQjmPD.png",
+    "certificate": "UA",
+    "runTimeMinutes": 143,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1573",
+    "tmdbId": 1573,
+    "imdbId": "tt0099423",
+    "type": "movie",
+    "title": "Die Hard 2",
+    "overview": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
+    "year": "1990",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pmfJ57GK0ehGFJfHhz4ccPQ8xiZ.png",
+    "certificate": "R",
+    "runTimeMinutes": 124,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Thriller",
     "originCountries": [
       "US"
     ],
