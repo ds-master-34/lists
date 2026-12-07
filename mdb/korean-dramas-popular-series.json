@@ -1,5 +1,68 @@
 [
   {
+    "id": "293607",
+    "tmdbId": 293607,
+    "imdbId": "tt39201866",
+    "type": "tv",
+    "title": "100 Days of Deception",
+    "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+    "year": "2026",
+    "rating": 8.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bZHEU42QynnMrHUWK1Hhvj2cdPA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oyoK0ZPwsKf1pBrZZD1mEwQ4aau.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 69,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "258862",
+    "tmdbId": 258862,
+    "imdbId": "tt41939482",
+    "type": "tv",
+    "title": "Sacred Jewel",
+    "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+    "year": "2026",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rheGLI0ZZpMs7kV0ZVe9ZjDiOWb.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 68,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "289517",
+    "tmdbId": 289517,
+    "imdbId": "tt36458668",
+    "type": "tv",
+    "title": "Dead-End Job",
+    "overview": "When a debtor is lured by a strange agency with the promise of lucrative gigs, he is soon thrust into a hellish world of terror and unpredictability.",
+    "year": "2026",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1yobke0bpfNOazuF9wW7QbM2GER.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gbIk1sF9JLQZ1P53k3OaijgiWX1.png",
+    "certificate": "NC16",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "279246",
     "tmdbId": 279246,
     "imdbId": "tt39325975",
@@ -36,48 +99,6 @@
     "runTimeMinutes": 0,
     "primaryGenre": "Crime",
     "secondaryGenre": "Mystery",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "293607",
-    "tmdbId": 293607,
-    "imdbId": "tt39201866",
-    "type": "tv",
-    "title": "100 Days of Deception",
-    "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-    "year": "2026",
-    "rating": 8.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/bZHEU42QynnMrHUWK1Hhvj2cdPA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/oyoK0ZPwsKf1pBrZZD1mEwQ4aau.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 69,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "289517",
-    "tmdbId": 289517,
-    "imdbId": "tt36458668",
-    "type": "tv",
-    "title": "Dead-End Job",
-    "overview": "When a debtor is lured by a strange agency with the promise of lucrative gigs, he is soon thrust into a hellish world of terror and unpredictability.",
-    "year": "2026",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1yobke0bpfNOazuF9wW7QbM2GER.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gbIk1sF9JLQZ1P53k3OaijgiWX1.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 0,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "KR"
     ],
@@ -162,6 +183,27 @@
     "runTimeMinutes": 85,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "307478",
+    "tmdbId": 307478,
+    "imdbId": "tt47657141",
+    "type": "tv",
+    "title": "The Perfect Lie",
+    "overview": "After a heart-fluttering date, Joonho, a heart surgeon with a perfect smile, and Jisun, a free-spirited teacher-librarian, share a special night. The next day, they meet at a police station with completely different memories. A shocking polygraph result turns their lives upside down.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/thXJkiBByDitV7iFSv1hU1sg7ij.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9XaJHwaERUM5WvAfvraiRfU1Jf3.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "KR"
     ],
@@ -315,27 +357,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "307478",
-    "tmdbId": 307478,
-    "imdbId": "tt47657141",
-    "type": "tv",
-    "title": "The Perfect Lie",
-    "overview": "After a heart-fluttering date, Joonho, a heart surgeon with a perfect smile, and Jisun, a free-spirited teacher-librarian, share a special night. The next day, they meet at a police station with completely different memories. A shocking polygraph result turns their lives upside down.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/thXJkiBByDitV7iFSv1hU1sg7ij.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9XaJHwaERUM5WvAfvraiRfU1Jf3.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 65,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "296206",
     "tmdbId": 296206,
     "imdbId": "tt42127457",
@@ -483,27 +504,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "259837",
-    "tmdbId": 259837,
-    "imdbId": "tt34440854",
-    "type": "tv",
-    "title": "The WONDERfools",
-    "overview": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/810mXC0xkxXVtoKIPGGVgO9PuLh.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ktnABpWiKbUFJOWpMzR5doMZ9lR.svg",
-    "certificate": "TV-14",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "215072",
     "tmdbId": 215072,
     "imdbId": "tt26450613",
@@ -567,21 +567,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "154825",
-    "tmdbId": 154825,
-    "imdbId": "tt14819828",
+    "id": "136283",
+    "tmdbId": 136283,
+    "imdbId": "tt21344706",
     "type": "tv",
-    "title": "Business Proposal",
-    "overview": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO — and makes a proposal.",
+    "title": "The Glory",
+    "overview": "Years after surviving horrific abuse in high school, a woman puts an elaborate revenge scheme in motion to make the perpetrators pay for their crimes.",
     "year": "2022",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iLh7L8ZuvgdxFaM9sImyv2iKYLe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lq0YqJuffMuZhoKTiC5xDqvtCSn.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/89cbbDLh5l7QNbgfKM4PoHHW43A.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 61,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nZOEaSgCgOSiI3gS2aDbSnDpmRo.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 71,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "KR"
     ],
@@ -651,69 +651,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "285838",
-    "tmdbId": 285838,
-    "imdbId": "tt36104233",
-    "type": "tv",
-    "title": "If Wishes Could Kill",
-    "overview": "A mysterious app promises wishes — then starts a countdown to death. As a group of teens becomes entangled, they must break the deadly chain to survive.",
-    "year": "2026",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2CfTNVaR8kZQkWtWWE3Cntaiq33.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5BzfcAW5ZI2m7QypeJBbYNjBuR0.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/21nrcCJkHtuPvDLkZDOg2mstBtS.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 45,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "279323",
-    "tmdbId": 279323,
-    "imdbId": "tt35051401",
-    "type": "tv",
-    "title": "The East Palace",
-    "overview": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders — can they unravel its dark secrets?",
-    "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4IqQsKSuavNB92V9uXfNTQOYFPY.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "136283",
-    "tmdbId": 136283,
-    "imdbId": "tt21344706",
-    "type": "tv",
-    "title": "The Glory",
-    "overview": "Years after surviving horrific abuse in high school, a woman puts an elaborate revenge scheme in motion to make the perpetrators pay for their crimes.",
-    "year": "2022",
-    "rating": 8.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/nZOEaSgCgOSiI3gS2aDbSnDpmRo.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 71,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "218539",
     "tmdbId": 218539,
     "imdbId": "tt29569035",
@@ -735,6 +672,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "154825",
+    "tmdbId": 154825,
+    "imdbId": "tt14819828",
+    "type": "tv",
+    "title": "Business Proposal",
+    "overview": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO — and makes a proposal.",
+    "year": "2022",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iLh7L8ZuvgdxFaM9sImyv2iKYLe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lq0YqJuffMuZhoKTiC5xDqvtCSn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/89cbbDLh5l7QNbgfKM4PoHHW43A.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 61,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "218230",
     "tmdbId": 218230,
     "imdbId": "tt26225038",
@@ -750,6 +708,27 @@
     "runTimeMinutes": 41,
     "primaryGenre": "Drama",
     "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "285838",
+    "tmdbId": 285838,
+    "imdbId": "tt36104233",
+    "type": "tv",
+    "title": "If Wishes Could Kill",
+    "overview": "A mysterious app promises wishes — then starts a countdown to death. As a group of teens becomes entangled, they must break the deadly chain to survive.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2CfTNVaR8kZQkWtWWE3Cntaiq33.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5BzfcAW5ZI2m7QypeJBbYNjBuR0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/21nrcCJkHtuPvDLkZDOg2mstBtS.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -798,6 +777,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "129888",
+    "tmdbId": 129888,
+    "imdbId": "tt17513352",
+    "type": "tv",
+    "title": "Twenty Five Twenty One",
+    "overview": "In a time when dreams seem out of reach, a teen fencer pursues big ambitions and meets a hardworking young man who seeks to rebuild his life.",
+    "year": "2022",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yCQFnmYhYf7XALMka2EoBRAFmPO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2Yr8QxputyVoWPSTbXCUkP3aalm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zQLzxu3optEC5zLoEJ2CpxYrysW.svg",
+    "certificate": "TV-14",
+    "runTimeMinutes": 90,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "110356",
     "tmdbId": 110356,
     "imdbId": "tt12940504",
@@ -819,21 +819,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "129888",
-    "tmdbId": 129888,
-    "imdbId": "tt17513352",
+    "id": "259837",
+    "tmdbId": 259837,
+    "imdbId": "tt34440854",
     "type": "tv",
-    "title": "Twenty Five Twenty One",
-    "overview": "In a time when dreams seem out of reach, a teen fencer pursues big ambitions and meets a hardworking young man who seeks to rebuild his life.",
-    "year": "2022",
-    "rating": 8.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yCQFnmYhYf7XALMka2EoBRAFmPO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2Yr8QxputyVoWPSTbXCUkP3aalm.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zQLzxu3optEC5zLoEJ2CpxYrysW.svg",
+    "title": "The WONDERfools",
+    "overview": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/810mXC0xkxXVtoKIPGGVgO9PuLh.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ktnABpWiKbUFJOWpMzR5doMZ9lR.svg",
     "certificate": "TV-14",
-    "runTimeMinutes": 90,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
     ],
@@ -861,6 +861,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "279323",
+    "tmdbId": 279323,
+    "imdbId": "tt35051401",
+    "type": "tv",
+    "title": "The East Palace",
+    "overview": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders — can they unravel its dark secrets?",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4IqQsKSuavNB92V9uXfNTQOYFPY.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "229891",
     "tmdbId": 229891,
     "imdbId": "tt30293074",
@@ -876,27 +897,6 @@
     "runTimeMinutes": 63,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "126485",
-    "tmdbId": 126485,
-    "imdbId": "tt24640580",
-    "type": "tv",
-    "title": "Moving",
-    "overview": "Children who live in hiding with superpowers, along with their parents who live with painful secrets of the past, face enormous dangers together.",
-    "year": "2023",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vf9SNXNAFqzKBGksFwrXhkg9cb7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/29jWaRhKtey1efp5G7Fu97NAmzz.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gu768DYUj242X2ooyJfufBZhaC2.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 46,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -924,27 +924,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "116612",
-    "tmdbId": 116612,
-    "imdbId": "tt13634872",
-    "type": "tv",
-    "title": "Beyond Evil",
-    "overview": "As a killing resembling a cold case resurfaces in a small town, the chase for the truth falls on two policemen who each harbor secrets of their own.",
-    "year": "2021",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qvR2V6BlXrJ7VTuhEfnXc4rTJTR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qCKFi1v109vOEHlc02AJFpBcS79.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pQTMffzibhGIePqyZa5xSjlEpRi.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 79,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "305644",
     "tmdbId": 305644,
     "imdbId": "tt39368345",
@@ -966,20 +945,20 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "135340",
-    "tmdbId": 135340,
-    "imdbId": "tt14979052",
+    "id": "64840",
+    "tmdbId": 64840,
+    "imdbId": "tt5332206",
     "type": "tv",
-    "title": "Happiness",
-    "overview": "A new type of deadly virus spread throughout the city, and the apartment where has different social classes of people is sealed off. With the fear of the virus, and the conflicts of the different classes, the residents have to spend and survive in the new habitation.",
-    "year": "2021",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tU1naKQs9Q0r5Uw9dy0PPUre0hq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/i7l9C11wZ44e7nUqqlBIxbv3GcN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/onhPkTKnMLgyDlyOMql5ZR74039.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 73,
-    "primaryGenre": "Drama",
+    "title": "Signal",
+    "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+    "year": "2016",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uIskxIo84jexPhnrzm1TpsUCI9w.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/i8DVzXlPYZnJANEoLja1ysXtJ3K.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mTgKdxk3wrh5VoT62OmcT2v2vjy.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 89,
+    "primaryGenre": "Crime",
     "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
@@ -1029,27 +1008,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "298610",
-    "tmdbId": 298610,
-    "imdbId": "tt40247521",
-    "type": "tv",
-    "title": "Spooky in Love",
-    "overview": "When a ghost-seeing heir and an ace prosecutor learn that a single touch makes them a strangely effective duo, they team up to crack unsolved murders.",
-    "year": "2026",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/acVOH8Pr5LEZ7WKZCbzwNuHVr9x.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cbSFA6ILexvyf9J18CDMDwoR6Fi.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 67,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "278573",
     "tmdbId": 278573,
     "imdbId": "tt39333617",
@@ -1063,27 +1021,6 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/cgs9tWqSqwycLPGEu9x7XSD1bZ7.png",
     "certificate": "TV-14",
     "runTimeMinutes": 73,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "112888",
-    "tmdbId": 112888,
-    "imdbId": "tt13274038",
-    "type": "tv",
-    "title": "True Beauty",
-    "overview": "After being bullied and discriminated because of her ugly looks, a high school girl transforms herself into a gorgeous \"goddess\" and quickly rises to fame after mastering the art of makeup via online tutorial videos.",
-    "year": "2020",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/I9WCyKUbKAiu95tAitaHOx8EVO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3E1GroTJCRdIYHa5n62GqjmqxQR.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sAFwvBPiU53yjGyC91MFMezOLNI.png",
-    "certificate": "12",
-    "runTimeMinutes": 81,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
     "originCountries": [
@@ -1113,20 +1050,20 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "128883",
-    "tmdbId": 128883,
-    "imdbId": "tt14518756",
+    "id": "126485",
+    "tmdbId": 126485,
+    "imdbId": "tt24640580",
     "type": "tv",
-    "title": "Hometown Cha-Cha-Cha",
-    "overview": "A big-city dentist opens up a practice in a close-knit seaside village, home to a charming jack-of-all-trades who is her polar opposite in every way.",
-    "year": "2021",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/en6lrlJ1DhyvkeZEqrk3R6EJz1p.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2avhn5tACIdOp9F5EhNytbChJib.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/skYrMWvdXxxOiloSaZWP6LOvI64.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 88,
-    "primaryGenre": "Comedy",
+    "title": "Moving",
+    "overview": "Children who live in hiding with superpowers, along with their parents who live with painful secrets of the past, face enormous dangers together.",
+    "year": "2023",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vf9SNXNAFqzKBGksFwrXhkg9cb7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/29jWaRhKtey1efp5G7Fu97NAmzz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gu768DYUj242X2ooyJfufBZhaC2.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 46,
+    "primaryGenre": "Mystery",
     "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
@@ -1155,21 +1092,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "64840",
-    "tmdbId": 64840,
-    "imdbId": "tt5332206",
+    "id": "128883",
+    "tmdbId": 128883,
+    "imdbId": "tt14518756",
     "type": "tv",
-    "title": "Signal",
-    "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-    "year": "2016",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uIskxIo84jexPhnrzm1TpsUCI9w.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/i8DVzXlPYZnJANEoLja1ysXtJ3K.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mTgKdxk3wrh5VoT62OmcT2v2vjy.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 89,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Mystery",
+    "title": "Hometown Cha-Cha-Cha",
+    "overview": "A big-city dentist opens up a practice in a close-knit seaside village, home to a charming jack-of-all-trades who is her polar opposite in every way.",
+    "year": "2021",
+    "rating": 8.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/en6lrlJ1DhyvkeZEqrk3R6EJz1p.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2avhn5tACIdOp9F5EhNytbChJib.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/skYrMWvdXxxOiloSaZWP6LOvI64.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 88,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -1365,27 +1302,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "155226",
-    "tmdbId": 155226,
-    "imdbId": "tt21195490",
-    "type": "tv",
-    "title": "Big Mouth",
-    "overview": "A lawyer with a ten-percent winning rate is caught up in a murder case and becomes the notorious and genius con artist, Big Mouse, overnight. In order to survive and protect his family, he tries to reveal the true colors of the privileged people involved in a huge conspiracy.",
-    "year": "2022",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gJDvYUJcPEDJzB3SnQokifPUtRF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ztLZyHlC892o7lp5jIf4Y1hRnRO.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/vxwcPdH0JyyMjjyuJ1ApMAQ8jwr.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 71,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "65143",
     "tmdbId": 65143,
     "imdbId": "tt4925000",
@@ -1401,6 +1317,27 @@
     "runTimeMinutes": 60,
     "primaryGenre": "Drama",
     "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "112888",
+    "tmdbId": 112888,
+    "imdbId": "tt13274038",
+    "type": "tv",
+    "title": "True Beauty",
+    "overview": "After being bullied and discriminated because of her ugly looks, a high school girl transforms herself into a gorgeous \"goddess\" and quickly rises to fame after mastering the art of makeup via online tutorial videos.",
+    "year": "2020",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/I9WCyKUbKAiu95tAitaHOx8EVO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3E1GroTJCRdIYHa5n62GqjmqxQR.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sAFwvBPiU53yjGyC91MFMezOLNI.png",
+    "certificate": "12",
+    "runTimeMinutes": 81,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -1512,6 +1449,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "298610",
+    "tmdbId": 298610,
+    "imdbId": "tt40247521",
+    "type": "tv",
+    "title": "Spooky in Love",
+    "overview": "When a ghost-seeing heir and an ace prosecutor learn that a single touch makes them a strangely effective duo, they team up to crack unsolved murders.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/acVOH8Pr5LEZ7WKZCbzwNuHVr9x.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/cbSFA6ILexvyf9J18CDMDwoR6Fi.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 67,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "99494",
     "tmdbId": 99494,
     "imdbId": "tt11691684",
@@ -1569,6 +1527,69 @@
     "runTimeMinutes": 81,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "155226",
+    "tmdbId": 155226,
+    "imdbId": "tt21195490",
+    "type": "tv",
+    "title": "Big Mouth",
+    "overview": "A lawyer with a ten-percent winning rate is caught up in a murder case and becomes the notorious and genius con artist, Big Mouse, overnight. In order to survive and protect his family, he tries to reveal the true colors of the privileged people involved in a huge conspiracy.",
+    "year": "2022",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gJDvYUJcPEDJzB3SnQokifPUtRF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ztLZyHlC892o7lp5jIf4Y1hRnRO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vxwcPdH0JyyMjjyuJ1ApMAQ8jwr.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 71,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "135340",
+    "tmdbId": 135340,
+    "imdbId": "tt14979052",
+    "type": "tv",
+    "title": "Happiness",
+    "overview": "A new type of deadly virus spread throughout the city, and the apartment where has different social classes of people is sealed off. With the fear of the virus, and the conflicts of the different classes, the residents have to spend and survive in the new habitation.",
+    "year": "2021",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tU1naKQs9Q0r5Uw9dy0PPUre0hq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/i7l9C11wZ44e7nUqqlBIxbv3GcN.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/onhPkTKnMLgyDlyOMql5ZR74039.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 73,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "233833",
+    "tmdbId": 233833,
+    "imdbId": "tt39369595",
+    "type": "tv",
+    "title": "In Your Radiant Season",
+    "overview": "Chan lives every day like it is summer vacation. Haran is trapped in a lonely winter. When their forgotten past reunites them, Chan is determined to gift her another spring. Through laughter and tears, they face winter together and reach their spring in this heartwarming romance.",
+    "year": "2026",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/35UAIEtQQsjVl38GVPvbqc00pcJ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pHhGVPOi9qI6CVYIrgZ2VWflg0u.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nU5zUEgqx8JkZGCTLaW98E9WgN1.png",
+    "certificate": "PG13",
+    "runTimeMinutes": 71,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -1680,27 +1701,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "233833",
-    "tmdbId": 233833,
-    "imdbId": "tt39369595",
-    "type": "tv",
-    "title": "In Your Radiant Season",
-    "overview": "Chan lives every day like it is summer vacation. Haran is trapped in a lonely winter. When their forgotten past reunites them, Chan is determined to gift her another spring. Through laughter and tears, they face winter together and reach their spring in this heartwarming romance.",
-    "year": "2026",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/35UAIEtQQsjVl38GVPvbqc00pcJ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pHhGVPOi9qI6CVYIrgZ2VWflg0u.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/nU5zUEgqx8JkZGCTLaW98E9WgN1.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 71,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "92983",
     "tmdbId": 92983,
     "imdbId": "tt8523042",
@@ -1737,6 +1737,27 @@
     "runTimeMinutes": 72,
     "primaryGenre": "Action & Adventure",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "116612",
+    "tmdbId": 116612,
+    "imdbId": "tt13634872",
+    "type": "tv",
+    "title": "Beyond Evil",
+    "overview": "As a killing resembling a cold case resurfaces in a small town, the chase for the truth falls on two policemen who each harbor secrets of their own.",
+    "year": "2021",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qvR2V6BlXrJ7VTuhEfnXc4rTJTR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qCKFi1v109vOEHlc02AJFpBcS79.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pQTMffzibhGIePqyZa5xSjlEpRi.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 79,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "KR"
     ],
@@ -1884,6 +1905,27 @@
     "runTimeMinutes": 92,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "326975",
+    "tmdbId": 326975,
+    "imdbId": "tt50828583",
+    "type": "tv",
+    "title": "What a Boss Wants",
+    "overview": "A struggling CEO's only hope to turn his career around lies in an indie singer – but neither of them expected to fall for each other.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1lrHuB1zHomAa4CIbfIrgkmftBA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ypJyuwEqvF60u3H1yprnrYZPtw9.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/c2Etry6Sci6Eqzvot53ztQzVPgR.png",
+    "certificate": "15",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
     ],
@@ -2289,27 +2331,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "286360",
-    "tmdbId": 286360,
-    "imdbId": "tt36270432",
-    "type": "tv",
-    "title": "Notes from the Last Row",
-    "overview": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dtugCr76ebFCPKU0QS5GZY2uKn0.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 70,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "314939",
     "tmdbId": 314939,
     "imdbId": "tt43736405",
@@ -2367,27 +2388,6 @@
     "runTimeMinutes": 70,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "135238",
-    "tmdbId": 135238,
-    "imdbId": "tt22352854",
-    "type": "tv",
-    "title": "Gyeongseong Creature",
-    "overview": "Gyeongseong, 1945. In Seoul's grim era under colonial rule, an entrepreneur and a sleuth fight for survival and face a monster born out of human greed.",
-    "year": "2023",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5wliFAD8Pjjj0YYSmupqjOldnWt.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/peVe0NQNdZMXwtTohnv8iwJQb2d.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1iW1q4u7zRb56UH1gUJFe7QFKy9.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Sci-Fi & Fantasy",
-    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -2520,6 +2520,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "67018",
+    "tmdbId": 67018,
+    "imdbId": "tt5766194",
+    "type": "tv",
+    "title": "The Legend of the Blue Sea",
+    "overview": "A mermaid from the Joseon period ends up in present-day Seoul, where she crosses paths with a swindler who may have ties to someone from her past.",
+    "year": "2016",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cHrhnci45nyoqctI33lgB0iX9Zy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AndNIZzaDAcLlk11KjZy2TZS07Y.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/l9pbHIKjKo0wzpnBMS3im3pQwjz.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 61,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "307106",
     "tmdbId": 307106,
     "imdbId": "tt39087958",
@@ -2541,21 +2562,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "219651",
-    "tmdbId": 219651,
-    "imdbId": "tt26653824",
+    "id": "108284",
+    "tmdbId": 108284,
+    "imdbId": "tt12879418",
     "type": "tv",
-    "title": "Welcome to Samdal-ri",
-    "overview": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance.",
-    "year": "2023",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/98IvA2i0PsTY8CThoHByCKOEAjz.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jPTwLNzWGvJzbxjVbpqGaF5kB1k.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9ZSkQOkA0h0XU7fonDTAprY3X66.png",
+    "title": "Tale of the Nine Tailed",
+    "overview": "A TV producer discovers a secret supernatural world as she becomes entangled with a former deity who's spent centuries searching for his lost lover.",
+    "year": "2020",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v7VEIX1yOcFWY17eUprNhAS9xEp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oPJQvS8Xyg7chAX0jQoC2smqMxv.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3CEEgSitIV4CwSuKNzVMOnPe9zP.png",
     "certificate": "TV-14",
-    "runTimeMinutes": 76,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
+    "runTimeMinutes": 80,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -2638,27 +2659,6 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/ymBkaDMh7gbXMjmRAgGdpUBH4S2.png",
     "certificate": "15",
     "runTimeMinutes": 88,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "129478",
-    "tmdbId": 129478,
-    "imdbId": "tt14609428",
-    "type": "tv",
-    "title": "The King's Affection",
-    "overview": "When the crown prince is killed, his twin sister assumes the throne while trying to keep her identity and affection for her first love a royal secret.",
-    "year": "2021",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2Qim2grFzfNJ4h3QSTzxi8CsKdG.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4r7scgI5aUrShN0YzriAatWd15e.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jEaIdhUnI2CTNxqXBAlz8q3vxQ9.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 67,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
@@ -2751,21 +2751,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "294095",
-    "tmdbId": 294095,
-    "imdbId": "tt43616775",
+    "id": "135238",
+    "tmdbId": 135238,
+    "imdbId": "tt22352854",
     "type": "tv",
-    "title": "A Bona Fide Killer",
-    "overview": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/e9ziA4Y6md4Ytr62r5y9vRdv4ll.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6xQDL4hDXOFVaaEaIgFX0gfvXgs.png",
+    "title": "Gyeongseong Creature",
+    "overview": "Gyeongseong, 1945. In Seoul's grim era under colonial rule, an entrepreneur and a sleuth fight for survival and face a monster born out of human greed.",
+    "year": "2023",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5wliFAD8Pjjj0YYSmupqjOldnWt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/peVe0NQNdZMXwtTohnv8iwJQb2d.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1iW1q4u7zRb56UH1gUJFe7QFKy9.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 76,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Action & Adventure",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -2793,21 +2793,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "99489",
-    "tmdbId": 99489,
-    "imdbId": "tt13067118",
+    "id": "129478",
+    "tmdbId": 129478,
+    "imdbId": "tt14609428",
     "type": "tv",
-    "title": "The Penthouse",
-    "overview": "Three women who live at Seoul's most luxurious penthouse apartment will stop at nothing to protect their status and their children's futures. But a murder at Hera leaves one mom questioning her place in this elite society and puts her on the road for revenge.",
-    "year": "2020",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/wybv1VgIOMhcHdU3ooikn2LuR1o.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lUseDQFZoge6GR1F6dGtaARiF7M.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/phNCvOZkzxWk24oSWvxIfCusbnt.png",
-    "certificate": "MA15+",
-    "runTimeMinutes": 70,
+    "title": "The King's Affection",
+    "overview": "When the crown prince is killed, his twin sister assumes the throne while trying to keep her identity and affection for her first love a royal secret.",
+    "year": "2021",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2Qim2grFzfNJ4h3QSTzxi8CsKdG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4r7scgI5aUrShN0YzriAatWd15e.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jEaIdhUnI2CTNxqXBAlz8q3vxQ9.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 67,
     "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -2982,27 +2982,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "299365",
-    "tmdbId": 299365,
-    "imdbId": "tt42206645",
-    "type": "tv",
-    "title": "Reborn Rookie",
-    "overview": "After a powerful conglomerate chairman is betrayed by his children and wakes up in the body of a young soccer player, he uses his business genius and athletic physique to seek ultimate revenge against his family.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kPHv37XVpyWCsae3gtHujw1wPyW.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nxOsQE8UrifZpQ9hcZ7xjMHEbmn.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mI3fpKc3ztK7FRfFXcjksMu3whn.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 64,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "236356",
     "tmdbId": 236356,
     "imdbId": "tt31510539",
@@ -3018,6 +2997,27 @@
     "runTimeMinutes": 66,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "286360",
+    "tmdbId": 286360,
+    "imdbId": "tt36270432",
+    "type": "tv",
+    "title": "Notes from the Last Row",
+    "overview": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dtugCr76ebFCPKU0QS5GZY2uKn0.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 70,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -3234,6 +3234,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "294095",
+    "tmdbId": 294095,
+    "imdbId": "tt43616775",
+    "type": "tv",
+    "title": "A Bona Fide Killer",
+    "overview": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e9ziA4Y6md4Ytr62r5y9vRdv4ll.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6xQDL4hDXOFVaaEaIgFX0gfvXgs.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 76,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "274875",
     "tmdbId": 274875,
     "imdbId": "tt37492797",
@@ -3270,27 +3291,6 @@
     "runTimeMinutes": 62,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "67018",
-    "tmdbId": 67018,
-    "imdbId": "tt5766194",
-    "type": "tv",
-    "title": "The Legend of the Blue Sea",
-    "overview": "A mermaid from the Joseon period ends up in present-day Seoul, where she crosses paths with a swindler who may have ties to someone from her past.",
-    "year": "2016",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cHrhnci45nyoqctI33lgB0iX9Zy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AndNIZzaDAcLlk11KjZy2TZS07Y.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/l9pbHIKjKo0wzpnBMS3im3pQwjz.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 61,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -3375,27 +3375,6 @@
     "runTimeMinutes": 58,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "135897",
-    "tmdbId": 135897,
-    "imdbId": "tt15026724",
-    "type": "tv",
-    "title": "Our Beloved Summer",
-    "overview": "Years after filming a viral documentary in high school, two bickering ex-lovers get pulled back in front of the camera — and into each other's lives.",
-    "year": "2021",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/bA15g6OLmhQ2HkURRaCztA2jwqI.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/A4WAgjXnuCHWdY5TYyLf2wvAIPD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/oY6y3fy6wfhByKgYe8T3Wn2cIyC.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 63,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -3565,48 +3544,6 @@
     "runTimeMinutes": 95,
     "primaryGenre": "Mystery",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "108284",
-    "tmdbId": 108284,
-    "imdbId": "tt12879418",
-    "type": "tv",
-    "title": "Tale of the Nine Tailed",
-    "overview": "A TV producer discovers a secret supernatural world as she becomes entangled with a former deity who's spent centuries searching for his lost lover.",
-    "year": "2020",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/v7VEIX1yOcFWY17eUprNhAS9xEp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oPJQvS8Xyg7chAX0jQoC2smqMxv.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3CEEgSitIV4CwSuKNzVMOnPe9zP.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 80,
-    "primaryGenre": "Sci-Fi & Fantasy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "282810",
-    "tmdbId": 282810,
-    "imdbId": "tt38973594",
-    "type": "tv",
-    "title": "The Judge Returns",
-    "overview": "The return of corrupt judge Lee Han-young, who was a slave to a large law firm, to the past 10 years ago. He makes new choices to punish evil and implement justice.",
-    "year": "2026",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xWYVlBIWrpdiGnSRfLgZIxf2V11.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/l3qDk8o59jgLfO5HBAJKpCwMAld.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/56xJPOg2TEzmWxBtUlfjEKljmgc.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 75,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "KR"
     ],
@@ -3865,6 +3802,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "99489",
+    "tmdbId": 99489,
+    "imdbId": "tt13067118",
+    "type": "tv",
+    "title": "The Penthouse",
+    "overview": "Three women who live at Seoul's most luxurious penthouse apartment will stop at nothing to protect their status and their children's futures. But a murder at Hera leaves one mom questioning her place in this elite society and puts her on the road for revenge.",
+    "year": "2020",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wybv1VgIOMhcHdU3ooikn2LuR1o.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lUseDQFZoge6GR1F6dGtaARiF7M.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/phNCvOZkzxWk24oSWvxIfCusbnt.png",
+    "certificate": "MA15+",
+    "runTimeMinutes": 70,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "127358",
     "tmdbId": 127358,
     "imdbId": "tt14482296",
@@ -3949,27 +3907,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "326975",
-    "tmdbId": 326975,
-    "imdbId": "tt50828583",
-    "type": "tv",
-    "title": "What a Boss Wants",
-    "overview": "A struggling CEO's only hope to turn his career around lies in an indie singer – but neither of them expected to fall for each other.",
-    "year": "2026",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1lrHuB1zHomAa4CIbfIrgkmftBA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ypJyuwEqvF60u3H1yprnrYZPtw9.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/c2Etry6Sci6Eqzvot53ztQzVPgR.png",
-    "certificate": "15",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "293608",
     "tmdbId": 293608,
     "imdbId": "tt39219419",
@@ -4012,6 +3949,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "219651",
+    "tmdbId": 219651,
+    "imdbId": "tt26653824",
+    "type": "tv",
+    "title": "Welcome to Samdal-ri",
+    "overview": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance.",
+    "year": "2023",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/98IvA2i0PsTY8CThoHByCKOEAjz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jPTwLNzWGvJzbxjVbpqGaF5kB1k.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9ZSkQOkA0h0XU7fonDTAprY3X66.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 76,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "237565",
     "tmdbId": 237565,
     "imdbId": "tt30365813",
@@ -4033,19 +3991,19 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "209502",
-    "tmdbId": 209502,
-    "imdbId": "tt29006388",
+    "id": "299764",
+    "tmdbId": 299764,
+    "imdbId": "tt50901064",
     "type": "tv",
-    "title": "A Good Day to be a Dog",
-    "overview": "Hae-na who is bound to inherit her family curse which is turning into a dog after getting her first kiss. The only way to break the curse is to get a second kiss. The problem is the guy who gave Hae-na her first kiss is afraid of dogs.",
-    "year": "2023",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yzrgREOGseOgCtPbfoE3uW9Xuvq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zfGAkCE73Hj45hrAVfYWhkbv4f7.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/7YVAIqiZP7Fn6b0CQDc3OkRJf3I.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 62,
+    "title": "Happy Anding",
+    "overview": "The story of three unknown comedians who are running towards their dreams and a woman whose life has collapsed, getting back up and finding her dream.",
+    "year": "2026",
+    "rating": 5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4fjhWeTNyTz0ElvDpjOthABNp3g.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg",
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 69,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
     "originCountries": [
@@ -4159,21 +4117,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "313738",
-    "tmdbId": 313738,
-    "imdbId": "tt50776122",
+    "id": "209502",
+    "tmdbId": 209502,
+    "imdbId": "tt29006388",
     "type": "tv",
-    "title": "One of a Kind Romance",
-    "overview": "A part-time job worker and an actor share a secret past connection – but when their paths cross again, they face a furious stalker.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zBTSQ6FA4b3j5kzpHB0gO1y8pf6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4LG8B2AkdFNidV8EQn6J3GH68lF.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3qHaEsUjA9lFBXnNuvWZCxL9vsS.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
+    "title": "A Good Day to be a Dog",
+    "overview": "Hae-na who is bound to inherit her family curse which is turning into a dog after getting her first kiss. The only way to break the curse is to get a second kiss. The problem is the guy who gave Hae-na her first kiss is afraid of dogs.",
+    "year": "2023",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yzrgREOGseOgCtPbfoE3uW9Xuvq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zfGAkCE73Hj45hrAVfYWhkbv4f7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7YVAIqiZP7Fn6b0CQDc3OkRJf3I.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
     ],
@@ -4264,48 +4222,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "215471",
-    "tmdbId": 215471,
-    "imdbId": "tt26228312",
-    "type": "tv",
-    "title": "Call It Love",
-    "overview": "When her family becomes suddenly homeless, Woojoo decides on revenge for all the injustices she has been put through. However, her supposed foe, Dongjin, is a heart-wrenchingly lonely and gentle soul.",
-    "year": "2023",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/m7xiLb8mLyHHgThJICIPCsSq1qR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Yi0rIMX6jdst39Wk0jaUzrIxuZ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/lU2BqJu4sZ7bvJRnLyzultUGYHx.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 69,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "287009",
-    "tmdbId": 287009,
-    "imdbId": "tt39184653",
-    "type": "tv",
-    "title": "Doctor on the Edge",
-    "overview": "In South Korea, military service is mandatory for all men. But a select few—like privileged medical students—can serve as public health doctors instead. This is the story of those privileged few. Do Ji-ui, a plastic surgeon, is assigned to Pyeondong-do, an isolated island no one wants to go to. From the very first day, ominous signs begin to appear. Can he survive a full year on this hellish island and make it out alive—or will the island break him before he can hold the line?",
-    "year": "2026",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7KpvkMnbRsyrAlnrZpbnEWC42AE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pgQOVZ0XelypWRHKu4rhLFkYp3y.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 64,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "197078",
     "tmdbId": 197078,
     "imdbId": "tt23788642",
@@ -4342,6 +4258,48 @@
     "runTimeMinutes": 61,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "316197",
+    "tmdbId": 316197,
+    "imdbId": "tt43088191",
+    "type": "tv",
+    "title": "Dive into You",
+    "overview": "An actress and her twin brother slip through time – and swap bodies – to save their friend's life.",
+    "year": "2026",
+    "rating": 6.889,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6OAuQOGqjYY1JXbkTlWz4Mm2Kmi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/63LIvsishvTM8Zves4LrC0NQenk.png",
+    "certificate": "15",
+    "runTimeMinutes": 86,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "215471",
+    "tmdbId": 215471,
+    "imdbId": "tt26228312",
+    "type": "tv",
+    "title": "Call It Love",
+    "overview": "When her family becomes suddenly homeless, Woojoo decides on revenge for all the injustices she has been put through. However, her supposed foe, Dongjin, is a heart-wrenchingly lonely and gentle soul.",
+    "year": "2023",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/m7xiLb8mLyHHgThJICIPCsSq1qR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Yi0rIMX6jdst39Wk0jaUzrIxuZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/lU2BqJu4sZ7bvJRnLyzultUGYHx.png",
+    "certificate": "PG13",
+    "runTimeMinutes": 69,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -4426,27 +4384,6 @@
     "runTimeMinutes": 61,
     "primaryGenre": "Drama",
     "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "202318",
-    "tmdbId": 202318,
-    "imdbId": "tt24578016",
-    "type": "tv",
-    "title": "Crash Course in Romance",
-    "overview": "The series follows the bittersweet relationship between a banchan shop owner whose daughter enters the war of Korea's college entrance exams, and a top hagwon instructor.",
-    "year": "2023",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/88rQREli2xtoDV6HToJysp71ZL7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o3tS28maAJTDt9Zmnn4JvNv2Hix.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/x0Lornpp68Qqho1NqmXc3DGnGYk.png",
-    "certificate": "15",
-    "runTimeMinutes": 77,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
     ],
@@ -4783,27 +4720,6 @@
     "runTimeMinutes": 67,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "214528",
-    "tmdbId": 214528,
-    "imdbId": "tt28197611",
-    "type": "tv",
-    "title": "Jeongnyeon: The Star is Born",
-    "overview": "The 1950s were an era filled with desire and aspiration, despite the aftermath of the Korean War. Jeongnyeon, a girl with a gifted voice, embarks on a journey to become the best actor of gukgeuk, or Korean female classical opera, where she encounters competition, solidarity, and growth.",
-    "year": "2024",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6Iyr6TCx477b8HSgG0fXF4hSuIa.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eQTBKvOqxaO4PBxs7rMj5MRw7Eb.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9zKdVGS5UFkWTUZ48ZfOWfH5jWJ.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 75,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -8393,6 +8309,90 @@
     "logoUrl": null,
     "certificate": "15",
     "runTimeMinutes": 60,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "18618",
+    "tmdbId": 18618,
+    "imdbId": "tt3444304",
+    "type": "tv",
+    "title": "Family Outing",
+    "overview": "Family Outing Season 1 was a South Korean variety show; a part of SBS's Good Sunday lineup, along with Gold Miss is Coming. It was first aired on June 15, 2008, and was one of the top rated programs on Sunday Korean television. In each episode, the \"Family\" travels to different parts of South Korea and takes care of the house of an elderly family while that family goes on a vacation. The \"Family\" then accomplishes the tasks left for them by the house's owners. The first season ended on February 14, 2010, and a second season featuring a brand new cast, production team, and concept, aired until July 11, 2010.",
+    "year": "2008",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xeRfAINpyyFp4A0NbKInfcbrrBe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dd4hzWB9uhxa3fgsznIIzQ54Wsj.jpg",
+    "logoUrl": null,
+    "certificate": "12",
+    "runTimeMinutes": 90,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Reality",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "40017",
+    "tmdbId": 40017,
+    "imdbId": "tt2424754",
+    "type": "tv",
+    "title": "Birdie Buddy",
+    "overview": "A former PGA champion with a mysterious past transforms two contrasting women into golf's next rising stars, challenging their limits and redefining their destinies.",
+    "year": "2011",
+    "rating": 5.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ibfoqBOb5BxvsqAkGhoT8XJRIB6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xHHd9XE96zbIC5zdCJM8kG0RZJ8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/llYdzQ4xYLC9LPLP0F1SWkBQqSL.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 46,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Romance",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "61009",
+    "tmdbId": 61009,
+    "imdbId": "tt3737080",
+    "type": "tv",
+    "title": "Hotel King",
+    "overview": "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family’s legacy.",
+    "year": "2014",
+    "rating": 7.618,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pXRGHDAtyAS2oyieaWwfhtn4kYJ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f9bCFhqXPFnZOCNjPUbgrzIgnp3.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/blwOf4VCGwNws8YhkH7dxCaUiy6.png",
+    "certificate": "15",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "67615",
+    "tmdbId": 67615,
+    "imdbId": "tt5124680",
+    "type": "tv",
+    "title": "Wonderful Days",
+    "overview": "Dong-Suk grew up as a smart young boy, but came from a poor family background. He is now a successful prosecutor and comes back to his hometown for the first time in 14 years. There, he happens to meet his first love Hae-Won and falls in love with her all over again.",
+    "year": "2014",
+    "rating": 3.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gkLVekIE4mBBlCSKRWy14kx6Hs8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5zbx4j4FH0Xaw5KQnIHRiySYhdN.jpg",
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 0,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
