@@ -526,6 +526,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "9021",
+    "tmdbId": 9021,
+    "imdbId": "tt0304669",
+    "type": "movie",
+    "title": "The Santa Clause 2",
+    "overview": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig.",
+    "year": "2002",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ycQyXPqcTOgBNVDCTBTHBqsAbOk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bGSBTyHXDUxEMtd4VuBqvZOpq45.png",
+    "certificate": "G",
+    "runTimeMinutes": 104,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1465063",
     "tmdbId": 1465063,
     "imdbId": "tt36583977",
@@ -568,27 +589,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1084244",
-    "tmdbId": 1084244,
-    "imdbId": "tt29355505",
-    "type": "movie",
-    "title": "Toy Story 5",
-    "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
-    "certificate": "U",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1228710",
     "tmdbId": 1228710,
     "imdbId": "tt30825738",
@@ -625,27 +625,6 @@
     "runTimeMinutes": 93,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2493",
-    "tmdbId": 2493,
-    "imdbId": "tt0093779",
-    "type": "movie",
-    "title": "The Princess Bride",
-    "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
-    "year": "1987",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dOxe2Jeyol7u9pUDqd4iVq2KLIV.png",
-    "certificate": "PG",
-    "runTimeMinutes": 99,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -707,6 +686,27 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/bOGxeKZq25msqyZN0VFy71Bixmg.png",
     "certificate": "PG",
     "runTimeMinutes": 96,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1084244",
+    "tmdbId": 1084244,
+    "imdbId": "tt29355505",
+    "type": "movie",
+    "title": "Toy Story 5",
+    "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
+    "certificate": "U",
+    "runTimeMinutes": 102,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
     "originCountries": [
@@ -883,6 +883,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "2493",
+    "tmdbId": 2493,
+    "imdbId": "tt0093779",
+    "type": "movie",
+    "title": "The Princess Bride",
+    "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+    "year": "1987",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dOxe2Jeyol7u9pUDqd4iVq2KLIV.png",
+    "certificate": "PG",
+    "runTimeMinutes": 99,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "879",
     "tmdbId": 879,
     "imdbId": "tt0102057",
@@ -1002,27 +1023,6 @@
     "certificate": "PG",
     "runTimeMinutes": 114,
     "primaryGenre": "Adventure",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "9021",
-    "tmdbId": 9021,
-    "imdbId": "tt0304669",
-    "type": "movie",
-    "title": "The Santa Clause 2",
-    "overview": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig.",
-    "year": "2002",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ycQyXPqcTOgBNVDCTBTHBqsAbOk.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bGSBTyHXDUxEMtd4VuBqvZOpq45.png",
-    "certificate": "G",
-    "runTimeMinutes": 104,
-    "primaryGenre": "Fantasy",
     "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
@@ -1234,27 +1234,6 @@
     "runTimeMinutes": 100,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1684294",
-    "tmdbId": 1684294,
-    "imdbId": "tt46666760",
-    "type": "movie",
-    "title": "Three Generations, One Christmas",
-    "overview": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank—a legendary song-and-dance man—prepares to sell the family’s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving — and how faith, family, and home can quietly lead us back to where we belong.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/z7q3dah78by61ufMSaF0tqlZqUq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4SaOeGPnXblIq22xVMnf9KXDr5v.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 85,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -1914,6 +1893,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "929340",
+    "tmdbId": 929340,
+    "imdbId": "tt17220704",
+    "type": "movie",
+    "title": "A Christmas Story Christmas",
+    "overview": "Follows Ralphie, now adult, who returns to the house on Cleveland Street to give his kids a magical Christmas like the one he had as a child, reconnecting with childhood friends, and reconciling the passing of his Old Man.",
+    "year": "2022",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5QeoDiiIFY9VF87Rm79WpCFZbwf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/txIt41UgDBJsZ7W33bhXjdqUIv8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/txgpBsWqwGBpD1SeS7UdZ2jXXYd.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1022964",
     "tmdbId": 1022964,
     "imdbId": "tt21328106",
@@ -2019,27 +2019,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "809",
-    "tmdbId": 809,
-    "imdbId": "tt0298148",
-    "type": "movie",
-    "title": "Shrek 2",
-    "overview": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
-    "year": "2004",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3xIgLhQhqQOeRXbYIOi4rYkFulH.png",
-    "certificate": "PG",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "277834",
     "tmdbId": 277834,
     "imdbId": "tt3521164",
@@ -2125,6 +2104,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "809",
+    "tmdbId": 809,
+    "imdbId": "tt0298148",
+    "type": "movie",
+    "title": "Shrek 2",
+    "overview": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
+    "year": "2004",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3xIgLhQhqQOeRXbYIOi4rYkFulH.png",
+    "certificate": "PG",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "9820",
     "tmdbId": 9820,
     "imdbId": "tt0120783",
@@ -2161,27 +2161,6 @@
     "runTimeMinutes": 25,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "11528",
-    "tmdbId": 11528,
-    "imdbId": "tt0108037",
-    "type": "movie",
-    "title": "The Sandlot",
-    "overview": "During a summer of friendship and adventure, one boy becomes a part of the gang, nine boys become a team and their leader becomes a legend by confronting the terrifying mystery beyond the right field wall.",
-    "year": "1993",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mT7EdprRuIvlgFNyFclMOjbmSF7.png",
-    "certificate": "PG",
-    "runTimeMinutes": 101,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -2329,48 +2308,6 @@
     "runTimeMinutes": 90,
     "primaryGenre": "Action",
     "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "11846",
-    "tmdbId": 11846,
-    "imdbId": "tt0101862",
-    "type": "movie",
-    "title": "Father of the Bride",
-    "overview": "George Banks is an ordinary, middle-class man whose 22 year-old daughter Annie has decided to marry a man from an upper-class family, but George can't think of what life would be like without his daughter. His wife tries to make him happy for Annie, but when the wedding takes place at their home and a foreign wedding planner takes over the ceremony, he becomes slightly insane.",
-    "year": "1991",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hWUUxtDEhbmii3vrcnPmP5eehPS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wgRG3Vrpcnahbu6KLvkJyPxHi0y.png",
-    "certificate": "PG",
-    "runTimeMinutes": 105,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "929340",
-    "tmdbId": 929340,
-    "imdbId": "tt17220704",
-    "type": "movie",
-    "title": "A Christmas Story Christmas",
-    "overview": "Follows Ralphie, now adult, who returns to the house on Cleveland Street to give his kids a magical Christmas like the one he had as a child, reconnecting with childhood friends, and reconciling the passing of his Old Man.",
-    "year": "2022",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5QeoDiiIFY9VF87Rm79WpCFZbwf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/txIt41UgDBJsZ7W33bhXjdqUIv8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/txgpBsWqwGBpD1SeS7UdZ2jXXYd.png",
-    "certificate": "PG",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -2729,27 +2666,6 @@
     "runTimeMinutes": 88,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "9487",
-    "tmdbId": 9487,
-    "imdbId": "tt0120623",
-    "type": "movie",
-    "title": "A Bug's Life",
-    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
-    "year": "1998",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
-    "certificate": "G",
-    "runTimeMinutes": 95,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -3218,6 +3134,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "9487",
+    "tmdbId": 9487,
+    "imdbId": "tt0120623",
+    "type": "movie",
+    "title": "A Bug's Life",
+    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
+    "year": "1998",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
+    "certificate": "G",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "399174",
     "tmdbId": 399174,
     "imdbId": "tt5104604",
@@ -3365,27 +3302,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "420817",
-    "tmdbId": 420817,
-    "imdbId": "tt6139732",
-    "type": "movie",
-    "title": "Aladdin",
-    "overview": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
-    "year": "2019",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1zxVrk9T2TZhWUfy8n00lOc2htB.png",
-    "certificate": "U",
-    "runTimeMinutes": 127,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "3933",
     "tmdbId": 3933,
     "imdbId": "tt0121164",
@@ -3400,6 +3316,27 @@
     "certificate": "PG",
     "runTimeMinutes": 77,
     "primaryGenre": "Romance",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "420817",
+    "tmdbId": 420817,
+    "imdbId": "tt6139732",
+    "type": "movie",
+    "title": "Aladdin",
+    "overview": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
+    "year": "2019",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rVqY0Bo4Npf6EIONUROxjYAJfmD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1zxVrk9T2TZhWUfy8n00lOc2htB.png",
+    "certificate": "U",
+    "runTimeMinutes": 127,
+    "primaryGenre": "Adventure",
     "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
@@ -3743,6 +3680,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "11528",
+    "tmdbId": 11528,
+    "imdbId": "tt0108037",
+    "type": "movie",
+    "title": "The Sandlot",
+    "overview": "During a summer of friendship and adventure, one boy becomes a part of the gang, nine boys become a team and their leader becomes a legend by confronting the terrifying mystery beyond the right field wall.",
+    "year": "1993",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mT7EdprRuIvlgFNyFclMOjbmSF7.png",
+    "certificate": "PG",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "9598",
     "tmdbId": 9598,
     "imdbId": "tt0112431",
@@ -4058,27 +4016,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "10192",
-    "tmdbId": 10192,
-    "imdbId": "tt0892791",
-    "type": "movie",
-    "title": "Shrek Forever After",
-    "overview": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love.",
-    "year": "2010",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fs76dB7Q8QDeVLIBEc4Psh9axbK.png",
-    "certificate": "PG",
-    "runTimeMinutes": 93,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "10439",
     "tmdbId": 10439,
     "imdbId": "tt0107120",
@@ -4178,6 +4115,69 @@
     "runTimeMinutes": 90,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "10414",
+    "tmdbId": 10414,
+    "imdbId": "tt0104868",
+    "type": "movie",
+    "title": "The Mighty Ducks",
+    "overview": "After reckless young lawyer Gordon Bombay gets arrested for drunk driving, he must coach a kids hockey team for his community service. Gordon has experience on the ice, but isn't eager to return to hockey, a point hit home by his tense dealings with his own former coach, Jack Reilly. The reluctant Gordon eventually grows to appreciate his team, which includes promising young Charlie Conway, and leads them to take on Reilly's tough players.",
+    "year": "1992",
+    "rating": 6.615,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zxaCHxKDFNi6frh1Q0dj19L216o.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5Im6DRMxV9tnrPL5B9OCVP32AkO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kGAFHJvB6l9BWaXRUPIXf5XbuRV.png",
+    "certificate": "PG",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "49013",
+    "tmdbId": 49013,
+    "imdbId": "tt1216475",
+    "type": "movie",
+    "title": "Cars 2",
+    "overview": "Star race car Lightning McQueen and his pal Mater head overseas to compete in the World Grand Prix race. But the road to the championship becomes rocky as Mater gets caught up in an intriguing adventure of his own: international espionage.",
+    "year": "2011",
+    "rating": 6.203,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/robYRZk9LxJTwD7GlZCginji5k.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xSDu2zGuG0Ji2sEAZZNmyhQtaiU.png",
+    "certificate": "G",
+    "runTimeMinutes": 106,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "508943",
+    "tmdbId": 508943,
+    "imdbId": "tt12801262",
+    "type": "movie",
+    "title": "Luca",
+    "overview": "Luca and his best friend Alberto experience an unforgettable summer on the Italian Riviera. But all the fun is threatened by a deeply-held secret: they are sea monsters from another world just below the water’s surface.",
+    "year": "2021",
+    "rating": 7.764,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9x4i9uKGXt8IiiIF5Ey0DIoY738.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1k0lYEyYy60L9yjnzKHHP9b5OIa.png",
+    "certificate": "PG",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
