@@ -5357,6 +5357,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "70744",
+    "tmdbId": 70744,
+    "imdbId": "tt6300100",
+    "type": "tv",
+    "title": "My Secret Romance",
+    "overview": "A partying chaebol has a one-night stand with a beautiful girl. When she joins his company years later, it is difficult to hide their secret romance.",
+    "year": "2017",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/j7AM5lQS18jQUtrfWsKzOqDy1VQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/A4T1jR9AR3Fyybr0jcaVxVCnT8o.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wa5Zil41Gqs3TwxyWwWEHmyKsmt.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "119955",
     "tmdbId": 119955,
     "imdbId": "tt15758760",
@@ -5826,7 +5847,7 @@
     "title": "The Scarecrow",
     "overview": "A fiercely competitive police officer and an idealistic prosecutor, former high school classmates, reunite while investigating a nationwide serial murder case, pulling them into both a dangerous pursuit and an unresolved personal past.",
     "year": "2026",
-    "rating": 8.2,
+    "rating": 8.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/4buHiyaXkkzIdFDu66GOhvXEqbK.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/dfLjomSCGwjDe1fQy1QZBHNqgDS.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/f5yf5CWLiZTFLF09ciliDjrmk39.png",
@@ -6239,6 +6260,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "294095",
+    "tmdbId": 294095,
+    "imdbId": "tt43616775",
+    "type": "tv",
+    "title": "A Bona Fide Killer",
+    "overview": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e9ziA4Y6md4Ytr62r5y9vRdv4ll.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6xQDL4hDXOFVaaEaIgFX0gfvXgs.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 76,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "310800",
     "tmdbId": 310800,
     "imdbId": "tt39303992",
@@ -6407,21 +6449,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "294095",
-    "tmdbId": 294095,
-    "imdbId": "tt43616775",
+    "id": "155231",
+    "tmdbId": 155231,
+    "imdbId": "tt20869584",
     "type": "tv",
-    "title": "A Bona Fide Killer",
-    "overview": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/e9ziA4Y6md4Ytr62r5y9vRdv4ll.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6xQDL4hDXOFVaaEaIgFX0gfvXgs.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 76,
+    "title": "Link: Eat, Love, Kill",
+    "overview": "Eun Gye-hoon, a famous chef, opens a restaurant in a town he lived when he was a little kid. In the past, he had a twin sister. But after a traumatic incident tat the hometown, the family lost her. He used to have a strong emotional link to his sister, able to synchronize with any kinds of feelings she was having. When Noh Da-hyun, a young woman in need of help, visits him one day, Gye-hoon starts to feel that strong link again.",
+    "year": "2022",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lyQQFIbDsdSBYpxG2EcS7gGEZ5j.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nNB8ST1cCslJLPI9Uhn5uVht2Dd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ySzMSCv5EQcA1SgnH5QhwPbC7kZ.png",
+    "certificate": "15",
+    "runTimeMinutes": 66,
     "primaryGenre": "Drama",
-    "secondaryGenre": "Action & Adventure",
+    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -6611,27 +6653,6 @@
     "runTimeMinutes": 61,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "155231",
-    "tmdbId": 155231,
-    "imdbId": "tt20869584",
-    "type": "tv",
-    "title": "Link: Eat, Love, Kill",
-    "overview": "Eun Gye-hoon, a famous chef, opens a restaurant in a town he lived when he was a little kid. In the past, he had a twin sister. But after a traumatic incident tat the hometown, the family lost her. He used to have a strong emotional link to his sister, able to synchronize with any kinds of feelings she was having. When Noh Da-hyun, a young woman in need of help, visits him one day, Gye-hoon starts to feel that strong link again.",
-    "year": "2022",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lyQQFIbDsdSBYpxG2EcS7gGEZ5j.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nNB8ST1cCslJLPI9Uhn5uVht2Dd.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ySzMSCv5EQcA1SgnH5QhwPbC7kZ.png",
-    "certificate": "15",
-    "runTimeMinutes": 66,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -7310,6 +7331,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "215471",
+    "tmdbId": 215471,
+    "imdbId": "tt26228312",
+    "type": "tv",
+    "title": "Call It Love",
+    "overview": "When her family becomes suddenly homeless, Woojoo decides on revenge for all the injustices she has been put through. However, her supposed foe, Dongjin, is a heart-wrenchingly lonely and gentle soul.",
+    "year": "2023",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/m7xiLb8mLyHHgThJICIPCsSq1qR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Yi0rIMX6jdst39Wk0jaUzrIxuZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/lU2BqJu4sZ7bvJRnLyzultUGYHx.png",
+    "certificate": "PG13",
+    "runTimeMinutes": 69,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "233205",
     "tmdbId": 233205,
     "imdbId": "tt29833806",
@@ -7325,6 +7367,27 @@
     "runTimeMinutes": 73,
     "primaryGenre": "Drama",
     "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "275102",
+    "tmdbId": 275102,
+    "imdbId": "tt36347588",
+    "type": "tv",
+    "title": "The Scandal",
+    "overview": "In Joseon, a secret proposal ignites hidden desires in a gifted noblewoman, a famed lover and an unsuspecting lady caught in their dangerous game.",
+    "year": "2026",
+    "rating": 6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4TU0PcHBIl0wPW5B6aVRGExOnHE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uc1p1PEbEMpdIHqnU9TESNC6Jhp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/i8NWMINx7uTJJlsKZvgPwP9dQll.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 80,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -7373,27 +7436,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "215471",
-    "tmdbId": 215471,
-    "imdbId": "tt26228312",
-    "type": "tv",
-    "title": "Call It Love",
-    "overview": "When her family becomes suddenly homeless, Woojoo decides on revenge for all the injustices she has been put through. However, her supposed foe, Dongjin, is a heart-wrenchingly lonely and gentle soul.",
-    "year": "2023",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/m7xiLb8mLyHHgThJICIPCsSq1qR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Yi0rIMX6jdst39Wk0jaUzrIxuZ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/lU2BqJu4sZ7bvJRnLyzultUGYHx.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 69,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "217088",
     "tmdbId": 217088,
     "imdbId": "tt26471649",
@@ -7428,27 +7470,6 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/3KIo7Iq0hsXme6LDisiAR3WAMcw.png",
     "certificate": "TV-14",
     "runTimeMinutes": 69,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "275102",
-    "tmdbId": 275102,
-    "imdbId": "tt36347588",
-    "type": "tv",
-    "title": "The Scandal",
-    "overview": "In Joseon, a secret proposal ignites hidden desires in a gifted noblewoman, a famed lover and an unsuspecting lady caught in their dangerous game.",
-    "year": "2026",
-    "rating": 6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4TU0PcHBIl0wPW5B6aVRGExOnHE.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uc1p1PEbEMpdIHqnU9TESNC6Jhp.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/i8NWMINx7uTJJlsKZvgPwP9dQll.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 80,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
@@ -8375,27 +8396,6 @@
     "runTimeMinutes": 94,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "233219",
-    "tmdbId": 233219,
-    "imdbId": "tt34622123",
-    "type": "tv",
-    "title": "ONE: High School Heroes",
-    "overview": "A former model student, pushed by domestic abuse and bullying, joins a group that stands up to school violence and defends its victims.",
-    "year": "2025",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uWK4QcYrLGITRNDvhLelm66j4Er.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Ohfk6UG6BstEQbwqJ0JHSjHl3O.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/yuXuRIReuqyM3iY6qpB13dKWqpl.png",
-    "certificate": "15",
-    "runTimeMinutes": 49,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],

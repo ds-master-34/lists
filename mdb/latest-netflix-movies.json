@@ -28,7 +28,7 @@
     "title": "Gianmarco Soresi: God Forbid",
     "overview": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/kZOp7ZIT3exoVKoA6m9mYvdNXgT.png",
@@ -103,6 +103,27 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "1841173",
+    "tmdbId": 1841173,
+    "imdbId": "tt50986427",
+    "type": "movie",
+    "title": "Marcos: Another World Is Possible",
+    "overview": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/iBxNN1Wpbf7CM4pizvlCiiTYOUT.png",
+    "certificate": "R",
+    "runTimeMinutes": 131,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "MX"
+    ],
+    "originalLanguage": "es"
   },
   {
     "id": "1802703",
@@ -868,7 +889,7 @@
     "title": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "year": "2026",
-    "rating": 7.6,
+    "rating": 7.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/5jdF6iuVDkZaRObczlKvR5KVd4n.png",
@@ -1101,7 +1122,7 @@
     "title": "Saving Cherry",
     "overview": "Determined to take back control, Cherry embarks on a wild road trip with her bridesmaids and wedding planner on a mission to lose her virginity, while a remorseful Jude tries to win her back.",
     "year": "2026",
-    "rating": 6.6,
+    "rating": 6.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vNwGYqYqI7GKO218QL9yqQpqTKG.jpg",
     "logoUrl": null,
@@ -2554,7 +2575,7 @@
     "title": "USA 94: Brazil's Return to Glory",
     "overview": "Follows Brazil's journey to winning its fourth World Cup in 1994, featuring interviews with players and unseen behind-the-scenes footage from the tournament.",
     "year": "2026",
-    "rating": 6.7,
+    "rating": 6.6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/kzOZRlUhFCXe0eAA8HE1KocdHJ8.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/cUJBkpXlxjO5ydkyJRo2FGOJEP7.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/1GLeu4cSTB8J5BsLIIhotfDad4m.png",
@@ -4185,26 +4206,5 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "1466115",
-    "tmdbId": 1466115,
-    "imdbId": "tt39049192",
-    "type": "movie",
-    "title": "Even If This Love Disappears Tonight",
-    "overview": "A high school girl wakes up each day with no memory of yesterday. When she agrees to date a shy classmate, can their love grow with every new beginning?",
-    "year": "2025",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5eNN8KLDPUXDqIkTdCbmn1gx5P7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iL5eGI9ctHdUOV4yG6dyGKctSEX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/c1tWaSC3uRI14m4gAUTM5iYUZBD.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 106,
-    "primaryGenre": "Romance",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
   }
 ]

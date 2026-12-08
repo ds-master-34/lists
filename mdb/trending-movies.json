@@ -92,7 +92,7 @@
     "title": "Whalefall",
     "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
     "year": "2026",
-    "rating": 6.4,
+    "rating": 6.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/dUzzwJpX4Fiet2QJy5P1TxpW1Qa.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png",
@@ -933,7 +933,7 @@
     "title": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "year": "2026",
-    "rating": 8,
+    "rating": 7.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
@@ -1172,6 +1172,27 @@
     "runTimeMinutes": 100,
     "primaryGenre": "Adventure",
     "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "791523",
+    "tmdbId": 791523,
+    "imdbId": "tt2056785",
+    "type": "movie",
+    "title": "Wildwood",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+    "year": "2026",
+    "rating": 8.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 132,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -1703,6 +1724,28 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1755291",
+    "tmdbId": 1755291,
+    "imdbId": "tt44766123",
+    "type": "movie",
+    "title": "NAZA",
+    "overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+    "year": "2026",
+    "rating": 8.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zHX6bjRHLksTdNlEODj1pyISJQD.png",
+    "certificate": "NR",
+    "runTimeMinutes": 77,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US",
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "11395",
     "tmdbId": 11395,
     "imdbId": "tt0111070",
@@ -1794,7 +1837,7 @@
     "title": "Omega",
     "overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
     "year": "2026",
-    "rating": 2.4,
+    "rating": 2.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/1SxGCVjPOUP17gABX3G7MfQ4ZQ1.png",
@@ -2184,6 +2227,28 @@
     "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "858035",
+    "tmdbId": 858035,
+    "imdbId": "tt14371256",
+    "type": "movie",
+    "title": "Klara and the Sun",
+    "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+    "year": "2026",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/2vl6hfDiqPS4Lsi3bMKiO210WnA.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 116,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US",
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -3282,6 +3347,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1375646",
+    "tmdbId": 1375646,
+    "imdbId": "tt34385135",
+    "type": "movie",
+    "title": "Colony",
+    "overview": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hCK5tVvTG2c0SrOaPCWMlbMj69A.png",
+    "certificate": "A",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "1269325",
     "tmdbId": 1269325,
     "imdbId": "tt27050858",
@@ -3289,7 +3375,7 @@
     "title": "Drishyam: The Conclusion",
     "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
     "year": "2026",
-    "rating": 7.5,
+    "rating": 7.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/jgkQd0MHY1PAFtm6GPB7XzUMrn9.png",
@@ -3661,6 +3747,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "206647",
+    "tmdbId": 206647,
+    "imdbId": "tt2379713",
+    "type": "movie",
+    "title": "Spectre",
+    "overview": "A cryptic message from Bond’s past sends him on a trail to uncover a sinister organization. While M battles political forces to keep the secret service alive, Bond peels back the layers of deceit to reveal the terrible truth behind SPECTRE.",
+    "year": "2015",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zj8ongFhtWNsVlfjOGo8pSr7PQg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cCKU3EuiSKt6xsOI6gg5kiFgZYm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kzoXn4oeb7P9wdyg62Kb7PR23Bu.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 148,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1437396",
     "tmdbId": 1437396,
     "imdbId": "tt35856037",
@@ -3731,7 +3838,7 @@
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
     "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
     "year": "2026",
-    "rating": 5.1,
+    "rating": 5.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/o35SspEF04m7CkiKaQlyEfxYtxZ.png",
@@ -3845,6 +3952,27 @@
     "runTimeMinutes": 81,
     "primaryGenre": "Family",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "329865",
+    "tmdbId": 329865,
+    "imdbId": "tt2543164",
+    "type": "movie",
+    "title": "Arrival",
+    "overview": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+    "year": "2016",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rcPtxYkZ2mXmKdD0NKLzjsHxL3V.png",
+    "certificate": "UA",
+    "runTimeMinutes": 116,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
     ],
@@ -4111,7 +4239,7 @@
     "title": "A Grand Biltmore Christmas",
     "overview": "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.",
     "year": "2026",
-    "rating": 7.5,
+    "rating": 7.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/em5acPtD6VbZA5VjPcn1d7a2Ou7.png",
@@ -4167,6 +4295,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "557",
+    "tmdbId": 557,
+    "imdbId": "tt0145487",
+    "type": "movie",
+    "title": "Spider-Man",
+    "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+    "year": "2002",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kNPXwReF35JpWBqGw8HadykznPT.png",
+    "certificate": "U",
+    "runTimeMinutes": 121,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1318413",
     "tmdbId": 1318413,
     "imdbId": "tt32547691",
@@ -4184,6 +4333,48 @@
     "secondaryGenre": "History",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "920",
+    "tmdbId": 920,
+    "imdbId": "tt0317219",
+    "type": "movie",
+    "title": "Cars",
+    "overview": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs. On route across the country to the big Piston Cup Championship in California to compete against two seasoned pros, McQueen gets to know the town's offbeat characters.",
+    "year": "2006",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/42wamhnoKqfLBpaXm5gNthHuOLm.png",
+    "certificate": "G",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "284054",
+    "tmdbId": 284054,
+    "imdbId": "tt1825683",
+    "type": "movie",
+    "title": "Black Panther",
+    "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
+    "year": "2018",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/2T3WO0ZgiICLRfirgA0L1fVEhwx.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 135,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -4272,6 +4463,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "105",
+    "tmdbId": 105,
+    "imdbId": "tt0088763",
+    "type": "movie",
+    "title": "Back to the Future",
+    "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
+    "year": "1985",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7hXsyx9em5FhNdeEf0tehFmG06r.svg",
+    "certificate": "PG",
+    "runTimeMinutes": 116,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "272",
     "tmdbId": 272,
     "imdbId": "tt0372784",
@@ -4335,6 +4547,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1171145",
+    "tmdbId": 1171145,
+    "imdbId": "tt32430579",
+    "type": "movie",
+    "title": "Crime 101",
+    "overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+    "year": "2026",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/biJM58Ih5jxjKN9Wiwp4NHXohks.png",
+    "certificate": "A",
+    "runTimeMinutes": 141,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Thriller",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1198654",
     "tmdbId": 1198654,
     "imdbId": "tt29714073",
@@ -4352,6 +4585,27 @@
     "secondaryGenre": "Thriller",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8587",
+    "tmdbId": 8587,
+    "imdbId": "tt0110357",
+    "type": "movie",
+    "title": "The Lion King",
+    "overview": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+    "year": "1994",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4ldICpAouQAhuT4z3A6tXYMR4Kz.png",
+    "certificate": "G",
+    "runTimeMinutes": 89,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -4378,6 +4632,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "597",
+    "tmdbId": 597,
+    "imdbId": "tt0120338",
+    "type": "movie",
+    "title": "Titanic",
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+    "year": "1997",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rLzHguwcdni9Jam8rMtMlg5XG2D.png",
+    "certificate": "UA",
+    "runTimeMinutes": 194,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Romance",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "283995",
     "tmdbId": 283995,
     "imdbId": "tt3896198",
@@ -4391,6 +4666,49 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/767C9dyjI9FMq6emsDE0rY6K8Nc.png",
     "certificate": "PG-13",
     "runTimeMinutes": 137,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1290821",
+    "tmdbId": 1290821,
+    "imdbId": "tt32357218",
+    "type": "movie",
+    "title": "Shelter",
+    "overview": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+    "year": "2026",
+    "rating": 6.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zchqDgpHNOVe1sZmfRPuBxBnJKd.png",
+    "certificate": "A",
+    "runTimeMinutes": 107,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "GB",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1170608",
+    "tmdbId": 1170608,
+    "imdbId": "tt31378509",
+    "type": "movie",
+    "title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "year": "2026",
+    "rating": 0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oMAcqZReIpMm5SIH02bNuIdyIU0.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 151,
     "primaryGenre": "Science Fiction",
     "secondaryGenre": "Adventure",
     "originCountries": [

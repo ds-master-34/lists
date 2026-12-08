@@ -7,7 +7,7 @@
     "title": "All the Love Our Hearts Carry",
     "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
     "year": "2026",
-    "rating": 8.6,
+    "rating": 8.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
@@ -134,7 +134,7 @@
     "title": "The Altruists",
     "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
     "year": "2026",
-    "rating": 6.3,
+    "rating": 6.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/hLfxcGSEPV8ktPUrxfPewtnKvEo.png",
@@ -808,7 +808,7 @@
     "title": "My Brilliant Career",
     "overview": "Restless, razor-sharp and refusing to conform, 17-year-old Sybylla Melvyn is dead set on writing her own story in an era that expects her to find a man and settle down.",
     "year": "2026",
-    "rating": 7,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/fhpa8B6USatHybK04XBbPAB6Mlz.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5ErhLuuVrxlNa2JiRzXfo0U10uZ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/tBoQboA2ROmZ8AE0Mo8IStfTCaj.png",
@@ -3927,7 +3927,7 @@
     "title": "Glass Heart",
     "overview": "An aspiring drummer suddenly loses her spot in the band. But when a brilliant musician recruits her for his new band, her life takes a passionate turn.",
     "year": "2025",
-    "rating": 8,
+    "rating": 8.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/q8Ox2gMtjvav2luHSQ7xdJXnmPn.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/aXSpfdWM9G5BMPG8emP8enP9MGV.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/hDgNFUsla7E16y6sEk2xY5cjBAw.png",
@@ -4688,7 +4688,7 @@
     "title": "The Next Prince",
     "overview": "When a reluctant heir is called to compete in a tournament to decide the next king, the royal guard sent to escort him soon becomes his forbidden desire.",
     "year": "2025",
-    "rating": 7.1,
+    "rating": 7.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/x1eBmHCpaOfUqTeiXr2d344WA6x.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/r1uscUpxBMMTzDwzVlbjoRBSNeE.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/6LaBBALF1DbmMQ20ejJONFuolgv.png",
@@ -6028,27 +6028,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "270973",
-    "tmdbId": 270973,
-    "imdbId": "tt33350486",
-    "type": "tv",
-    "title": "Aaron Rodgers: Enigma",
-    "overview": "Follow NFL quarterback Aaron Rodgers as he rebounds from an Achilles injury in this sports series chronicling the defining moments of his life and career.",
-    "year": "2024",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zeJSoA63LjtdJJYLrhC2rwuCg5d.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hgML68Iji8YT5MynaI5yHhF2NI8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sUXWNyMJwuCaAgkj5NqLeVlkQBo.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 66,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "225467",
     "tmdbId": 225467,
     "imdbId": "tt27787158",
@@ -6320,5 +6299,26 @@
       "TR"
     ],
     "originalLanguage": "tr"
+  },
+  {
+    "id": "274820",
+    "tmdbId": 274820,
+    "imdbId": "tt34169767",
+    "type": "tv",
+    "title": "Cold Case: Who Killed JonBenét Ramsey",
+    "overview": "Police missteps and a media circus derailed the JonBenét Ramsey murder case. This definitive docuseries chronicles the decades-long quest for justice.",
+    "year": "2024",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/liKrPPwkZFE4EZPVoVKzXWDNG6R.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Wfe2X5TcpUGAypUwjy1gOhTsd9.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oeFJrmLzfs2jr1ppGyLH83Ftsgb.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   }
 ]
