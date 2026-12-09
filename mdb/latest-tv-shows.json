@@ -21,6 +21,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "343798",
+    "tmdbId": 343798,
+    "imdbId": "tt50986405",
+    "type": "tv",
+    "title": "World War II: Behind Enemy Lines",
+    "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/d49oZfol0Jf5SIihPRXPvZrMgWz.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 40,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "294607",
     "tmdbId": 294607,
     "imdbId": "tt37433759",
@@ -428,7 +449,7 @@
     "title": "Hunting Alice Bell",
     "overview": "Psychological thriller. When vigilantes accuse five women of being serial killer’s accomplice Alice Bell, they join forces to clear their names. But is one of them lying? Who is the real Alice Bell?",
     "year": "2026",
-    "rating": 6.1,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/fy0upYhAyJQ6WF77XTZRd3tfo9x.png",
@@ -725,7 +746,7 @@
     "title": "The Gift of Deceit",
     "overview": "Desperate to find a cure for the unknown illness affecting her daughter, art collector Lúcia Rossetti turns to a spiritual healer. When Lúcia falls victim to a scam, a series of secrets is revealed, intertwining two families marked by love, control, resentment, and guilt.",
     "year": "2026",
-    "rating": 5.9,
+    "rating": 5.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/mAfYj5ZtR2V5ad6uham1PwAh0mc.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gSlWzjRk1QarsB2PrJemCd88wJc.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/pmGWwpLDvBwIevg5HDu5G3MUC96.png",
@@ -1927,7 +1948,7 @@
     "title": "4 Blocks Zero",
     "overview": "Travel back to 1990s Berlin and discover the story of a family caught between bureaucracy, politics, and social exclusion, determined to build a new life in Germany.",
     "year": "2026",
-    "rating": 7.3,
+    "rating": 7.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/g7fDor1DkI6tNBvzTXbaWy5lRJu.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/pE6lTAEaErbLzIZuGP7Ojg8uD0.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/wwh0QUv1FU5GHn13bc5cNZLHGRL.png",
@@ -4193,26 +4214,5 @@
       "TH"
     ],
     "originalLanguage": "th"
-  },
-  {
-    "id": "256694",
-    "tmdbId": 256694,
-    "imdbId": "tt32603995",
-    "type": "tv",
-    "title": "Adventure Time: Side Quests",
-    "overview": "Young hero Finn and his magical dog best friend Jake embark on adventures across the fantastical land of Ooo — partying with cloud people and punching evil in the butt along the way.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9CzcOB5J2ld2mIRMzHIwYGYx1Cn.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qLXNqeOHj8BGGfGSife3RwE8hax.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 12,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]

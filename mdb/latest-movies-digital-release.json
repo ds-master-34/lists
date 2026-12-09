@@ -7,7 +7,7 @@
     "title": "Wildwood",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "year": "2026",
-    "rating": 8.6,
+    "rating": 8.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
@@ -113,7 +113,7 @@
     "title": "DreamQuil",
     "overview": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
     "year": "2026",
-    "rating": 4.9,
+    "rating": 5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/e7IGO567qe9BaeXaQFo1iFHKzle.png",
@@ -144,6 +144,27 @@
     "secondaryGenre": "Drama",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1629109",
+    "tmdbId": 1629109,
+    "imdbId": "tt39386269",
+    "type": "movie",
+    "title": "Unholy Night",
+    "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+    "year": "2026",
+    "rating": 5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wt7japZY1SOwOwcOldepbfkskxS.png",
+    "certificate": "16",
+    "runTimeMinutes": 91,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "CA"
     ],
     "originalLanguage": "en"
   },
@@ -197,7 +218,7 @@
     "title": "In a Holidaze",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "year": "2026",
-    "rating": 5.7,
+    "rating": 5.6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/6nke72JVhKGChsXWyBJIBN0V5G9.png",
@@ -253,6 +274,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1643567",
+    "tmdbId": 1643567,
+    "imdbId": "tt40311603",
+    "type": "movie",
+    "title": "Ghosts: The Possession of Button House",
+    "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/n14MEzbFS8L9oNRSk1cq5GZO9Os.png",
+    "certificate": "PG",
+    "runTimeMinutes": 93,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1760194",
     "tmdbId": 1760194,
     "imdbId": "tt44937438",
@@ -281,7 +323,7 @@
     "title": "Street Fighter",
     "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
     "year": "2026",
-    "rating": 5.9,
+    "rating": 5.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
@@ -555,7 +597,7 @@
     "title": "The Beast",
     "overview": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
     "year": "2026",
-    "rating": 4.4,
+    "rating": 4.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/8cnahr30h0364ghPi5WooumtpTe.png",
@@ -2843,48 +2885,6 @@
     "runTimeMinutes": 110,
     "primaryGenre": "Horror",
     "secondaryGenre": "Science Fiction",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1212763",
-    "tmdbId": 1212763,
-    "imdbId": "tt31170389",
-    "type": "movie",
-    "title": "Evil Dead Burn",
-    "overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
-    "year": "2026",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/5S5taqyEAgJkwwMlOfgmpiGnSFO.png",
-    "certificate": "A",
-    "runTimeMinutes": 110,
-    "primaryGenre": "Horror",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1308767",
-    "tmdbId": 1308767,
-    "imdbId": "tt32104007",
-    "type": "movie",
-    "title": "Young Washington",
-    "overview": "Before he led a nation, George Washington was a young soldier thrown into a global conflict. With alliances crumbling and war closing in, he must choose who to trust and confront the leader he's becoming.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/aUQ2XzsGJJ42ow3rn2DTVOXeBlW.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 121,
-    "primaryGenre": "History",
-    "secondaryGenre": "War",
     "originCountries": [
       "US"
     ],
