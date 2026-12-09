@@ -3386,6 +3386,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "21539",
+    "tmdbId": 21539,
+    "imdbId": "tt0117372",
+    "type": "movie",
+    "title": "The Preacher's Wife",
+    "overview": "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley.",
+    "year": "1996",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nFt2ZMXzo9WiNCZ8cfGxaeBVEII.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pW11lHUcKsfilzX3tuNOadTkHSc.png",
+    "certificate": "PG",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "3933",
     "tmdbId": 3933,
     "imdbId": "tt0121164",
@@ -3631,6 +3652,48 @@
     "certificate": "U",
     "runTimeMinutes": 118,
     "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "22794",
+    "tmdbId": 22794,
+    "imdbId": "tt0844471",
+    "type": "movie",
+    "title": "Cloudy with a Chance of Meatballs",
+    "overview": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?",
+    "year": "2009",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qhOhIKf7QEyQ5dMrRUqs5eTX1Oq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/shJ42Q15iN1NlTaKbK1G49hLPzW.png",
+    "certificate": "PG",
+    "runTimeMinutes": 90,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "46195",
+    "tmdbId": 46195,
+    "imdbId": "tt1436562",
+    "type": "movie",
+    "title": "Rio",
+    "overview": "Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives a happily domesticated life in Minnesota with his human friend, Linda. Blu is thought to be the last of his kind, but when word comes that Jewel, a lone female, lives in Rio de Janeiro, Blu and Linda go to meet her. Animal smugglers kidnap Blu and Jewel, but the pair soon escape and begin a perilous adventure back to freedom -- and Linda.",
+    "year": "2011",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5aM7hVWsyXfelXvcTAul1V1diDo.png",
+    "certificate": "G",
+    "runTimeMinutes": 96,
+    "primaryGenre": "Animation",
     "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
@@ -4073,6 +4136,48 @@
     "runTimeMinutes": 95,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "675353",
+    "tmdbId": 675353,
+    "imdbId": "tt12412888",
+    "type": "movie",
+    "title": "Sonic the Hedgehog 2",
+    "overview": "After settling in Green Hills, Sonic is eager to prove he has what it takes to be a true hero. His test comes when Dr. Robotnik returns, this time with a new partner, Knuckles, in search for an emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands.",
+    "year": "2022",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bXfuHB4DIqsHRl0LAvIl1dTgMcC.png",
+    "certificate": "U",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "18360",
+    "tmdbId": 18360,
+    "imdbId": "tt1078912",
+    "type": "movie",
+    "title": "Night at the Museum: Battle of the Smithsonian",
+    "overview": "Hapless museum night watchman Larry Daley must help his living, breathing exhibit friends out of a pickle now that they've been transferred to the archives at the Smithsonian Institution. Larry's (mis)adventures this time include close encounters with Amelia Earhart, Abe Lincoln and Ivan the Terrible.",
+    "year": "2009",
+    "rating": 6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/l9yAQn6TyrA3gv5xZZkiMMoZsiw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zdhICEDUlBTQ43fQMa2KJt8fDFX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yBt6zaEjNtn5P6S9UZWiZlhbuIO.png",
+    "certificate": "PG",
+    "runTimeMinutes": 105,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
