@@ -93,7 +93,7 @@
     "title": "Wild Sing",
     "overview": "Twenty years after a scandal tears apart a popular 2000s K‑pop trio, the three reunite for a one-off gig — if they can overcome one snag after another.",
     "year": "2026",
-    "rating": 5.9,
+    "rating": 6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/7lIdil3vd2tu5NmKspGkJ2ny0oS.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/wuqlB1rgHlGKf33rMu3QpRzb15o.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/gadLhb7Lpg4rctzjzlLbFk9QzGm.png",
@@ -647,6 +647,27 @@
     "runTimeMinutes": 113,
     "primaryGenre": "Action",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "1137179",
+    "tmdbId": 1137179,
+    "imdbId": "tt35851026",
+    "type": "movie",
+    "title": "Yadang: The Snitch",
+    "overview": "Navigating both the criminal underworld and law enforcement agencies, professional snitches called \"yadang\" provide covert information about the drug world to prosecutors and police. When a drug bust at a party attended by high-profile second-generation VIPs entangles those involved into a dangerous conspiracy, a seasoned yadang must do everything in his power not just to make it out on top, but alive.",
+    "year": "2025",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/y7dsDbG8zVWkrkyOhA6ckZXX1uC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9pdoEzieGdUTlRWTAO7QP8q1tIo.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ekNkjTqEL2uk04QSHeC8EdIXNQ4.png",
+    "certificate": "NR",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Action",
     "originCountries": [
       "KR"
     ],
@@ -2055,27 +2076,6 @@
     "runTimeMinutes": 99,
     "primaryGenre": "Action",
     "secondaryGenre": "Thriller",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "972435",
-    "tmdbId": 972435,
-    "imdbId": "tt26757183",
-    "type": "movie",
-    "title": "The Dream Songs",
-    "overview": "On the afternoon of the day before her school trip, Se-mi wakes up from her strange dream and heads to her Ha-eun. It was because she felt like she had to convey the feelings she had been holding back for a long time today. However, unlike her overflowing heart, the two keep falling apart.",
-    "year": "2023",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5Lx21r40NzMUdpXEVWkboj0LCTM.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4Y8Z9zuaPBSDILRI82etKQuGnsq.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pXbtoFd6fhxVfsgkC1gdfoy50cb.png",
-    "certificate": "G",
-    "runTimeMinutes": 118,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Romance",
     "originCountries": [
       "KR"
     ],
