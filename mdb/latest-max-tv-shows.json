@@ -21,6 +21,27 @@
     "originalLanguage": "pl"
   },
   {
+    "id": "339697",
+    "tmdbId": 339697,
+    "imdbId": "tt45114341",
+    "type": "tv",
+    "title": "Melania Rea",
+    "overview": "The tragic story of Melania Rea, whose case reveals a toxic marriage marked by lies and manipulation.",
+    "year": "2026",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6hNf9che0KvninHhKDuniNa2OWQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/lHv6PT6hY0G5GbfXxBtZY49O02V.png",
+    "certificate": "16",
+    "runTimeMinutes": 39,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "IT"
+    ],
+    "originalLanguage": "it"
+  },
+  {
     "id": "336418",
     "tmdbId": 336418,
     "imdbId": "tt46683025",
@@ -4180,27 +4201,6 @@
     "certificate": "TV-MA",
     "runTimeMinutes": 58,
     "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "202884",
-    "tmdbId": 202884,
-    "imdbId": "tt20202860",
-    "type": "tv",
-    "title": "Murdaugh Murders: Deadly Dynasty",
-    "overview": "The powerful Murdaugh family has held sway over the South Carolina “low country” for a century—until now. Alleged murder, corruption, and deception are revealed. Meanwhile Alex Murdaugh, 4th generation of the legal dynasty, stands accused of enough financial crimes to sentence him to more than 700 years in prison…and the saga continues.",
-    "year": "2022",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gNoW1zrSB7Jp2Kh0hvxrnlGDKF0.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wm1zDVH6bTbarAluxDzwb0P1awe.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uEJl7ILjvHYvWDrjXFRp5ufMP1B.png",
-    "certificate": "12",
-    "runTimeMinutes": 42,
-    "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
     "originCountries": [
       "US"
