@@ -148,6 +148,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "332839",
+    "tmdbId": 332839,
+    "imdbId": "tt44079238",
+    "type": "tv",
+    "title": "The Law of Beasts",
+    "overview": "When the case of a child serial killer resurfaces after 25 years as an unresolved legal and social problem, two former friends are forced to confront the choices that broke their friendship and shaped their lives.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jnftYgGREN8IN1SgbYRdvHTUkJC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tyHxcXqXV8qCFRwMFoKSL1yxjN7.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
     "id": "303182",
     "tmdbId": 303182,
     "imdbId": "tt38707741",
@@ -190,27 +211,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "291507",
-    "tmdbId": 291507,
-    "imdbId": "tt8014982",
-    "type": "tv",
-    "title": "The Body",
-    "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/c7PCh5wDlXODksBXElQHiotV9M5.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "336243",
     "tmdbId": 336243,
     "imdbId": "tt37214564",
@@ -232,25 +232,25 @@
     "originalLanguage": "it"
   },
   {
-    "id": "312006",
-    "tmdbId": 312006,
-    "imdbId": "tt38681812",
+    "id": "291507",
+    "tmdbId": 291507,
+    "imdbId": "tt8014982",
     "type": "tv",
-    "title": "Anaesthesia",
-    "overview": "After a bold but unsuccessful surgery, a talented doctor swaps a prestigious clinic for a local hospital as he tries to get his life back on track.",
+    "title": "The Body",
+    "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
     "year": "2026",
     "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/78tzKjQPyZEjOSL0THlWRxH5IAj.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/lKINFJTnN78ykv91wcIwAwjBmMI.png",
-    "certificate": "R21",
-    "runTimeMinutes": 52,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/c7PCh5wDlXODksBXElQHiotV9M5.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
-      "PL"
+      "US"
     ],
-    "originalLanguage": "pl"
+    "originalLanguage": "en"
   },
   {
     "id": "338684",
@@ -272,6 +272,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "312006",
+    "tmdbId": 312006,
+    "imdbId": "tt38681812",
+    "type": "tv",
+    "title": "Anaesthesia",
+    "overview": "After a bold but unsuccessful surgery, a talented doctor swaps a prestigious clinic for a local hospital as he tries to get his life back on track.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/78tzKjQPyZEjOSL0THlWRxH5IAj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/lKINFJTnN78ykv91wcIwAwjBmMI.png",
+    "certificate": "R21",
+    "runTimeMinutes": 52,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
   },
   {
     "id": "314271",
@@ -296,27 +317,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "289517",
-    "tmdbId": 289517,
-    "imdbId": "tt36458668",
-    "type": "tv",
-    "title": "Dead-End Job",
-    "overview": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
-    "year": "2026",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vrDDqk9PAkIs0PQAbW5G0yhPVS3.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cyH2fZUjIJjLmgpF3tgA5CSGz4L.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4TzvU0KIHuOcq1OIVwv6T7thMQk.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 36,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "336240",
     "tmdbId": 336240,
     "imdbId": "tt42767924",
@@ -336,6 +336,27 @@
       "SE"
     ],
     "originalLanguage": "sv"
+  },
+  {
+    "id": "289517",
+    "tmdbId": 289517,
+    "imdbId": "tt36458668",
+    "type": "tv",
+    "title": "Dead-End Job",
+    "overview": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
+    "year": "2026",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vrDDqk9PAkIs0PQAbW5G0yhPVS3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cyH2fZUjIJjLmgpF3tgA5CSGz4L.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4TzvU0KIHuOcq1OIVwv6T7thMQk.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 36,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "333533",
@@ -422,27 +443,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "289423",
-    "tmdbId": 289423,
-    "imdbId": "tt37737331",
-    "type": "tv",
-    "title": "Take Charge of My Heart",
-    "overview": "A corporate heir with an artificial heart meets a woman who's literally electric. They strike a deal that makes his heart beat — in more ways than one.",
-    "year": "2026",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ecRrKGXfflZmDZBD4irdkybClT.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rN9xHDp83kZ3cOr82JR1b4rFIFk.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/H5E49feeD0CdsH6xRbF3L5WEXn.svg",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Sci-Fi & Fantasy",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "293610",
     "tmdbId": 293610,
     "imdbId": "tt39328047",
@@ -458,6 +458,27 @@
     "runTimeMinutes": 65,
     "primaryGenre": "Mystery",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "289423",
+    "tmdbId": 289423,
+    "imdbId": "tt37737331",
+    "type": "tv",
+    "title": "Take Charge of My Heart",
+    "overview": "A corporate heir with an artificial heart meets a woman who's literally electric. They strike a deal that makes his heart beat — in more ways than one.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ecRrKGXfflZmDZBD4irdkybClT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rN9xHDp83kZ3cOr82JR1b4rFIFk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/H5E49feeD0CdsH6xRbF3L5WEXn.svg",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
     ],
@@ -738,27 +759,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "299952",
-    "tmdbId": 299952,
-    "imdbId": "tt37884717",
-    "type": "tv",
-    "title": "The Early Spring",
-    "overview": "New to Beijing, Shang Zhitao crosses paths with Luan Nian, a true creative genius. Bold and open-hearted, she grows stronger step by step and gradually breaks through the defenses around Luan's guarded heart. Drawn to each other, they find themselves caught in an intense, on-again, off-again relationship in the urban jungle. To love is to summon all your courage and leave no regrets, to heal each other, and to grow together. But when love and her career pull her in different directions, she puts her career first. When she has come into her own and he has learned to soften his sharp edges, they finally stand as equals, ready to write a new ending together...",
-    "year": "2026",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lGFngmJWMO4HTPcI0sUGKBAFqMe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9oO4ovVx0NbmrqNdKVK2OOHKxar.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "CN"
-    ],
-    "originalLanguage": "zh"
-  },
-  {
     "id": "331616",
     "tmdbId": 331616,
     "imdbId": "tt44113382",
@@ -778,6 +778,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "299952",
+    "tmdbId": 299952,
+    "imdbId": "tt37884717",
+    "type": "tv",
+    "title": "The Early Spring",
+    "overview": "New to Beijing, Shang Zhitao crosses paths with Luan Nian, a true creative genius. Bold and open-hearted, she grows stronger step by step and gradually breaks through the defenses around Luan's guarded heart. Drawn to each other, they find themselves caught in an intense, on-again, off-again relationship in the urban jungle. To love is to summon all your courage and leave no regrets, to heal each other, and to grow together. But when love and her career pull her in different directions, she puts her career first. When she has come into her own and he has learned to soften his sharp edges, they finally stand as equals, ready to write a new ending together...",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lGFngmJWMO4HTPcI0sUGKBAFqMe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9oO4ovVx0NbmrqNdKVK2OOHKxar.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "CN"
+    ],
+    "originalLanguage": "zh"
   },
   {
     "id": "303351",
@@ -928,27 +949,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "279323",
-    "tmdbId": 279323,
-    "imdbId": "tt35051401",
-    "type": "tv",
-    "title": "The East Palace",
-    "overview": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders — can they unravel its dark secrets?",
-    "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4IqQsKSuavNB92V9uXfNTQOYFPY.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "288671",
     "tmdbId": 288671,
     "imdbId": "tt36495086",
@@ -968,6 +968,27 @@
       "ES"
     ],
     "originalLanguage": "es"
+  },
+  {
+    "id": "279323",
+    "tmdbId": 279323,
+    "imdbId": "tt35051401",
+    "type": "tv",
+    "title": "The East Palace",
+    "overview": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders — can they unravel its dark secrets?",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4IqQsKSuavNB92V9uXfNTQOYFPY.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "300727",
@@ -1055,27 +1076,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "286360",
-    "tmdbId": 286360,
-    "imdbId": "tt36270432",
-    "type": "tv",
-    "title": "Notes from the Last Row",
-    "overview": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dtugCr76ebFCPKU0QS5GZY2uKn0.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 70,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "296206",
     "tmdbId": 296206,
     "imdbId": "tt42127457",
@@ -1091,6 +1091,27 @@
     "runTimeMinutes": 73,
     "primaryGenre": "Action & Adventure",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "286360",
+    "tmdbId": 286360,
+    "imdbId": "tt36270432",
+    "type": "tv",
+    "title": "Notes from the Last Row",
+    "overview": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dtugCr76ebFCPKU0QS5GZY2uKn0.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 70,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -1370,27 +1391,6 @@
     "originalLanguage": "fr"
   },
   {
-    "id": "259837",
-    "tmdbId": 259837,
-    "imdbId": "tt34440854",
-    "type": "tv",
-    "title": "The WONDERfools",
-    "overview": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/810mXC0xkxXVtoKIPGGVgO9PuLh.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ktnABpWiKbUFJOWpMzR5doMZ9lR.svg",
-    "certificate": "TV-14",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "308014",
     "tmdbId": 308014,
     "imdbId": "tt42178219",
@@ -1412,25 +1412,25 @@
     "originalLanguage": "es"
   },
   {
-    "id": "258063",
-    "tmdbId": 258063,
-    "imdbId": "tt32809226",
+    "id": "259837",
+    "tmdbId": 259837,
+    "imdbId": "tt34440854",
     "type": "tv",
-    "title": "Soul Mate",
-    "overview": "In a moment of despair, Ryu Narutaki finds himself saved by Korean boxer Johan Hwang. As their wounded souls draw closer, their fates cruelly intertwine.",
+    "title": "The WONDERfools",
+    "overview": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
     "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/koWJdCFLPLI2VSWQhssoF91k5al.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dW8Gpg3XhumcGUOGC2lVepM9rHy.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/enDN5IEm9m3bSUTnVEIAsuE73bt.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/810mXC0xkxXVtoKIPGGVgO9PuLh.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ktnABpWiKbUFJOWpMzR5doMZ9lR.svg",
+    "certificate": "TV-14",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Comedy",
     "originCountries": [
-      "JP"
+      "KR"
     ],
-    "originalLanguage": "ja"
+    "originalLanguage": "ko"
   },
   {
     "id": "285807",
@@ -1452,6 +1452,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "258063",
+    "tmdbId": 258063,
+    "imdbId": "tt32809226",
+    "type": "tv",
+    "title": "Soul Mate",
+    "overview": "In a moment of despair, Ryu Narutaki finds himself saved by Korean boxer Johan Hwang. As their wounded souls draw closer, their fates cruelly intertwine.",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/koWJdCFLPLI2VSWQhssoF91k5al.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dW8Gpg3XhumcGUOGC2lVepM9rHy.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/enDN5IEm9m3bSUTnVEIAsuE73bt.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "303143",
@@ -1538,27 +1559,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "300529",
-    "tmdbId": 300529,
-    "imdbId": "tt38337374",
-    "type": "tv",
-    "title": "Straight to Hell",
-    "overview": "As Japan's most famous fortune teller, Kazuko Hosoki ruled TV and bestseller lists, but who was she behind rumors of spiritual scams and underworld ties?",
-    "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/fRgQ7noEDUoP6w2EEQlQgvnrpiy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hZvPXP2jtZ7oSu0pSeOB3bB8fhJ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/A4PMhlq2W43f3CtntVYCepf89JL.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 65,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "JP"
-    ],
-    "originalLanguage": "ja"
-  },
-  {
     "id": "321944",
     "tmdbId": 321944,
     "imdbId": "tt42132738",
@@ -1578,6 +1578,27 @@
       "SG"
     ],
     "originalLanguage": "ta"
+  },
+  {
+    "id": "300529",
+    "tmdbId": 300529,
+    "imdbId": "tt38337374",
+    "type": "tv",
+    "title": "Straight to Hell",
+    "overview": "As Japan's most famous fortune teller, Kazuko Hosoki ruled TV and bestseller lists, but who was she behind rumors of spiritual scams and underworld ties?",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fRgQ7noEDUoP6w2EEQlQgvnrpiy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hZvPXP2jtZ7oSu0pSeOB3bB8fhJ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/A4PMhlq2W43f3CtntVYCepf89JL.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "285838",
@@ -1601,27 +1622,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "224263",
-    "tmdbId": 224263,
-    "imdbId": "tt27486290",
-    "type": "tv",
-    "title": "Stranger Things: Tales from '85",
-    "overview": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange.",
-    "year": "2026",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xyVpiSZNA2fYJUuuagkqiSHJqjr.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ff4nzGS3122NvLVN10dheKtEZ9E.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "287978",
     "tmdbId": 287978,
     "imdbId": "tt37031059",
@@ -1641,6 +1641,27 @@
       "FR"
     ],
     "originalLanguage": "fr"
+  },
+  {
+    "id": "224263",
+    "tmdbId": 224263,
+    "imdbId": "tt27486290",
+    "type": "tv",
+    "title": "Stranger Things: Tales from '85",
+    "overview": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange.",
+    "year": "2026",
+    "rating": 5.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xyVpiSZNA2fYJUuuagkqiSHJqjr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ff4nzGS3122NvLVN10dheKtEZ9E.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 32,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "287011",
@@ -1791,6 +1812,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "259265",
+    "tmdbId": 259265,
+    "imdbId": "tt32937780",
+    "type": "tv",
+    "title": "Something Very Bad Is Going to Happen",
+    "overview": "A bride has a feeling that something horrifying will happen at her wedding — and the closer to the altar she gets, the worse it becomes.",
+    "year": "2026",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tuj37DlqEqib8sTO4h3nHJeTAJ2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsatObfXdVBtYmHkjdBEKzKzyNB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rQhqxVdMR2WWvjpz6JFr1ClBbNd.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "249597",
     "tmdbId": 249597,
     "imdbId": "tt31810018",
@@ -1814,27 +1856,6 @@
     "originalLanguage": "no"
   },
   {
-    "id": "259265",
-    "tmdbId": 259265,
-    "imdbId": "tt32937780",
-    "type": "tv",
-    "title": "Something Very Bad Is Going to Happen",
-    "overview": "A bride has a feeling that something horrifying will happen at her wedding — and the closer to the altar she gets, the worse it becomes.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tuj37DlqEqib8sTO4h3nHJeTAJ2.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsatObfXdVBtYmHkjdBEKzKzyNB.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rQhqxVdMR2WWvjpz6JFr1ClBbNd.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "292474",
     "tmdbId": 292474,
     "imdbId": "tt37041021",
@@ -1854,48 +1875,6 @@
       "BR"
     ],
     "originalLanguage": "pt"
-  },
-  {
-    "id": "281010",
-    "tmdbId": 281010,
-    "imdbId": "tt39837101",
-    "type": "tv",
-    "title": "Phantom Lawyer",
-    "overview": "A timid lawyer who suddenly gains the ability to see ghosts teams up with a cold, elite attorney, and together they take on supernatural clients whose unfinished business reveals buried truths.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/afLKnB1yzh28YbpbB5Z5xragMf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p98XiePTvNrXegxyKc6n46UJD85.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/d0Hw3iVjSn6sn0NV9FA5H9OUEAS.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 69,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "283673",
-    "tmdbId": 283673,
-    "imdbId": "tt35674865",
-    "type": "tv",
-    "title": "That Night",
-    "overview": "When a young, naïve single mother gets embroiled in a murder during an island getaway, her sisters rush to help. But they only make things worse.",
-    "year": "2026",
-    "rating": 5.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xOB3odcE8pbTPK0FHzfwgRTneoS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lreax2U5xDNekHdAlfLARPC4Oto.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/iozcvuI1sYNwLKWeMKbfOq5tGsr.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "ES"
-    ],
-    "originalLanguage": "es"
   },
   {
     "id": "315159",
@@ -1919,6 +1898,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "283673",
+    "tmdbId": 283673,
+    "imdbId": "tt35674865",
+    "type": "tv",
+    "title": "That Night",
+    "overview": "When a young, naïve single mother gets embroiled in a murder during an island getaway, her sisters rush to help. But they only make things worse.",
+    "year": "2026",
+    "rating": 5.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xOB3odcE8pbTPK0FHzfwgRTneoS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lreax2U5xDNekHdAlfLARPC4Oto.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/iozcvuI1sYNwLKWeMKbfOq5tGsr.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "ES"
+    ],
+    "originalLanguage": "es"
+  },
+  {
+    "id": "281010",
+    "tmdbId": 281010,
+    "imdbId": "tt39837101",
+    "type": "tv",
+    "title": "Phantom Lawyer",
+    "overview": "A timid lawyer who suddenly gains the ability to see ghosts teams up with a cold, elite attorney, and together they take on supernatural clients whose unfinished business reveals buried truths.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/afLKnB1yzh28YbpbB5Z5xragMf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p98XiePTvNrXegxyKc6n46UJD85.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/d0Hw3iVjSn6sn0NV9FA5H9OUEAS.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 69,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "310935",
     "tmdbId": 310935,
     "imdbId": "tt39366412",
@@ -1940,21 +1961,64 @@
     "originalLanguage": "th"
   },
   {
-    "id": "276472",
-    "tmdbId": 276472,
-    "imdbId": "tt40108629",
+    "id": "313338",
+    "tmdbId": 313338,
+    "imdbId": "tt39509488",
     "type": "tv",
-    "title": "Still Shining",
-    "overview": "A man and a woman whose lives are shaped by loss and time drift apart in youth and reunite a decade later, discovering that the bond they once shared remains a guiding light through love, grief, and growing up.",
+    "title": "The TikTok Killer",
+    "overview": "When Esther vanishes without a trace, her family is able to piece together her last movements thanks to José Jurado Montilla, a traveler who journeys across Spain sharing heartfelt videos of his trips on his TikTok account. But “Dynamite” Montilla – the last person to have been with Esther – hides a dark past",
     "year": "2026",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tVOq3YkCTnbrycnXHmth9f6qYs7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gtxt1avGOgu3nhYGqWQWFPHSpKc.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tOX9zERt6ax0rnPGLBdmvExU8Da.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 66,
-    "primaryGenre": "Drama",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3sZfTsu02nhCoIEGdyQ2iYK09JN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qTbaaF0zthCuFxFPowr7XdnJl5r.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/u4TKKpgRujzN5JMWDkJrkKgYPa9.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 54,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "ES"
+    ],
+    "originalLanguage": "es"
+  },
+  {
+    "id": "313298",
+    "tmdbId": 313298,
+    "imdbId": "tt32493765",
+    "type": "tv",
+    "title": "The Dinosaurs",
+    "overview": "From the first dinosaurs to the last, this epic documentary series examines their 165 million years on Earth and the forces that shaped their evolution.",
+    "year": "2026",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/x37IK9WWhuzi7tgyMT4ff3kiT5X.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8X2R9uLys3SmkRuQAmSI96xxJAF.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mli1jtpqFFyBg5EeSLHeOawISE9.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Documentary",
     "secondaryGenre": "",
+    "originCountries": [
+      "GB",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "281016",
+    "tmdbId": 281016,
+    "imdbId": "tt35848827",
+    "type": "tv",
+    "title": "Boyfriend on Demand",
+    "overview": "Seo Mi-rae is worn out by work. Love? It's the last thing on her mind. But a virtual dating service sparks feelings — and maybe a real shot at romance.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1WSuH8eK44KDavNggmWhKS5zUCF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sjOTFlGapgXFjwV3LmD9eHZEp3d.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pnq5WRYsqYjoBWJXxyayYWR53ay.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 68,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "KR"
     ],
@@ -1982,89 +2046,25 @@
     "originalLanguage": "zh"
   },
   {
-    "id": "281016",
-    "tmdbId": 281016,
-    "imdbId": "tt35848827",
+    "id": "276472",
+    "tmdbId": 276472,
+    "imdbId": "tt40108629",
     "type": "tv",
-    "title": "Boyfriend on Demand",
-    "overview": "Seo Mi-rae is worn out by work. Love? It's the last thing on her mind. But a virtual dating service sparks feelings — and maybe a real shot at romance.",
+    "title": "Still Shining",
+    "overview": "A man and a woman whose lives are shaped by loss and time drift apart in youth and reunite a decade later, discovering that the bond they once shared remains a guiding light through love, grief, and growing up.",
     "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1WSuH8eK44KDavNggmWhKS5zUCF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sjOTFlGapgXFjwV3LmD9eHZEp3d.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pnq5WRYsqYjoBWJXxyayYWR53ay.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 68,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Sci-Fi & Fantasy",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tVOq3YkCTnbrycnXHmth9f6qYs7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gtxt1avGOgu3nhYGqWQWFPHSpKc.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tOX9zERt6ax0rnPGLBdmvExU8Da.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 66,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "313298",
-    "tmdbId": 313298,
-    "imdbId": "tt32493765",
-    "type": "tv",
-    "title": "The Dinosaurs",
-    "overview": "From the first dinosaurs to the last, this epic documentary series examines their 165 million years on Earth and the forces that shaped their evolution.",
-    "year": "2026",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/x37IK9WWhuzi7tgyMT4ff3kiT5X.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8X2R9uLys3SmkRuQAmSI96xxJAF.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mli1jtpqFFyBg5EeSLHeOawISE9.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 45,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "313338",
-    "tmdbId": 313338,
-    "imdbId": "tt39509488",
-    "type": "tv",
-    "title": "The TikTok Killer",
-    "overview": "When Esther vanishes without a trace, her family is able to piece together her last movements thanks to José Jurado Montilla, a traveler who journeys across Spain sharing heartfelt videos of his trips on his TikTok account. But “Dynamite” Montilla – the last person to have been with Esther – hides a dark past",
-    "year": "2026",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/3sZfTsu02nhCoIEGdyQ2iYK09JN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qTbaaF0zthCuFxFPowr7XdnJl5r.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/u4TKKpgRujzN5JMWDkJrkKgYPa9.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 54,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "ES"
-    ],
-    "originalLanguage": "es"
-  },
-  {
-    "id": "285739",
-    "tmdbId": 285739,
-    "imdbId": "tt35997699",
-    "type": "tv",
-    "title": "Vladimir",
-    "overview": "When an English professor becomes obsessed with a handsome new colleague, her already complicated marriage and career are thrown into total chaos.",
-    "year": "2026",
-    "rating": 6.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/j02VBIGVIk2OTwTUZ1YzyzcONAy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fqWXGP79tEMAyLKW0wkJLbKSP61.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/kMH6fKj262xU2vjBho7S0LY9qcd.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   },
   {
     "id": "315755",
@@ -2088,6 +2088,27 @@
     "originalLanguage": "da"
   },
   {
+    "id": "285739",
+    "tmdbId": 285739,
+    "imdbId": "tt35997699",
+    "type": "tv",
+    "title": "Vladimir",
+    "overview": "When an English professor becomes obsessed with a handsome new colleague, her already complicated marriage and career are thrown into total chaos.",
+    "year": "2026",
+    "rating": 6.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/j02VBIGVIk2OTwTUZ1YzyzcONAy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fqWXGP79tEMAyLKW0wkJLbKSP61.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kMH6fKj262xU2vjBho7S0LY9qcd.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 32,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "276083",
     "tmdbId": 276083,
     "imdbId": "tt34458461",
@@ -2109,27 +2130,6 @@
     "originalLanguage": "de"
   },
   {
-    "id": "273977",
-    "tmdbId": 273977,
-    "imdbId": "tt35149250",
-    "type": "tv",
-    "title": "The Art of Sarah",
-    "overview": "A body found in the middle of town. A luxe label on the rise. A detective tests every stitch of a woman's story that keeps changing. What really happened?",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/hXZk42QvQtKsOZm9IAGXHJ6GzLb.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 39,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "310239",
     "tmdbId": 310239,
     "imdbId": "tt34692373",
@@ -2149,6 +2149,27 @@
       "TR"
     ],
     "originalLanguage": "tr"
+  },
+  {
+    "id": "273977",
+    "tmdbId": 273977,
+    "imdbId": "tt35149250",
+    "type": "tv",
+    "title": "The Art of Sarah",
+    "overview": "A body found in the middle of town. A luxe label on the rise. A detective tests every stitch of a woman's story that keeps changing. What really happened?",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hXZk42QvQtKsOZm9IAGXHJ6GzLb.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 39,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "233079",
@@ -2298,27 +2319,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "281401",
-    "tmdbId": 281401,
-    "imdbId": "tt35495058",
-    "type": "tv",
-    "title": "Finding Her Edge",
-    "overview": "A former ice dancer returns to the rink with an exciting new partner while holding onto feelings for her old one — her first love.",
-    "year": "2026",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7t6iXlbfoBSfVyINLRHms5kqfze.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3aeYYriPQN7886in9bIGKnbC5eQ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bkUYnM42KYFVuL7DWJRD0UqEpxR.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 49,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "CA"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "307534",
     "tmdbId": 307534,
     "imdbId": "tt37449205",
@@ -2340,6 +2340,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "281401",
+    "tmdbId": 281401,
+    "imdbId": "tt35495058",
+    "type": "tv",
+    "title": "Finding Her Edge",
+    "overview": "A former ice dancer returns to the rink with an exciting new partner while holding onto feelings for her old one — her first love.",
+    "year": "2026",
+    "rating": 5.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7t6iXlbfoBSfVyINLRHms5kqfze.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3aeYYriPQN7886in9bIGKnbC5eQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bkUYnM42KYFVuL7DWJRD0UqEpxR.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 49,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "CA"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "293608",
     "tmdbId": 293608,
     "imdbId": "tt39219419",
@@ -2354,27 +2375,6 @@
     "certificate": "PG13",
     "runTimeMinutes": 76,
     "primaryGenre": "Crime",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "229891",
-    "tmdbId": 229891,
-    "imdbId": "tt30293074",
-    "type": "tv",
-    "title": "Can This Love Be Translated?",
-    "overview": "The emotions of a celebrity and her interpreter get lost in translation as they travel the world filming a TV show. Will love find its own language?",
-    "year": "2026",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zgUh4cgalSzBjbsT5P0qmU7Rjzk.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rvOcj4iGF5aMfvNVwQTtWN6rGuU.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 63,
-    "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
     "originCountries": [
       "KR"
@@ -2403,25 +2403,25 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "250505",
-    "tmdbId": 250505,
-    "imdbId": "tt31974288",
+    "id": "229891",
+    "tmdbId": 229891,
+    "imdbId": "tt30293074",
     "type": "tv",
-    "title": "Agatha Christie's Seven Dials",
-    "overview": "England, 1925. At a lavish country house party, a practical joke appears to have gone horribly, murderously wrong. It will be up to the unlikeliest of sleuths—the fizzingly inquisitive Lady Eileen 'Bundle' Brent—to unravel a chilling plot that will change her life, cracking wide open the country house mystery.",
+    "title": "Can This Love Be Translated?",
+    "overview": "The emotions of a celebrity and her interpreter get lost in translation as they travel the world filming a TV show. Will love find its own language?",
     "year": "2026",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/3uRQi9HDEAGSadoKee1UHoFCaU9.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eVEbRtSOrczWlYnVmwM195AnX86.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sKfXPAZzkVVYK9kR2OM0yGRkgzT.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 56,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Crime",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zgUh4cgalSzBjbsT5P0qmU7Rjzk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rvOcj4iGF5aMfvNVwQTtWN6rGuU.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 63,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
     "originCountries": [
-      "GB"
+      "KR"
     ],
-    "originalLanguage": "en"
+    "originalLanguage": "ko"
   },
   {
     "id": "310045",
@@ -2443,6 +2443,27 @@
       "TR"
     ],
     "originalLanguage": "tr"
+  },
+  {
+    "id": "250505",
+    "tmdbId": 250505,
+    "imdbId": "tt31974288",
+    "type": "tv",
+    "title": "Agatha Christie's Seven Dials",
+    "overview": "England, 1925. At a lavish country house party, a practical joke appears to have gone horribly, murderously wrong. It will be up to the unlikeliest of sleuths—the fizzingly inquisitive Lady Eileen 'Bundle' Brent—to unravel a chilling plot that will change her life, cracking wide open the country house mystery.",
+    "year": "2026",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3uRQi9HDEAGSadoKee1UHoFCaU9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eVEbRtSOrczWlYnVmwM195AnX86.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sKfXPAZzkVVYK9kR2OM0yGRkgzT.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 56,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "259731",
@@ -2551,27 +2572,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "278577",
-    "tmdbId": 278577,
-    "imdbId": "tt34852924",
-    "type": "tv",
-    "title": "Shine on Me",
-    "overview": "Her heart was anchored in an unrequited love, while the one who truly saw her from the beginning waited in the wings. A tale of a fateful first encounter that changes everything—and a second chance at a love that was always meant to be.",
-    "year": "2025",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cFBlFzOwh4C8wpuR4sYBIitvNiw.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kiEtIq7Up7vpbAYvPTJPKHiJE1t.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wIgU3BWioSaH45DvmrfspjaH4XC.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "CN"
-    ],
-    "originalLanguage": "zh"
-  },
-  {
     "id": "285278",
     "tmdbId": 285278,
     "imdbId": "tt39068875",
@@ -2591,6 +2591,27 @@
       "KR"
     ],
     "originalLanguage": "ko"
+  },
+  {
+    "id": "278577",
+    "tmdbId": 278577,
+    "imdbId": "tt34852924",
+    "type": "tv",
+    "title": "Shine on Me",
+    "overview": "Her heart was anchored in an unrequited love, while the one who truly saw her from the beginning waited in the wings. A tale of a fateful first encounter that changes everything—and a second chance at a love that was always meant to be.",
+    "year": "2025",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cFBlFzOwh4C8wpuR4sYBIitvNiw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kiEtIq7Up7vpbAYvPTJPKHiJE1t.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wIgU3BWioSaH45DvmrfspjaH4XC.png",
+    "certificate": "PG13",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "CN"
+    ],
+    "originalLanguage": "zh"
   },
   {
     "id": "278146",
@@ -2614,27 +2635,6 @@
     "originalLanguage": "th"
   },
   {
-    "id": "254482",
-    "tmdbId": 254482,
-    "imdbId": "tt35089518",
-    "type": "tv",
-    "title": "The Vendetta of An",
-    "overview": "Xie Huai'an, son of the Huben Army's creator, survives his family's massacre. After ten long years in hiding, he returns to Chang'an disguised as a lowly registrar, moving step by step through jianghu clashes and palace power plays in a tense battle of wits to avenge his family and safeguard the realm.",
-    "year": "2025",
-    "rating": 5.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vMwB4BNicfWJl0JhU7YQApcoiHE.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/khHpr9W9cZ7mlQGvabC2IeG69pg.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/i1n1vZgQdU2rbbgnphR4x1JHQ1p.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "CN"
-    ],
-    "originalLanguage": "zh"
-  },
-  {
     "id": "277752",
     "tmdbId": 277752,
     "imdbId": "tt34719392",
@@ -2656,25 +2656,25 @@
     "originalLanguage": "es"
   },
   {
-    "id": "278100",
-    "tmdbId": 278100,
-    "imdbId": "tt24243760",
+    "id": "254482",
+    "tmdbId": 254482,
+    "imdbId": "tt35089518",
     "type": "tv",
-    "title": "The Town",
-    "overview": "A group of cash-strapped friends find their morals and relationships tested when they stumble upon a stolen fortune in their hometown.",
+    "title": "The Vendetta of An",
+    "overview": "Xie Huai'an, son of the Huben Army's creator, survives his family's massacre. After ten long years in hiding, he returns to Chang'an disguised as a lowly registrar, moving step by step through jianghu clashes and palace power plays in a tense battle of wits to avenge his family and safeguard the realm.",
     "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/k4EhIaAapcEc79mXvzjxmplGb0e.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gYSE4tc6Cl9eZ3p8md2y9j2NI2w.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wkuXE2qAppgk1lTnMqEQKNZejGb.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 34,
+    "rating": 5.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vMwB4BNicfWJl0JhU7YQApcoiHE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/khHpr9W9cZ7mlQGvabC2IeG69pg.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/i1n1vZgQdU2rbbgnphR4x1JHQ1p.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 51,
     "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
     "originCountries": [
-      "TR"
+      "CN"
     ],
-    "originalLanguage": "tr"
+    "originalLanguage": "zh"
   },
   {
     "id": "279601",
@@ -2696,6 +2696,27 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "278100",
+    "tmdbId": 278100,
+    "imdbId": "tt24243760",
+    "type": "tv",
+    "title": "The Town",
+    "overview": "A group of cash-strapped friends find their morals and relationships tested when they stumble upon a stolen fortune in their hometown.",
+    "year": "2025",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/k4EhIaAapcEc79mXvzjxmplGb0e.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gYSE4tc6Cl9eZ3p8md2y9j2NI2w.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wkuXE2qAppgk1lTnMqEQKNZejGb.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 34,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "TR"
+    ],
+    "originalLanguage": "tr"
   },
   {
     "id": "284744",
@@ -2845,27 +2866,6 @@
     "originalLanguage": "es"
   },
   {
-    "id": "250504",
-    "tmdbId": 250504,
-    "imdbId": "tt31974367",
-    "type": "tv",
-    "title": "The Beast in Me",
-    "overview": "A famous author is pulled into a twisted mind game with her rich, powerful new neighbor — who might be a murderer.",
-    "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jxf7JCfIMvGONWTNUIJ068sFixK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ylW0m5UztyyL4YFu8EC6usUHLF.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/brMvCXEjpkpgZfeDDPjXAqwAGN3.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 54,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "252193",
     "tmdbId": 252193,
     "imdbId": "tt32237534",
@@ -2887,25 +2887,25 @@
     "originalLanguage": "ja"
   },
   {
-    "id": "281013",
-    "tmdbId": 281013,
-    "imdbId": "tt38353551",
+    "id": "250504",
+    "tmdbId": 250504,
+    "imdbId": "tt31974367",
     "type": "tv",
-    "title": "Dynamite Kiss",
-    "overview": "A passionate fling in Jeju ends abruptly — until fate reunites an heir and a young woman when she joins his company, disguised as a married mother.",
+    "title": "The Beast in Me",
+    "overview": "A famous author is pulled into a twisted mind game with her rich, powerful new neighbor — who might be a murderer.",
     "year": "2025",
     "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qY3ltlWUB7u3ENocrMOkbGCGYnt.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cTFQKu8CLftXHUCIBGksfL8uhf3.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/8M6uxiedTxVj8OWgNletMu0NqHu.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 65,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jxf7JCfIMvGONWTNUIJ068sFixK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ylW0m5UztyyL4YFu8EC6usUHLF.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/brMvCXEjpkpgZfeDDPjXAqwAGN3.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 54,
     "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
+    "secondaryGenre": "Mystery",
     "originCountries": [
-      "KR"
+      "US"
     ],
-    "originalLanguage": "ko"
+    "originalLanguage": "en"
   },
   {
     "id": "301001",
@@ -2927,6 +2927,27 @@
       "IT"
     ],
     "originalLanguage": "it"
+  },
+  {
+    "id": "281013",
+    "tmdbId": 281013,
+    "imdbId": "tt38353551",
+    "type": "tv",
+    "title": "Dynamite Kiss",
+    "overview": "A passionate fling in Jeju ends abruptly — until fate reunites an heir and a young woman when she joins his company, disguised as a married mother.",
+    "year": "2025",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qY3ltlWUB7u3ENocrMOkbGCGYnt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cTFQKu8CLftXHUCIBGksfL8uhf3.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/8M6uxiedTxVj8OWgNletMu0NqHu.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "271885",
@@ -3077,27 +3098,6 @@
     "originalLanguage": "da"
   },
   {
-    "id": "247756",
-    "tmdbId": 247756,
-    "imdbId": "tt29457135",
-    "type": "tv",
-    "title": "The Monster of Florence",
-    "overview": "As a serial killer targets couples and strikes terror in Italy, authorities explore a case from 1968 that may be key to finding The Monster of Florence.",
-    "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1RRBxq1hEC7rKIp4yac96F9ObL5.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nYYJBixUNZAk4lmWdE5NBUfIMuw.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/61rA2xpPMccWQRe6dauahLaK6ez.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 68,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "IT"
-    ],
-    "originalLanguage": "it"
-  },
-  {
     "id": "301498",
     "tmdbId": 301498,
     "imdbId": "tt38501655",
@@ -3117,6 +3117,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "247756",
+    "tmdbId": 247756,
+    "imdbId": "tt29457135",
+    "type": "tv",
+    "title": "The Monster of Florence",
+    "overview": "As a serial killer targets couples and strikes terror in Italy, authorities explore a case from 1968 that may be key to finding The Monster of Florence.",
+    "year": "2025",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1RRBxq1hEC7rKIp4yac96F9ObL5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nYYJBixUNZAk4lmWdE5NBUfIMuw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/61rA2xpPMccWQRe6dauahLaK6ez.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 68,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "IT"
+    ],
+    "originalLanguage": "it"
   },
   {
     "id": "256624",
@@ -3226,27 +3247,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "225647",
-    "tmdbId": 225647,
-    "imdbId": "tt27987047",
-    "type": "tv",
-    "title": "Boots",
-    "overview": "After impulsively joining the U.S. Marine Corps, a bullied teen finds new purpose — and unexpected brotherhood — with his motley team of fellow recruits.",
-    "year": "2025",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/eEwe68oPFFDU4ehZ3sXiETE44Rt.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7a78G7fisRp9N9upjyX5b3GNRNI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cAtbFbdx56OcQ5jjxhpM2d5YZiI.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 50,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "262281",
     "tmdbId": 262281,
     "imdbId": "tt33241853",
@@ -3268,25 +3268,25 @@
     "originalLanguage": "en"
   },
   {
-    "id": "249551",
-    "tmdbId": 249551,
-    "imdbId": "tt32400599",
+    "id": "225647",
+    "tmdbId": 225647,
+    "imdbId": "tt27987047",
     "type": "tv",
-    "title": "Néro the Assassin",
-    "overview": "France, 1504. A ruthless assassin goes on the run with his estranged daughter in his quest to protect her from deadly enemies and evil forces.",
+    "title": "Boots",
+    "overview": "After impulsively joining the U.S. Marine Corps, a bullied teen finds new purpose — and unexpected brotherhood — with his motley team of fellow recruits.",
     "year": "2025",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cgzHLXOEILDwvj19tggt3ZLsfTF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lMdOqInVxIvEapJjxAvOoHc7tl5.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/5guntNLjQRpFhHfmOOAtG0CQ9LQ.png",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eEwe68oPFFDU4ehZ3sXiETE44Rt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7a78G7fisRp9N9upjyX5b3GNRNI.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/cAtbFbdx56OcQ5jjxhpM2d5YZiI.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 46,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Action & Adventure",
+    "runTimeMinutes": 50,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
     "originCountries": [
-      "FR"
+      "US"
     ],
-    "originalLanguage": "fr"
+    "originalLanguage": "en"
   },
   {
     "id": "262928",
@@ -3310,6 +3310,27 @@
     "originalLanguage": "zh"
   },
   {
+    "id": "249551",
+    "tmdbId": 249551,
+    "imdbId": "tt32400599",
+    "type": "tv",
+    "title": "Néro the Assassin",
+    "overview": "France, 1504. A ruthless assassin goes on the run with his estranged daughter in his quest to protect her from deadly enemies and evil forces.",
+    "year": "2025",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cgzHLXOEILDwvj19tggt3ZLsfTF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lMdOqInVxIvEapJjxAvOoHc7tl5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5guntNLjQRpFhHfmOOAtG0CQ9LQ.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 46,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "FR"
+    ],
+    "originalLanguage": "fr"
+  },
+  {
     "id": "300999",
     "tmdbId": 300999,
     "imdbId": "tt38362312",
@@ -3329,48 +3350,6 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "228689",
-    "tmdbId": 228689,
-    "imdbId": "tt32409807",
-    "type": "tv",
-    "title": "Genie, Make a Wish",
-    "overview": "After a thousand years, a quirky genie returns to grant wishes to a woman born without feelings. Can his magic bring love and wonder to her world?",
-    "year": "2025",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1dDj3NjJmmhHDb96C8Zp0j9RAyW.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Sci-Fi & Fantasy",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "271128",
-    "tmdbId": 271128,
-    "imdbId": "tt31828197",
-    "type": "tv",
-    "title": "The New Force",
-    "overview": "An understaffed police district in 1950s Sweden launches a bold experiment to introduce its first group of female officers.",
-    "year": "2025",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/slACzBGkUWKHbU8bEwcR2Uvo1Ir.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jWUcTfpLo1nVBqBrbzZYP1hTMqf.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9UqaJlglfGZEY1IaNy5dejNrc9D.png",
-    "certificate": "M18",
-    "runTimeMinutes": 41,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "SE"
-    ],
-    "originalLanguage": "sv"
   },
   {
     "id": "243200",
@@ -3394,25 +3373,46 @@
     "originalLanguage": "es"
   },
   {
-    "id": "250988",
-    "tmdbId": 250988,
-    "imdbId": "tt13542714",
+    "id": "271128",
+    "tmdbId": 271128,
+    "imdbId": "tt31828197",
     "type": "tv",
-    "title": "House of Guinness",
-    "overview": "Dublin, 1868. The Guinness family patriarch is dead, and his four children — each with dark secrets to hide — hold the brewery's fate in their hands.",
+    "title": "The New Force",
+    "overview": "An understaffed police district in 1950s Sweden launches a bold experiment to introduce its first group of female officers.",
     "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1ELIdCCzB1afeO0KQh2lvUaOxjd.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9DYiqTSXljKcBwauReMgvcdZV6N.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/slACzBGkUWKHbU8bEwcR2Uvo1Ir.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jWUcTfpLo1nVBqBrbzZYP1hTMqf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9UqaJlglfGZEY1IaNy5dejNrc9D.png",
+    "certificate": "M18",
+    "runTimeMinutes": 41,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
-      "GB"
+      "SE"
     ],
-    "originalLanguage": "en"
+    "originalLanguage": "sv"
+  },
+  {
+    "id": "228689",
+    "tmdbId": 228689,
+    "imdbId": "tt32409807",
+    "type": "tv",
+    "title": "Genie, Make a Wish",
+    "overview": "After a thousand years, a quirky genie returns to grant wishes to a woman born without feelings. Can his magic bring love and wonder to her world?",
+    "year": "2025",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1dDj3NjJmmhHDb96C8Zp0j9RAyW.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "255859",
@@ -3432,6 +3432,27 @@
     "secondaryGenre": "Mystery",
     "originCountries": [
       "CA"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "250988",
+    "tmdbId": 250988,
+    "imdbId": "tt13542714",
+    "type": "tv",
+    "title": "House of Guinness",
+    "overview": "Dublin, 1868. The Guinness family patriarch is dead, and his four children — each with dark secrets to hide — hold the brewery's fate in their hands.",
+    "year": "2025",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1ELIdCCzB1afeO0KQh2lvUaOxjd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9DYiqTSXljKcBwauReMgvcdZV6N.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -3457,6 +3478,27 @@
     "originalLanguage": "es"
   },
   {
+    "id": "255752",
+    "tmdbId": 255752,
+    "imdbId": "tt32499579",
+    "type": "tv",
+    "title": "Haunted Hotel",
+    "overview": "After inheriting a hotel from her late brother, a single mom moves in with his good-natured ghost — and high-maintenance guests who will never check out.",
+    "year": "2025",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4arTlVw8oceZDOhGv9GFrgGztUq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4XC9L1t7bobqSJMCqcan3LxA4nu.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 26,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "245648",
     "tmdbId": 245648,
     "imdbId": "tt31173096",
@@ -3478,25 +3520,25 @@
     "originalLanguage": "es"
   },
   {
-    "id": "255752",
-    "tmdbId": 255752,
-    "imdbId": "tt32499579",
+    "id": "278011",
+    "tmdbId": 278011,
+    "imdbId": "tt34692112",
     "type": "tv",
-    "title": "Haunted Hotel",
-    "overview": "After inheriting a hotel from her late brother, a single mom moves in with his good-natured ghost — and high-maintenance guests who will never check out.",
+    "title": "Platonic",
+    "overview": "When a suave stranger with a hidden agenda checks into the Blue Moon Hotel, chaos and raunchy romance ensnare the two unhinged sisters who work there.",
     "year": "2025",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4arTlVw8oceZDOhGv9GFrgGztUq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4XC9L1t7bobqSJMCqcan3LxA4nu.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 26,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
+    "rating": 5.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dj8A4dX6oC7DFD2RWLqvMLMPVQ3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c7mQmsBKo3xKAVsdNVuqKz7eZxb.jpg",
+    "logoUrl": null,
+    "certificate": "NC16",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
     "originCountries": [
-      "US"
+      "TR"
     ],
-    "originalLanguage": "en"
+    "originalLanguage": "tr"
   },
   {
     "id": "249039",
@@ -3519,27 +3561,6 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "278011",
-    "tmdbId": 278011,
-    "imdbId": "tt34692112",
-    "type": "tv",
-    "title": "Platonic",
-    "overview": "When a suave stranger with a hidden agenda checks into the Blue Moon Hotel, chaos and raunchy romance ensnare the two unhinged sisters who work there.",
-    "year": "2025",
-    "rating": 5.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dj8A4dX6oC7DFD2RWLqvMLMPVQ3.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c7mQmsBKo3xKAVsdNVuqKz7eZxb.jpg",
-    "logoUrl": null,
-    "certificate": "NC16",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "TR"
-    ],
-    "originalLanguage": "tr"
   },
   {
     "id": "224414",
@@ -3584,27 +3605,6 @@
     "originalLanguage": "sv"
   },
   {
-    "id": "246485",
-    "tmdbId": 246485,
-    "imdbId": "tt31219594",
-    "type": "tv",
-    "title": "The Dead Girls",
-    "overview": "The story of the Baladro sisters, known as “Las Poquianchis”, who built a brothel empire and became merciless killers in 1960s Mexico.",
-    "year": "2025",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/29VlRRFkGiFJFRZJBrYGPF2Ypz9.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rmIQiFYnTDttJMehqkw2GEaO18Y.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rGIeMXrxTvHv8Fo6FzKatm2ebTD.png",
-    "certificate": "19",
-    "runTimeMinutes": 79,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "MX"
-    ],
-    "originalLanguage": "es"
-  },
-  {
     "id": "298234",
     "tmdbId": 298234,
     "imdbId": "tt37898320",
@@ -3624,6 +3624,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "246485",
+    "tmdbId": 246485,
+    "imdbId": "tt31219594",
+    "type": "tv",
+    "title": "The Dead Girls",
+    "overview": "The story of the Baladro sisters, known as “Las Poquianchis”, who built a brothel empire and became merciless killers in 1960s Mexico.",
+    "year": "2025",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/29VlRRFkGiFJFRZJBrYGPF2Ypz9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rmIQiFYnTDttJMehqkw2GEaO18Y.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rGIeMXrxTvHv8Fo6FzKatm2ebTD.png",
+    "certificate": "19",
+    "runTimeMinutes": 79,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "MX"
+    ],
+    "originalLanguage": "es"
   },
   {
     "id": "243248",
@@ -3794,27 +3815,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "258462",
-    "tmdbId": 258462,
-    "imdbId": "tt32874331",
-    "type": "tv",
-    "title": "In the Mud",
-    "overview": "Five female prisoners forge a unique bond after a deadly accident... until corruption and turf wars within a ruthless prison threaten to destroy them.",
-    "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9JWQYB7FkGtg47wFO7GOrUDgYrx.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bxPELhUZNgbFUN31EZTBC99wOHD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/u7smdtlyDUFClLhanfYajasi7yX.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 41,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "AR"
-    ],
-    "originalLanguage": "es"
-  },
-  {
     "id": "271823",
     "tmdbId": 271823,
     "imdbId": "tt33384059",
@@ -3834,6 +3834,27 @@
       "AU"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "258462",
+    "tmdbId": 258462,
+    "imdbId": "tt32874331",
+    "type": "tv",
+    "title": "In the Mud",
+    "overview": "Five female prisoners forge a unique bond after a deadly accident... until corruption and turf wars within a ruthless prison threaten to destroy them.",
+    "year": "2025",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9JWQYB7FkGtg47wFO7GOrUDgYrx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bxPELhUZNgbFUN31EZTBC99wOHD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/u7smdtlyDUFClLhanfYajasi7yX.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 41,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "AR"
+    ],
+    "originalLanguage": "es"
   },
   {
     "id": "272467",
@@ -3878,6 +3899,27 @@
     "originalLanguage": "th"
   },
   {
+    "id": "281004",
+    "tmdbId": 281004,
+    "imdbId": "tt37660730",
+    "type": "tv",
+    "title": "Beyond the Bar",
+    "overview": "A young, rookie lawyer with a strong sense of justice joins a top law firm — navigating the complex legal world under a cold, demanding mentor.",
+    "year": "2025",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nN6mZZxJBPZXBjLxnjgpnoRvswk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9MEzfTNfnTvCLHXfRu7a5TSJCsx.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xV8qwkkJFSsToqmAeVTYmsIaue2.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 87,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "245159",
     "tmdbId": 245159,
     "imdbId": "tt31116964",
@@ -3899,25 +3941,25 @@
     "originalLanguage": "th"
   },
   {
-    "id": "281004",
-    "tmdbId": 281004,
-    "imdbId": "tt37660730",
+    "id": "252751",
+    "tmdbId": 252751,
+    "imdbId": "tt32213668",
     "type": "tv",
-    "title": "Beyond the Bar",
-    "overview": "A young, rookie lawyer with a strong sense of justice joins a top law firm — navigating the complex legal world under a cold, demanding mentor.",
+    "title": "Leanne",
+    "overview": "When her husband leaves her for another woman, a resilient Southern mom starts over with the support of her loving, but unfiltered family.",
     "year": "2025",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/nN6mZZxJBPZXBjLxnjgpnoRvswk.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9MEzfTNfnTvCLHXfRu7a5TSJCsx.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/xV8qwkkJFSsToqmAeVTYmsIaue2.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 87,
-    "primaryGenre": "Drama",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ttfk34wnKFTKK4LkoRR4dCV9u5n.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2HuHGBzavbM7YTizGabBGpP0Spv.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ouDqzUFBkiFXphg4GCfdEKtpKqG.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 20,
+    "primaryGenre": "Comedy",
     "secondaryGenre": "",
     "originCountries": [
-      "KR"
+      "US"
     ],
-    "originalLanguage": "ko"
+    "originalLanguage": "en"
   },
   {
     "id": "247670",
@@ -3941,21 +3983,21 @@
     "originalLanguage": "ja"
   },
   {
-    "id": "252751",
-    "tmdbId": 252751,
-    "imdbId": "tt32213668",
+    "id": "294611",
+    "tmdbId": 294611,
+    "imdbId": "tt37438628",
     "type": "tv",
-    "title": "Leanne",
-    "overview": "When her husband leaves her for another woman, a resilient Southern mom starts over with the support of her loving, but unfiltered family.",
+    "title": "Conversations with a Killer: The Son of Sam Tapes",
+    "overview": "Mixing present-day interviews with previously unheard recordings, this true-crime series examines serial killer David Berkowitz's mark on 1970s New York.",
     "year": "2025",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ttfk34wnKFTKK4LkoRR4dCV9u5n.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2HuHGBzavbM7YTizGabBGpP0Spv.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ouDqzUFBkiFXphg4GCfdEKtpKqG.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 20,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bSJ221k1EOuBHiye7ae29VqxjnS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yhY39CpkRZIDLQFYMd4K0JdTg55.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hDnagmUhKuWeW3bwtpGOvROKCXh.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
@@ -3981,27 +4023,6 @@
       "MX"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "294611",
-    "tmdbId": 294611,
-    "imdbId": "tt37438628",
-    "type": "tv",
-    "title": "Conversations with a Killer: The Son of Sam Tapes",
-    "overview": "Mixing present-day interviews with previously unheard recordings, this true-crime series examines serial killer David Berkowitz's mark on 1970s New York.",
-    "year": "2025",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/bSJ221k1EOuBHiye7ae29VqxjnS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yhY39CpkRZIDLQFYMd4K0JdTg55.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/hDnagmUhKuWeW3bwtpGOvROKCXh.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 60,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   },
   {
     "id": "297010",
@@ -4110,27 +4131,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "248852",
-    "tmdbId": 248852,
-    "imdbId": "tt31710822",
-    "type": "tv",
-    "title": "UNTAMED",
-    "overview": "In the vast expanse of Yosemite National Park, a woman's death draws a federal agent into lawless terrain — where nature obeys no rules but its own.",
-    "year": "2025",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tclYY8RGieQwkJXDxZGf505Zybr.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oGsh97JAA6LYu92B6TEswrjac8W.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/2nNW0T64ZEjbtG4gTTOUjHDEUcS.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "252125",
     "tmdbId": 252125,
     "imdbId": "tt36517681",
@@ -4150,6 +4150,27 @@
       "EG"
     ],
     "originalLanguage": "ar"
+  },
+  {
+    "id": "248852",
+    "tmdbId": 248852,
+    "imdbId": "tt31710822",
+    "type": "tv",
+    "title": "UNTAMED",
+    "overview": "In the vast expanse of Yosemite National Park, a woman's death draws a federal agent into lawless terrain — where nature obeys no rules but its own.",
+    "year": "2025",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tclYY8RGieQwkJXDxZGf505Zybr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oGsh97JAA6LYu92B6TEswrjac8W.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/2nNW0T64ZEjbtG4gTTOUjHDEUcS.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 51,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "294726",
@@ -4195,6 +4216,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "272466",
+    "tmdbId": 272466,
+    "imdbId": "tt36125791",
+    "type": "tv",
+    "title": "Under a Dark Sun",
+    "overview": "On the run from her troubled past, a young mother is accused of killing her new boss at a flower farm just before discovering he's actually her father.",
+    "year": "2025",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qRpM05HzTidQFJLKnoXlvqAVcrr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f6wPBGmukimVnVNOyLRmHLCjMb0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/h0m5FKcMv8dIWmcdVg8Jz5SJl0C.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 51,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "FR"
+    ],
+    "originalLanguage": "fr"
+  },
+  {
     "id": "246026",
     "tmdbId": 246026,
     "imdbId": "tt31220187",
@@ -4215,27 +4257,6 @@
       "US"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "272466",
-    "tmdbId": 272466,
-    "imdbId": "tt36125791",
-    "type": "tv",
-    "title": "Under a Dark Sun",
-    "overview": "On the run from her troubled past, a young mother is accused of killing her new boss at a flower farm just before discovering he's actually her father.",
-    "year": "2025",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qRpM05HzTidQFJLKnoXlvqAVcrr.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f6wPBGmukimVnVNOyLRmHLCjMb0.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/h0m5FKcMv8dIWmcdVg8Jz5SJl0C.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "FR"
-    ],
-    "originalLanguage": "fr"
   },
   {
     "id": "262277",
@@ -4302,27 +4323,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "232766",
-    "tmdbId": 232766,
-    "imdbId": "tt29650530",
-    "type": "tv",
-    "title": "Mercy for None",
-    "overview": "After severing ties with his gang, a former gangster returns to uncover the truth behind his brother's death — embarking on a relentless path of revenge.",
-    "year": "2025",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/AjL335mFBe7LgCqo3w0RNBSbbZU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fWJjsS2Tr2dlpYuw3o7Lifvgkru.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/x5mClwGfIQiIyYU8bWSpds7jBq2.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 49,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "284605",
     "tmdbId": 284605,
     "imdbId": "tt28703560",
@@ -4342,6 +4342,27 @@
       "AU"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "232766",
+    "tmdbId": 232766,
+    "imdbId": "tt29650530",
+    "type": "tv",
+    "title": "Mercy for None",
+    "overview": "After severing ties with his gang, a former gangster returns to uncover the truth behind his brother's death — embarking on a relentless path of revenge.",
+    "year": "2025",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AjL335mFBe7LgCqo3w0RNBSbbZU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fWJjsS2Tr2dlpYuw3o7Lifvgkru.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/x5mClwGfIQiIyYU8bWSpds7jBq2.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 49,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   },
   {
     "id": "291256",
@@ -4365,6 +4386,27 @@
     "originalLanguage": "it"
   },
   {
+    "id": "283776",
+    "tmdbId": 283776,
+    "imdbId": "tt35675668",
+    "type": "tv",
+    "title": "Mad Unicorn",
+    "overview": "An aspiring entrepreneur breaks new ground with the launch of a startup courier service that brings new opportunities — and powerful enemies.",
+    "year": "2025",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pKHgfFTsviq9C6NZmkQKciFH4Qc.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/65Ku5mNJIoBa6gxMsRpsjDPpz6s.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kMAF9CAg9u5XCyyLdb5PFPmexrU.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 66,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "TH"
+    ],
+    "originalLanguage": "th"
+  },
+  {
     "id": "245703",
     "tmdbId": 245703,
     "imdbId": "tt27995114",
@@ -4385,27 +4427,6 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "283776",
-    "tmdbId": 283776,
-    "imdbId": "tt35675668",
-    "type": "tv",
-    "title": "Mad Unicorn",
-    "overview": "An aspiring entrepreneur breaks new ground with the launch of a startup courier service that brings new opportunities — and powerful enemies.",
-    "year": "2025",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pKHgfFTsviq9C6NZmkQKciFH4Qc.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/65Ku5mNJIoBa6gxMsRpsjDPpz6s.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/kMAF9CAg9u5XCyyLdb5PFPmexrU.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 66,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "TH"
-    ],
-    "originalLanguage": "th"
   },
   {
     "id": "289486",
@@ -4534,27 +4555,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "255779",
-    "tmdbId": 255779,
-    "imdbId": "tt32063523",
-    "type": "tv",
-    "title": "Bet",
-    "overview": "At a private school where gambling determines social status, a skillful new student with a mysterious past is shaking things up — and betting on revenge.",
-    "year": "2025",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/e3ENTAEDEO949khpVkJWgcWnwGG.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vx4UhH0RKQOG5etc2qVikStLFqG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wepKjGHTbo8uyKdjBlG7ID5uCkY.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 36,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "CA"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "262878",
     "tmdbId": 262878,
     "imdbId": "tt33496221",
@@ -4576,23 +4576,23 @@
     "originalLanguage": "da"
   },
   {
-    "id": "283367",
-    "tmdbId": 283367,
-    "imdbId": "tt35630036",
+    "id": "255779",
+    "tmdbId": 255779,
+    "imdbId": "tt32063523",
     "type": "tv",
-    "title": "American Manhunt: Osama bin Laden",
-    "overview": "Featuring rare footage and interviews with CIA insiders, this edge-of-your-seat documentary series traces the epic hunt for Osama bin Laden.",
+    "title": "Bet",
+    "overview": "At a private school where gambling determines social status, a skillful new student with a mysterious past is shaking things up — and betting on revenge.",
     "year": "2025",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/g9CkBu9ZFGdguoukibrkyvbvCTo.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/caWsWNJBOogpYoz9vBiHDvnduy0.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9iZocPQ6EddJ20tIQDwdpiza1cy.png",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e3ENTAEDEO949khpVkJWgcWnwGG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vx4UhH0RKQOG5etc2qVikStLFqG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wepKjGHTbo8uyKdjBlG7ID5uCkY.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 81,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
+    "runTimeMinutes": 36,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
     "originCountries": [
-      "US"
+      "CA"
     ],
     "originalLanguage": "en"
   },
@@ -4614,6 +4614,27 @@
     "secondaryGenre": "Crime",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "283367",
+    "tmdbId": 283367,
+    "imdbId": "tt35630036",
+    "type": "tv",
+    "title": "American Manhunt: Osama bin Laden",
+    "overview": "Featuring rare footage and interviews with CIA insiders, this edge-of-your-seat documentary series traces the epic hunt for Osama bin Laden.",
+    "year": "2025",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/g9CkBu9ZFGdguoukibrkyvbvCTo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/caWsWNJBOogpYoz9vBiHDvnduy0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9iZocPQ6EddJ20tIQDwdpiza1cy.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 81,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -4723,25 +4744,25 @@
     "originalLanguage": "en"
   },
   {
-    "id": "122781",
-    "tmdbId": 122781,
-    "imdbId": "tt14164922",
+    "id": "286788",
+    "tmdbId": 286788,
+    "imdbId": "tt36242714",
     "type": "tv",
-    "title": "Asterix & Obelix: The Big Fight",
-    "overview": "When their druid forgets how to prepare the magic potion, Asterix and Obelix must defend the village as Caesar plots to use a Gallic law against them.",
+    "title": "Turning Point: The Vietnam War",
+    "overview": "This thought-provoking documentary series examines the harrowing consequences of the Vietnam War, from the Gulf of Tonkin incident to the fall of Saigon.",
     "year": "2025",
     "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yiBvCHwN3zFBTENZrkhMqy3BClO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rLUC7hOsXtYCg1DfUIVpnes4VJX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/n9QM6x9a7S1ovFFSDYOVV0Kpe4V.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 38,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action & Adventure",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pwyhia2REWLVv3UmY9Cc5N7Gtfx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yGCt11S62nIIY1GtBB0oNmuRaH1.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oE6l4ZCzxfyMLjuoLw6GhYrauqr.png",
+    "certificate": "15",
+    "runTimeMinutes": 84,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "War & Politics",
     "originCountries": [
-      "FR"
+      "US"
     ],
-    "originalLanguage": "fr"
+    "originalLanguage": "en"
   },
   {
     "id": "226362",
@@ -4765,25 +4786,25 @@
     "originalLanguage": "es"
   },
   {
-    "id": "286788",
-    "tmdbId": 286788,
-    "imdbId": "tt36242714",
+    "id": "122781",
+    "tmdbId": 122781,
+    "imdbId": "tt14164922",
     "type": "tv",
-    "title": "Turning Point: The Vietnam War",
-    "overview": "This thought-provoking documentary series examines the harrowing consequences of the Vietnam War, from the Gulf of Tonkin incident to the fall of Saigon.",
+    "title": "Asterix & Obelix: The Big Fight",
+    "overview": "When their druid forgets how to prepare the magic potion, Asterix and Obelix must defend the village as Caesar plots to use a Gallic law against them.",
     "year": "2025",
     "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pwyhia2REWLVv3UmY9Cc5N7Gtfx.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yGCt11S62nIIY1GtBB0oNmuRaH1.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/oE6l4ZCzxfyMLjuoLw6GhYrauqr.png",
-    "certificate": "15",
-    "runTimeMinutes": 84,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "War & Politics",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yiBvCHwN3zFBTENZrkhMqy3BClO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rLUC7hOsXtYCg1DfUIVpnes4VJX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/n9QM6x9a7S1ovFFSDYOVV0Kpe4V.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 38,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action & Adventure",
     "originCountries": [
-      "US"
+      "FR"
     ],
-    "originalLanguage": "en"
+    "originalLanguage": "fr"
   },
   {
     "id": "287420",
@@ -4828,27 +4849,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "240993",
-    "tmdbId": 240993,
-    "imdbId": "tt28088031",
-    "type": "tv",
-    "title": "Ransom Canyon",
-    "overview": "Passions run deep in a small Texas town, as three ranching dynasties fight for their land, their legacies and the people they love.",
-    "year": "2025",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1efzyMfIe3WauOCWk7Gn56gj7sL.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/29P64FqDp0UVa9oJsIl49PHn5tH.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/AbPYuiL273sraTirGuR1bqTRkii.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 58,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Western",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "278004",
     "tmdbId": 278004,
     "imdbId": "tt30965512",
@@ -4870,25 +4870,25 @@
     "originalLanguage": "tr"
   },
   {
-    "id": "252591",
-    "tmdbId": 252591,
-    "imdbId": "tt32245125",
+    "id": "240993",
+    "tmdbId": 240993,
+    "imdbId": "tt28088031",
     "type": "tv",
-    "title": "Project UFO",
-    "overview": "A smug TV host and a small-town ufologist work to uncover the origins of an alleged UFO sighting, splitting the nation in a storm of doubts and beliefs.",
+    "title": "Ransom Canyon",
+    "overview": "Passions run deep in a small Texas town, as three ranching dynasties fight for their land, their legacies and the people they love.",
     "year": "2025",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/o6UuFbNWWn70CODRDrzXhr0fCK6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1kDcpOzVcyqqP0UXj0kX8WIOIY7.jpg",
-    "logoUrl": null,
-    "certificate": "M18",
-    "runTimeMinutes": 55,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1efzyMfIe3WauOCWk7Gn56gj7sL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/29P64FqDp0UVa9oJsIl49PHn5tH.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AbPYuiL273sraTirGuR1bqTRkii.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Western",
     "originCountries": [
-      "PL"
+      "US"
     ],
-    "originalLanguage": "pl"
+    "originalLanguage": "en"
   },
   {
     "id": "286840",
@@ -4910,6 +4910,27 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "252591",
+    "tmdbId": 252591,
+    "imdbId": "tt32245125",
+    "type": "tv",
+    "title": "Project UFO",
+    "overview": "A smug TV host and a small-town ufologist work to uncover the origins of an alleged UFO sighting, splitting the nation in a storm of doubts and beliefs.",
+    "year": "2025",
+    "rating": 5.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/o6UuFbNWWn70CODRDrzXhr0fCK6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1kDcpOzVcyqqP0UXj0kX8WIOIY7.jpg",
+    "logoUrl": null,
+    "certificate": "M18",
+    "runTimeMinutes": 55,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
   },
   {
     "id": "275388",
@@ -5017,27 +5038,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "235930",
-    "tmdbId": 235930,
-    "imdbId": "tt15716776",
-    "type": "tv",
-    "title": "Devil May Cry",
-    "overview": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
-    "year": "2025",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mX9tqfpjqwreONJHhap7SnSSowe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/o9hnKyKcgroZbpT9bRIqhftxdJ6.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 35,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "247784",
     "tmdbId": 247784,
     "imdbId": "tt31407116",
@@ -5053,6 +5053,27 @@
     "runTimeMinutes": 46,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "235930",
+    "tmdbId": 235930,
+    "imdbId": "tt15716776",
+    "type": "tv",
+    "title": "Devil May Cry",
+    "overview": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
+    "year": "2025",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mX9tqfpjqwreONJHhap7SnSSowe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/o9hnKyKcgroZbpT9bRIqhftxdJ6.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 35,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "US"
     ],
@@ -5101,27 +5122,6 @@
     "originalLanguage": "es"
   },
   {
-    "id": "285380",
-    "tmdbId": 285380,
-    "imdbId": "tt15789898",
-    "type": "tv",
-    "title": "Gold & Greed: The Hunt for Fenn's Treasure",
-    "overview": "An eccentric man named Forrest Fenn sets off a real-life treasure hunt when he hides a chest of gold in the Rockies — and leaves clues in a cryptic poem.",
-    "year": "2025",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xqI1InBVw7MV7AId8nY5p8YBAn0.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wXlMjRWFduQZDKT1Tlo6a5dOkve.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9fDtlK1FmMSqjTrvegOMzfmZ7xh.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 48,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "287131",
     "tmdbId": 287131,
     "imdbId": "tt36241713",
@@ -5141,6 +5141,27 @@
       "FR"
     ],
     "originalLanguage": "fr"
+  },
+  {
+    "id": "285380",
+    "tmdbId": 285380,
+    "imdbId": "tt15789898",
+    "type": "tv",
+    "title": "Gold & Greed: The Hunt for Fenn's Treasure",
+    "overview": "An eccentric man named Forrest Fenn sets off a real-life treasure hunt when he hides a chest of gold in the Rockies — and leaves clues in a cryptic poem.",
+    "year": "2025",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xqI1InBVw7MV7AId8nY5p8YBAn0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wXlMjRWFduQZDKT1Tlo6a5dOkve.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9fDtlK1FmMSqjTrvegOMzfmZ7xh.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "250312",
@@ -5164,25 +5185,25 @@
     "originalLanguage": "es"
   },
   {
-    "id": "242054",
-    "tmdbId": 242054,
-    "imdbId": "tt8740614",
+    "id": "283483",
+    "tmdbId": 283483,
+    "imdbId": "tt34691842",
     "type": "tv",
-    "title": "The Residence",
-    "overview": "A brilliant, eccentric detective must solve a murder in the White House residence — where the staff and guests at a state dinner are all suspects.",
+    "title": "Bet Your Life",
+    "overview": "A down-and-out sports betting writer is roped into teaming up with the ghost of a bossy business tycoon demanding to crack his own murder case.",
     "year": "2025",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cJZbg425I9LF3SlJVQDOg4nJEvq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rhwN3mIN89zlDveR0gv0VkrspXa.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/w9c6L3Xo6CAx4glPDJaEssh18RG.png",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tT16uPa4TyP8SogNA2KpWSm6IrQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bR4UKhJ0ZGGDdLOWwtEqtQHedjt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/cUKFhwq0V7pJZWxmTH22V1Y170d.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 88,
+    "runTimeMinutes": 39,
     "primaryGenre": "Comedy",
-    "secondaryGenre": "Crime",
+    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
-      "US"
+      "TR"
     ],
-    "originalLanguage": "en"
+    "originalLanguage": "tr"
   },
   {
     "id": "231727",
@@ -5206,25 +5227,25 @@
     "originalLanguage": "en"
   },
   {
-    "id": "283483",
-    "tmdbId": 283483,
-    "imdbId": "tt34691842",
+    "id": "242054",
+    "tmdbId": 242054,
+    "imdbId": "tt8740614",
     "type": "tv",
-    "title": "Bet Your Life",
-    "overview": "A down-and-out sports betting writer is roped into teaming up with the ghost of a bossy business tycoon demanding to crack his own murder case.",
+    "title": "The Residence",
+    "overview": "A brilliant, eccentric detective must solve a murder in the White House residence — where the staff and guests at a state dinner are all suspects.",
     "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tT16uPa4TyP8SogNA2KpWSm6IrQ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bR4UKhJ0ZGGDdLOWwtEqtQHedjt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cUKFhwq0V7pJZWxmTH22V1Y170d.png",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cJZbg425I9LF3SlJVQDOg4nJEvq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rhwN3mIN89zlDveR0gv0VkrspXa.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/w9c6L3Xo6CAx4glPDJaEssh18RG.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 39,
+    "runTimeMinutes": 88,
     "primaryGenre": "Comedy",
-    "secondaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Crime",
     "originCountries": [
-      "TR"
+      "US"
     ],
-    "originalLanguage": "tr"
+    "originalLanguage": "en"
   },
   {
     "id": "249042",
@@ -5270,26 +5291,25 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "225399",
-    "tmdbId": 225399,
-    "imdbId": "tt15198870",
+    "id": "284792",
+    "tmdbId": 284792,
+    "imdbId": "tt35836959",
     "type": "tv",
-    "title": "The Leopard",
-    "overview": "Amid the unification of 1860s Italy, a Sicilian prince grapples with the collision between his family's ancient privilege and revolutionary change.",
+    "title": "Medusa",
+    "overview": "Somebody wants to kill CEO Bárbara Hidalgo. Can she find the culprit as her family schemes ruthlessly for control of their Colombian business empire?",
     "year": "2025",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aHjnX5tFWwjpUiKsaBHKDYfpNV2.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/z7WRwU0I4liizhNSZW0OeuBFU7v.png",
+    "rating": 5.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mFsjwJdNBKDRYLqPdBFaoVCKXLq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gm7OMY4t99UpiMpIShNOKvKLQwO.jpg",
+    "logoUrl": null,
     "certificate": "TV-MA",
-    "runTimeMinutes": 60,
+    "runTimeMinutes": 37,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
-      "IT",
-      "GB"
+      "CO"
     ],
-    "originalLanguage": "it"
+    "originalLanguage": "es"
   },
   {
     "id": "283484",
@@ -5313,25 +5333,26 @@
     "originalLanguage": "pl"
   },
   {
-    "id": "284792",
-    "tmdbId": 284792,
-    "imdbId": "tt35836959",
+    "id": "225399",
+    "tmdbId": 225399,
+    "imdbId": "tt15198870",
     "type": "tv",
-    "title": "Medusa",
-    "overview": "Somebody wants to kill CEO Bárbara Hidalgo. Can she find the culprit as her family schemes ruthlessly for control of their Colombian business empire?",
+    "title": "The Leopard",
+    "overview": "Amid the unification of 1860s Italy, a Sicilian prince grapples with the collision between his family's ancient privilege and revolutionary change.",
     "year": "2025",
-    "rating": 5.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mFsjwJdNBKDRYLqPdBFaoVCKXLq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gm7OMY4t99UpiMpIShNOKvKLQwO.jpg",
-    "logoUrl": null,
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aHjnX5tFWwjpUiKsaBHKDYfpNV2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/z7WRwU0I4liizhNSZW0OeuBFU7v.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 37,
+    "runTimeMinutes": 60,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
-      "CO"
+      "IT",
+      "GB"
     ],
-    "originalLanguage": "es"
+    "originalLanguage": "it"
   },
   {
     "id": "254391",
@@ -5502,6 +5523,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "282201",
+    "tmdbId": 282201,
+    "imdbId": "tt35435624",
+    "type": "tv",
+    "title": "Surviving Black Hawk Down",
+    "overview": "In extraordinary detail, US soldiers and Somali fighters recall the 1993 Battle of Mogadishu and the now-famous downing of three Black Hawk helicopters.",
+    "year": "2025",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/K2pPWcpbkcnECZaUcgYVjPFMHL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9zh63vQFLaCmWpSU575q5lTu2yu.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ms9qcK6iHP2DMzLxgYjqRazDbPS.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 56,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "259288",
     "tmdbId": 259288,
     "imdbId": "tt35683421",
@@ -5523,23 +5565,44 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "282201",
-    "tmdbId": 282201,
-    "imdbId": "tt35435624",
+    "id": "248982",
+    "tmdbId": 248982,
+    "imdbId": "tt29135600",
     "type": "tv",
-    "title": "Surviving Black Hawk Down",
-    "overview": "In extraordinary detail, US soldiers and Somali fighters recall the 1993 Battle of Mogadishu and the now-famous downing of three Black Hawk helicopters.",
+    "title": "Cassandra",
+    "overview": "A family moves into a vintage smart home and discovers that it's under the control of a virtual assistant — who will stop at nothing to keep them there.",
     "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/K2pPWcpbkcnECZaUcgYVjPFMHL.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9zh63vQFLaCmWpSU575q5lTu2yu.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ms9qcK6iHP2DMzLxgYjqRazDbPS.png",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/62TJdt6GlzdRbyWY9RYWjljgg3b.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4GAmr9BWRfVjZ3GAntm7yjVf82i.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qFXX3uSCjdQHDmdt3PvgRdcuLSH.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 56,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "War & Politics",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "",
     "originCountries": [
-      "GB"
+      "DE"
+    ],
+    "originalLanguage": "de"
+  },
+  {
+    "id": "241501",
+    "tmdbId": 241501,
+    "imdbId": "tt30428143",
+    "type": "tv",
+    "title": "Apple Cider Vinegar",
+    "overview": "Two young women advocate for wellness remedies to cure deadly illnesses, unraveling their lives as they unknowingly — and knowingly — mislead the world.",
+    "year": "2025",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d55nhKP5A3YEwwOa91Qh7bs3yOt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c2r31iNC052gj1noKDntFEh1VHX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zYN4qlACCOFrhdzBd74JpwXkwnX.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "AU"
     ],
     "originalLanguage": "en"
   },
@@ -5565,46 +5628,25 @@
     "originalLanguage": "sv"
   },
   {
-    "id": "241501",
-    "tmdbId": 241501,
-    "imdbId": "tt30428143",
+    "id": "255355",
+    "tmdbId": 255355,
+    "imdbId": "tt33305711",
     "type": "tv",
-    "title": "Apple Cider Vinegar",
-    "overview": "Two young women advocate for wellness remedies to cure deadly illnesses, unraveling their lives as they unknowingly — and knowingly — mislead the world.",
+    "title": "Amandaland",
+    "overview": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland.",
     "year": "2025",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/d55nhKP5A3YEwwOa91Qh7bs3yOt.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/c2r31iNC052gj1noKDntFEh1VHX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zYN4qlACCOFrhdzBd74JpwXkwnX.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "AU"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "248982",
-    "tmdbId": 248982,
-    "imdbId": "tt29135600",
-    "type": "tv",
-    "title": "Cassandra",
-    "overview": "A family moves into a vintage smart home and discovers that it's under the control of a virtual assistant — who will stop at nothing to keep them there.",
-    "year": "2025",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/62TJdt6GlzdRbyWY9RYWjljgg3b.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4GAmr9BWRfVjZ3GAntm7yjVf82i.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qFXX3uSCjdQHDmdt3PvgRdcuLSH.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
-    "primaryGenre": "Sci-Fi & Fantasy",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4QDYK4EpwuLb54TmRPZioKJwUtE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/13lP4ZIoP9pq31nuMBdJ2T1MEJo.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jPoNZWKzVJCebEZLw0qRhucGXGN.png",
+    "certificate": "15",
+    "runTimeMinutes": 30,
+    "primaryGenre": "Comedy",
     "secondaryGenre": "",
     "originCountries": [
-      "DE"
+      "GB"
     ],
-    "originalLanguage": "de"
+    "originalLanguage": "en"
   },
   {
     "id": "246025",
@@ -5626,27 +5668,6 @@
       "MX"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "255355",
-    "tmdbId": 255355,
-    "imdbId": "tt33305711",
-    "type": "tv",
-    "title": "Amandaland",
-    "overview": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland.",
-    "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4QDYK4EpwuLb54TmRPZioKJwUtE.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/13lP4ZIoP9pq31nuMBdJ2T1MEJo.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jPoNZWKzVJCebEZLw0qRhucGXGN.png",
-    "certificate": "15",
-    "runTimeMinutes": 30,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   },
   {
     "id": "282405",
@@ -5796,27 +5817,6 @@
     "originalLanguage": "ja"
   },
   {
-    "id": "215866",
-    "tmdbId": 215866,
-    "imdbId": "tt24069848",
-    "type": "tv",
-    "title": "American Primeval",
-    "overview": "A mother and son fleeing from their past form a found family while confronting a harsh landscape of freedom and cruelty in the American West.",
-    "year": "2025",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ff0s9OHGNSZL6cVteIb7LNvTnJD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1FxG2lmDYsCM1svJf7H79HNNwu2.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sjrfdwP6SnaRVshp1PGUdlzZAG6.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
-    "primaryGenre": "Western",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "239137",
     "tmdbId": 239137,
     "imdbId": "tt34570673",
@@ -5838,42 +5838,21 @@
     "originalLanguage": "ja"
   },
   {
-    "id": "230127",
-    "tmdbId": 230127,
-    "imdbId": "tt34476674",
+    "id": "215866",
+    "tmdbId": 215866,
+    "imdbId": "tt24069848",
     "type": "tv",
-    "title": "Hound's Hill",
-    "overview": "A successful and renowned novelist — haunted by trauma and a mysterious blackmailer — returns to his hometown to reckon with his unresolved past.",
+    "title": "American Primeval",
+    "overview": "A mother and son fleeing from their past form a found family while confronting a harsh landscape of freedom and cruelty in the American West.",
     "year": "2025",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gLLVz7NFxUERSIVvn6Pap9ZMc5w.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hOrMnYizPOfh9w2SMYoeezCCFSV.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/5vZv1yMfSKuihWPNhMXFcWZvEFl.png",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ff0s9OHGNSZL6cVteIb7LNvTnJD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1FxG2lmDYsCM1svJf7H79HNNwu2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sjrfdwP6SnaRVshp1PGUdlzZAG6.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 65,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "PL"
-    ],
-    "originalLanguage": "pl"
-  },
-  {
-    "id": "260471",
-    "tmdbId": 260471,
-    "imdbId": "tt31614348",
-    "type": "tv",
-    "title": "Shifting Gears",
-    "overview": "Matt is a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter Riley and her teenage kids move into his house, the real restoration begins.",
-    "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tZnI8fWCtmJ9doCYSJwoJBITBiV.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/hAJR7oNvHPJnnhIgVtBxpbfuqtH.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 23,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Western",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -5901,23 +5880,86 @@
     "originalLanguage": "ro"
   },
   {
-    "id": "249023",
-    "tmdbId": 249023,
-    "imdbId": "tt27370649",
+    "id": "260471",
+    "tmdbId": 260471,
+    "imdbId": "tt31614348",
     "type": "tv",
-    "title": "North of North",
-    "overview": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business.",
+    "title": "Shifting Gears",
+    "overview": "Matt is a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter Riley and her teenage kids move into his house, the real restoration begins.",
     "year": "2025",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sDxHU2H98qa7DSpQ0mylVNlRj7X.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qSfDIMfqjpNpANFpXTMBReFWzAG.png",
-    "certificate": "14+",
-    "runTimeMinutes": 0,
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tZnI8fWCtmJ9doCYSJwoJBITBiV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hAJR7oNvHPJnnhIgVtBxpbfuqtH.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 23,
     "primaryGenre": "Comedy",
     "secondaryGenre": "",
     "originCountries": [
-      "CA"
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "230127",
+    "tmdbId": 230127,
+    "imdbId": "tt34476674",
+    "type": "tv",
+    "title": "Hound's Hill",
+    "overview": "A successful and renowned novelist — haunted by trauma and a mysterious blackmailer — returns to his hometown to reckon with his unresolved past.",
+    "year": "2025",
+    "rating": 5.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gLLVz7NFxUERSIVvn6Pap9ZMc5w.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hOrMnYizPOfh9w2SMYoeezCCFSV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5vZv1yMfSKuihWPNhMXFcWZvEFl.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
+    "id": "279283",
+    "tmdbId": 279283,
+    "imdbId": "tt23221806",
+    "type": "tv",
+    "title": "The Breakthrough",
+    "overview": "When a shocking double homicide goes unsolved for 16 years, a detective teams up with a genealogist to catch the killer before it becomes a cold case.",
+    "year": "2025",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5gYhNl5XAPOw36qjxg3mOXxeKoq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/121shlzg2lR8DRSRMIPNsHck590.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wakDwYXg8IcqnIlZHqZwqAIACFc.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "SE"
+    ],
+    "originalLanguage": "sv"
+  },
+  {
+    "id": "276292",
+    "tmdbId": 276292,
+    "imdbId": "tt34269065",
+    "type": "tv",
+    "title": "Jerry Springer: Fights, Camera, Action",
+    "overview": "This jaw-dropping documentary goes behind the scenes of America's most controversial talk show to expose its biggest scandals, both on- and off-camera.",
+    "year": "2025",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cJWeWljObubFcEQzcXFKqRkmSiA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Dn1900cQXd1Bzc0FUweQEeV3Lm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9CBczkhjcTJEXzjMKIw31Oce9wR.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -5943,46 +5985,25 @@
     "originalLanguage": "en"
   },
   {
-    "id": "276292",
-    "tmdbId": 276292,
-    "imdbId": "tt34269065",
+    "id": "249023",
+    "tmdbId": 249023,
+    "imdbId": "tt27370649",
     "type": "tv",
-    "title": "Jerry Springer: Fights, Camera, Action",
-    "overview": "This jaw-dropping documentary goes behind the scenes of America's most controversial talk show to expose its biggest scandals, both on- and off-camera.",
+    "title": "North of North",
+    "overview": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business.",
     "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cJWeWljObubFcEQzcXFKqRkmSiA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Dn1900cQXd1Bzc0FUweQEeV3Lm.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9CBczkhjcTJEXzjMKIw31Oce9wR.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 48,
-    "primaryGenre": "Documentary",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sDxHU2H98qa7DSpQ0mylVNlRj7X.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qSfDIMfqjpNpANFpXTMBReFWzAG.png",
+    "certificate": "14+",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Comedy",
     "secondaryGenre": "",
     "originCountries": [
-      "US"
+      "CA"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "279283",
-    "tmdbId": 279283,
-    "imdbId": "tt23221806",
-    "type": "tv",
-    "title": "The Breakthrough",
-    "overview": "When a shocking double homicide goes unsolved for 16 years, a detective teams up with a genealogist to catch the killer before it becomes a cold case.",
-    "year": "2025",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5gYhNl5XAPOw36qjxg3mOXxeKoq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/121shlzg2lR8DRSRMIPNsHck590.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wakDwYXg8IcqnIlZHqZwqAIACFc.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "SE"
-    ],
-    "originalLanguage": "sv"
   },
   {
     "id": "154822",
@@ -6049,27 +6070,6 @@
     "originalLanguage": "es"
   },
   {
-    "id": "241112",
-    "tmdbId": 241112,
-    "imdbId": "tt19891306",
-    "type": "tv",
-    "title": "No Good Deed",
-    "overview": "The sale of Paul and Lydia's picture-perfect LA home forces them to face painful family secrets — and hide them from prying eyes and cutthroat buyers.",
-    "year": "2024",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4DHRgkvn8nY5yWBcFIu0urJr6bU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4VKhaoO1rhPBVG2iTyFpyipmryG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ypAMENFJdajpwitMua0wdmpTgGx.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 39,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "242977",
     "tmdbId": 242977,
     "imdbId": "tt30317229",
@@ -6091,21 +6091,21 @@
     "originalLanguage": "no"
   },
   {
-    "id": "277789",
-    "tmdbId": 277789,
-    "imdbId": "tt34682275",
+    "id": "241112",
+    "tmdbId": 241112,
+    "imdbId": "tt19891306",
     "type": "tv",
-    "title": "The Kings of Tupelo: A Southern Crime Saga",
-    "overview": "An Elvis impersonator's conspiracy theory sets off a feud that spirals into an attempted presidential assassination.",
+    "title": "No Good Deed",
+    "overview": "The sale of Paul and Lydia's picture-perfect LA home forces them to face painful family secrets — and hide them from prying eyes and cutthroat buyers.",
     "year": "2024",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gsAMK2p6hzEvxQLHgkj0AGyl6RR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/s1NqerQGfvcUX6848PVAjwCmpk4.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uF8rYvKwmiLsMWhXxMPkQvFR8Pj.png",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4DHRgkvn8nY5yWBcFIu0urJr6bU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4VKhaoO1rhPBVG2iTyFpyipmryG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ypAMENFJdajpwitMua0wdmpTgGx.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 75,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
+    "runTimeMinutes": 39,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -6133,6 +6133,27 @@
     "originalLanguage": "es"
   },
   {
+    "id": "277789",
+    "tmdbId": 277789,
+    "imdbId": "tt34682275",
+    "type": "tv",
+    "title": "The Kings of Tupelo: A Southern Crime Saga",
+    "overview": "An Elvis impersonator's conspiracy theory sets off a feud that spirals into an attempted presidential assassination.",
+    "year": "2024",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gsAMK2p6hzEvxQLHgkj0AGyl6RR.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/s1NqerQGfvcUX6848PVAjwCmpk4.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uF8rYvKwmiLsMWhXxMPkQvFR8Pj.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 75,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "246496",
     "tmdbId": 246496,
     "imdbId": "tt31106358",
@@ -6152,6 +6173,27 @@
       "EG"
     ],
     "originalLanguage": "ar"
+  },
+  {
+    "id": "225385",
+    "tmdbId": 225385,
+    "imdbId": "tt27995113",
+    "type": "tv",
+    "title": "Black Doves",
+    "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+    "year": "2024",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uoXtkm2P4HPPL8T3IBJ02G3hCC4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6wpnQHsHKbW6WXMHsdxoXyFy5T.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 54,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "223447",
@@ -6175,23 +6217,23 @@
     "originalLanguage": "en"
   },
   {
-    "id": "225385",
-    "tmdbId": 225385,
-    "imdbId": "tt27995113",
+    "id": "275571",
+    "tmdbId": 275571,
+    "imdbId": "tt34379135",
     "type": "tv",
-    "title": "Black Doves",
-    "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+    "title": "Churchill at War",
+    "overview": "This captivating docuseries examines Winston Churchill's pivotal role in World War II and the formative events that made him an ideal leader for the era.",
     "year": "2024",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uoXtkm2P4HPPL8T3IBJ02G3hCC4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6wpnQHsHKbW6WXMHsdxoXyFy5T.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 54,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Mystery",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tsgqBgTYMqTlpJZWlJK3mdZMu7I.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p7yp9P2K2XHqJO1ZglXJUU1mSWb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dCRKEXvYE9i6b7rdhNSq12rIE4M.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "War & Politics",
     "originCountries": [
-      "GB"
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -6217,27 +6259,6 @@
     "originalLanguage": "th"
   },
   {
-    "id": "275571",
-    "tmdbId": 275571,
-    "imdbId": "tt34379135",
-    "type": "tv",
-    "title": "Churchill at War",
-    "overview": "This captivating docuseries examines Winston Churchill's pivotal role in World War II and the formative events that made him an ideal leader for the era.",
-    "year": "2024",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tsgqBgTYMqTlpJZWlJK3mdZMu7I.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p7yp9P2K2XHqJO1ZglXJUU1mSWb.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dCRKEXvYE9i6b7rdhNSq12rIE4M.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "War & Politics",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "230777",
     "tmdbId": 230777,
     "imdbId": "tt26773401",
@@ -6257,27 +6278,6 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "220056",
-    "tmdbId": 220056,
-    "imdbId": "tt26676489",
-    "type": "tv",
-    "title": "The Madness",
-    "overview": "After a media pundit stumbles upon a dead body deep in the Poconos woods, he finds himself framed for the murder of a notorious white supremacist.",
-    "year": "2024",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lASJAqmKLt5xkr3sZZGQUOK5l2e.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5J9cs2mtbL0ic4qmf3r3TuUttOD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tJ27V55VJaJ5fWLUi9wQSDLvR3M.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 58,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   },
   {
     "id": "274955",
@@ -6301,21 +6301,21 @@
     "originalLanguage": "tr"
   },
   {
-    "id": "274820",
-    "tmdbId": 274820,
-    "imdbId": "tt34169767",
+    "id": "220056",
+    "tmdbId": 220056,
+    "imdbId": "tt26676489",
     "type": "tv",
-    "title": "Cold Case: Who Killed JonBenét Ramsey",
-    "overview": "Police missteps and a media circus derailed the JonBenét Ramsey murder case. This definitive docuseries chronicles the decades-long quest for justice.",
+    "title": "The Madness",
+    "overview": "After a media pundit stumbles upon a dead body deep in the Poconos woods, he finds himself framed for the murder of a notorious white supremacist.",
     "year": "2024",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/liKrPPwkZFE4EZPVoVKzXWDNG6R.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Wfe2X5TcpUGAypUwjy1gOhTsd9.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/oeFJrmLzfs2jr1ppGyLH83Ftsgb.png",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lASJAqmKLt5xkr3sZZGQUOK5l2e.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5J9cs2mtbL0ic4qmf3r3TuUttOD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tJ27V55VJaJ5fWLUi9wQSDLvR3M.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Mystery",
+    "runTimeMinutes": 58,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
