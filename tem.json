@@ -1,5 +1,47 @@
 [
   {
+    "id": "1440539",
+    "tmdbId": 1440539,
+    "imdbId": "tt39131708",
+    "type": "movie",
+    "title": "Itllu Arjuna",
+    "overview": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
+    "year": "2026",
+    "rating": 9.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/w30vXhsJSogxGwR63BSya2Y5OJd.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 164,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Romance",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "te"
+  },
+  {
+    "id": "1641520",
+    "tmdbId": 1641520,
+    "imdbId": "tt43738410",
+    "type": "movie",
+    "title": "DNK",
+    "overview": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+    "year": "2026",
+    "rating": 9.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ycduYExZfOc2baqjNT3pUf90sQu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yfa9wSvuHlXOUHsy6ekLkiGOF1L.png",
+    "certificate": "NR",
+    "runTimeMinutes": 136,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "te"
+  },
+  {
     "id": "1803837",
     "tmdbId": 1803837,
     "imdbId": "tt43089752",
