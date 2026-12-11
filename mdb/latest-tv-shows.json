@@ -1538,6 +1538,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "305551",
+    "tmdbId": 305551,
+    "imdbId": "tt38937897",
+    "type": "tv",
+    "title": "Merry Berry Love",
+    "overview": "When star Korean spatial designer Lee Yubin loses everything, he heads off to a Japanese island. There, he meets Karin, a resilient strawberry farmer. Hailing from different worlds, their lives collide in a big misunderstanding. Buckle up for \"Merry Berry Love,\" a sweet and sour Korea-Japan rom-com.",
+    "year": "2026",
+    "rating": 7.147,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3M9kWY5xcXED7kBKg3ucysbZvwp.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 47,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
+  },
+  {
     "id": "290233",
     "tmdbId": 290233,
     "imdbId": "tt36743307",
@@ -3458,6 +3479,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "327814",
+    "tmdbId": 327814,
+    "imdbId": "tt43640818",
+    "type": "tv",
+    "title": "Final Project",
+    "overview": "New school, new start — until vicious online attacks and a classmate's twisted challenge spark a dangerous bond that pushes Tamara toward transformation.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hPA7xadxW24SqT2GKIkbbZYBR6I.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rc3Jy6sWFt7PDVGFqLjvo7tle13.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/LzVttFGGNuUeVakTLFsKxTi6Xr.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 10,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "MX"
+    ],
+    "originalLanguage": "es"
+  },
+  {
     "id": "287238",
     "tmdbId": 287238,
     "imdbId": "tt36303968",
@@ -4170,48 +4212,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "253960",
-    "tmdbId": 253960,
-    "imdbId": "tt33083249",
-    "type": "tv",
-    "title": "Human Vapor",
-    "overview": "A death on live TV. A culprit who turns to gas. Behind it, a secret project that used and discarded the vulnerable. One detective pursues the dark truth.",
-    "year": "2026",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gSYPd4icODc7QdRA7BK0VqBxBYp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tDjLCYMaJK27PEZHiAtCYujXdRo.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/m5xR5l5Bzflx5HiPOi0k5tbKfVa.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 68,
-    "primaryGenre": "Sci-Fi & Fantasy",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "JP",
-      "KR"
-    ],
-    "originalLanguage": "ja"
-  },
-  {
-    "id": "325188",
-    "tmdbId": 325188,
-    "imdbId": "tt43476716",
-    "type": "tv",
-    "title": "Worst Neighbor Ever",
-    "overview": "This intense documentary series details true stories of neighbors gone bad, from heinous fraud schemes to senseless acts of violent retribution.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/68DV2CjqHpH8PsO76Ssrv4T47os.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/y7Udd1ebVG7PBMZuLmTd0sz9EGO.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 61,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Documentary",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
