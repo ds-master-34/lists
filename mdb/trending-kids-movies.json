@@ -953,7 +953,7 @@
     "title": "Drummer Boy",
     "overview": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
     "year": "2026",
-    "rating": 7.5,
+    "rating": 7.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/bx056S0x0dp7qt5HSQFx5Sc0KAc.png",
@@ -1565,7 +1565,7 @@
     "title": "Double Booked for the Holidays",
     "overview": "Identical twins Abigail and Charlie spend their first Christmas without their mother running a bookshop in Wales, where mistaken identities lead to unexpected romance and festive mix-ups.",
     "year": "2026",
-    "rating": 6.2,
+    "rating": 6.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/wbPUMupk9mmFcjDsdbFR4dszY6J.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/cDlT9y8yKuN9n2csHcxxA7vvDWE.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/dXhn6VsCCjA6KpCIrZDzUeA5vRB.png",
@@ -1742,27 +1742,6 @@
     "runTimeMinutes": 95,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "335797",
-    "tmdbId": 335797,
-    "imdbId": "tt3470600",
-    "type": "movie",
-    "title": "Sing",
-    "overview": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
-    "year": "2016",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/l1cl4X7oXiZLqLP7kENvQu8yAQ8.png",
-    "certificate": "U",
-    "runTimeMinutes": 108,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -2084,6 +2063,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "335797",
+    "tmdbId": 335797,
+    "imdbId": "tt3470600",
+    "type": "movie",
+    "title": "Sing",
+    "overview": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
+    "year": "2016",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/l1cl4X7oXiZLqLP7kENvQu8yAQ8.png",
+    "certificate": "U",
+    "runTimeMinutes": 108,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "9637",
     "tmdbId": 9637,
     "imdbId": "tt0267913",
@@ -2210,27 +2210,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1584",
-    "tmdbId": 1584,
-    "imdbId": "tt0332379",
-    "type": "movie",
-    "title": "The School of Rock",
-    "overview": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school’s stern principal closes in and the Battle of the Bands looms, Dewey must risk everything to prove that rock 'n' roll can change lives.",
-    "year": "2003",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zXLXaepIBvFVLU25DH3wv4IPSbe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/AgpFwwR4kx5UFj6JHZICz2Jor2y.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 110,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "508442",
     "tmdbId": 508442,
     "imdbId": "tt2948372",
@@ -2322,7 +2301,7 @@
     "title": "A Sweet Christmas Anniversary",
     "overview": "In this enchanting third story in the Home Sweet Christmas franchise, Sophie and Sam embark to celebrate their first anniversary in picturesque Salzburg, a sprawling Christmas postcard town adorned with decorations and lights, a place one can almost smell the scents of mulled wine and gingerbread. What begins as a romantic first-year getaway quickly transforms into a lavish royal mystery when a charismatic hotelier draws the couple into a world of festive surprises. As Sophie uncovers a hidden connection to a beloved Christmas song, she and Sam must navigate the host’s surprising twists to safeguard their love – and to rediscover the true spirit of Christmas.",
     "year": "2026",
-    "rating": 6.8,
+    "rating": 6.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/qnxHeYoWVOll73E8WVvfNjGC9JC.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/iMCr2Kbac5a96QJgtQ1IPSM3Faw.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/8Vac2rY36QRiY6aCP7xF0eDPBfo.png",
@@ -2567,6 +2546,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1885",
+    "tmdbId": 1885,
+    "imdbId": "tt0087538",
+    "type": "movie",
+    "title": "The Karate Kid",
+    "overview": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai.",
+    "year": "1984",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1mp4ViklKvA0WXXsNvNx0RBuiit.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j1xaeJZOEOiVBD1rk3dg4YaAk23.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nWbcex1tw1CWkCNJLdjeJMKAOd.png",
+    "certificate": "PG",
+    "runTimeMinutes": 127,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1265",
     "tmdbId": 1265,
     "imdbId": "tt0398808",
@@ -2603,27 +2603,6 @@
     "runTimeMinutes": 92,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1885",
-    "tmdbId": 1885,
-    "imdbId": "tt0087538",
-    "type": "movie",
-    "title": "The Karate Kid",
-    "overview": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai.",
-    "year": "1984",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1mp4ViklKvA0WXXsNvNx0RBuiit.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j1xaeJZOEOiVBD1rk3dg4YaAk23.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/nWbcex1tw1CWkCNJLdjeJMKAOd.png",
-    "certificate": "PG",
-    "runTimeMinutes": 127,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -2687,6 +2666,27 @@
     "runTimeMinutes": 95,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1584",
+    "tmdbId": 1584,
+    "imdbId": "tt0332379",
+    "type": "movie",
+    "title": "The School of Rock",
+    "overview": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school’s stern principal closes in and the Battle of the Bands looms, Dewey must risk everything to prove that rock 'n' roll can change lives.",
+    "year": "2003",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zXLXaepIBvFVLU25DH3wv4IPSbe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AgpFwwR4kx5UFj6JHZICz2Jor2y.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 110,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -2981,27 +2981,6 @@
     "runTimeMinutes": 110,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "313297",
-    "tmdbId": 313297,
-    "imdbId": "tt4302938",
-    "type": "movie",
-    "title": "Kubo and the Two Strings",
-    "overview": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers.",
-    "year": "2016",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/la6QA9tk4Foq8OBH2Dyh5dTcw6H.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhspYsRMHgMqzUlxiVpIY8OrqMt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/eP8USUQHpN4pdYXfXycF4PmCwbf.png",
-    "certificate": "PG",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -3596,6 +3575,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "313297",
+    "tmdbId": 313297,
+    "imdbId": "tt4302938",
+    "type": "movie",
+    "title": "Kubo and the Two Strings",
+    "overview": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers.",
+    "year": "2016",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/la6QA9tk4Foq8OBH2Dyh5dTcw6H.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhspYsRMHgMqzUlxiVpIY8OrqMt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eP8USUQHpN4pdYXfXycF4PmCwbf.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "11774",
     "tmdbId": 11774,
     "imdbId": "tt0339291",
@@ -4101,6 +4101,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1241982",
+    "tmdbId": 1241982,
+    "imdbId": "tt13622970",
+    "type": "movie",
+    "title": "Moana 2",
+    "overview": "After receiving an unexpected call from her wayfinding ancestors, Moana journeys alongside Maui and a new crew to the far seas of Oceania and into dangerous, long-lost waters for an adventure unlike anything she's ever faced.",
+    "year": "2024",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mLcFQQ1NuhkT3TycMT49IXrCkcC.png",
+    "certificate": "PG",
+    "runTimeMinutes": 100,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "10414",
     "tmdbId": 10414,
     "imdbId": "tt0104868",
@@ -4158,27 +4179,6 @@
     "runTimeMinutes": 107,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "9325",
-    "tmdbId": 9325,
-    "imdbId": "tt0061852",
-    "type": "movie",
-    "title": "The Jungle Book",
-    "overview": "The boy Mowgli makes his way to the man-village with Bagheera, the wise panther. Along the way he meets jazzy King Louie, the hypnotic snake Kaa and the lovable, happy-go-lucky bear Baloo, who teaches Mowgli \"The Bare Necessities\" of life and the true meaning of friendship.",
-    "year": "1967",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yN1kuupnPTLUprgfvC5WapgrxG4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3sbmRuIpYEH5dMvec4z4JxKQHoj.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/epbYsbU2LptWv1C5JQxO5SHeNrk.png",
-    "certificate": "NR",
-    "runTimeMinutes": 78,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
