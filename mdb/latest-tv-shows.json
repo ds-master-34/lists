@@ -1,5 +1,26 @@
 [
   {
+    "id": "270596",
+    "tmdbId": 270596,
+    "imdbId": "tt31614143",
+    "type": "tv",
+    "title": "The Murder of JonBenét Ramsey",
+    "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+    "year": "2026",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 74,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "288672",
     "tmdbId": 288672,
     "imdbId": "tt36475261",
@@ -4191,26 +4212,5 @@
       "MX"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "300954",
-    "tmdbId": 300954,
-    "imdbId": "tt39393581",
-    "type": "tv",
-    "title": "The Husband",
-    "overview": "Taeju and Seyun are on the verge of divorce. But when a drunken comment from Taeju gets Seyun kidnapped, everything changes. Even worse, he's now the prime suspect. Forced to go on the run, Taeju must rescue his wife on his own. To save her, he pushes himself to the absolute limit.",
-    "year": "2026",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/z74qJEf1MRsEEIKFgbeyBAHmJXg.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lfTUwBiSyCVcvBPAMzSOYGUgr2c.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/5sORr7unLLaEcO7OpNenMrdWhP6.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
   }
 ]

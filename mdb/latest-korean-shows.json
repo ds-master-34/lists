@@ -1,5 +1,26 @@
 [
   {
+    "id": "256726",
+    "tmdbId": 256726,
+    "imdbId": "tt35685457",
+    "type": "tv",
+    "title": "Tantara",
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 52,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "301354",
     "tmdbId": 301354,
     "imdbId": "tt42152429",
