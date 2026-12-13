@@ -1746,6 +1746,27 @@
     "originalLanguage": "de"
   },
   {
+    "id": "947502",
+    "tmdbId": 947502,
+    "imdbId": "tt27672817",
+    "type": "movie",
+    "title": "In Waves",
+    "overview": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jm6O4HlSvsGwzsMQNr5ZTj9tV5i.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 91,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "FR"
+    ],
+    "originalLanguage": "fr"
+  },
+  {
     "id": "1202033",
     "tmdbId": 1202033,
     "imdbId": "tt32278481",
@@ -2078,6 +2099,27 @@
     "secondaryGenre": "",
     "originCountries": [
       "CA"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1158642",
+    "tmdbId": 1158642,
+    "imdbId": "tt36957857",
+    "type": "movie",
+    "title": "Jean-Michel Basquiat",
+    "overview": "Never-before-seen artwork, rare footage and intimate interviews with loved ones explore legendary artist Jean-Michel Basquiat's humanity beyond his work.",
+    "year": "2026",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2Nv7OisWCeSOvQClWG1iYewzf8I.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/WvdwJSrYPDGRQydp6betbZxet9.png",
+    "certificate": "R",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -4164,47 +4206,5 @@
       "PH"
     ],
     "originalLanguage": "tl"
-  },
-  {
-    "id": "1510688",
-    "tmdbId": 1510688,
-    "imdbId": "tt37539162",
-    "type": "movie",
-    "title": "Call Me Mother",
-    "overview": "Twinkle is a single queer mother whose dream of officially adopting her son gets shaken when the boy's biological mother, Mara, unexpectedly reappears.",
-    "year": "2025",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kMc1VvhyRdK9w43jaurzfxmnH4x.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1u9fonjCh0pjoJGSVV9g7Nc0PBD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/iHA3KbZp3n6nolFuPlZrTunK7jf.png",
-    "certificate": "PG",
-    "runTimeMinutes": 120,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "PH"
-    ],
-    "originalLanguage": "tl"
-  },
-  {
-    "id": "1472638",
-    "tmdbId": 1472638,
-    "imdbId": "tt38350059",
-    "type": "movie",
-    "title": "Buen Camino",
-    "overview": "Checco's life is a comfortable and luxurious one, and it couldn't be otherwise, considering he's the only son of Eugenio Zalone, a wealthy sofa manufacturer. Stranded by the pool in his luxurious villas, with an unspecified number of Filipinos serving him, a very young Mexican model as a girlfriend, and vacationing on his yacht with friends who share his passion for not wanting to work; it seems like a truly enviable life, considering he lacks nothing, absolutely nothing. Actually, no. Something is missing. It's his underage daughter, Cristal, named after the famous French sparkling wine, who has suddenly disappeared without a trace. Urgently summoned to Rome by his ex-wife, Linda, he finds himself facing the responsibilities of fatherhood for the first time, trying to find the girl—a very complicated task, considering he knows absolutely nothing about Cristal and her life.",
-    "year": "2025",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gYvlK73gKsJAaGjndyyiaZerEFb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7Whk4F7xQYF5eUwJp50Oa8GvpVd.jpg",
-    "logoUrl": null,
-    "certificate": "16",
-    "runTimeMinutes": 90,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "IT"
-    ],
-    "originalLanguage": "it"
   }
 ]
