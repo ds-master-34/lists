@@ -1,5 +1,26 @@
 [
   {
+    "id": "270596",
+    "tmdbId": 270596,
+    "imdbId": "tt31614143",
+    "type": "tv",
+    "title": "The Murder of JonBenét Ramsey",
+    "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 74,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "233732",
     "tmdbId": 233732,
     "imdbId": "tt28756872",
@@ -829,7 +850,7 @@
     "title": "My Brilliant Career",
     "overview": "Restless, razor-sharp and refusing to conform, 17-year-old Sybylla Melvyn is dead set on writing her own story in an era that expects her to find a man and settle down.",
     "year": "2026",
-    "rating": 7.1,
+    "rating": 7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/fhpa8B6USatHybK04XBbPAB6Mlz.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5ErhLuuVrxlNa2JiRzXfo0U10uZ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/tBoQboA2ROmZ8AE0Mo8IStfTCaj.png",
@@ -2284,7 +2305,7 @@
     "title": "Duang with You",
     "overview": "After a festival confession, art student Duang sets out to win over a guarded music major, slowly turning first love into a safe haven for them both.",
     "year": "2026",
-    "rating": 8.4,
+    "rating": 8.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/rsKjW0gKur2yhu4RQPpYlGPSWp5.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ychH8vLDbBDKVWgZ6WC68iYNIzi.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/foxEAQLBdrKa9mInthrcsxmtaIK.png",
@@ -6056,7 +6077,7 @@
     "title": "1992",
     "overview": "After the death of her husband, a grieving widow and a tormented ex-cop investigate a series of murders apparently related to the Universal Expo held in Seville in 1992.",
     "year": "2024",
-    "rating": 5.6,
+    "rating": 5.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/brg7JhfiUDZWsKCMLi7nQK4rAi3.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/tH339xcZPiktjK7uzOdWZ81x7PF.jpg",
     "logoUrl": null,
@@ -6299,26 +6320,5 @@
       "TR"
     ],
     "originalLanguage": "tr"
-  },
-  {
-    "id": "220056",
-    "tmdbId": 220056,
-    "imdbId": "tt26676489",
-    "type": "tv",
-    "title": "The Madness",
-    "overview": "After a media pundit stumbles upon a dead body deep in the Poconos woods, he finds himself framed for the murder of a notorious white supremacist.",
-    "year": "2024",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lASJAqmKLt5xkr3sZZGQUOK5l2e.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5J9cs2mtbL0ic4qmf3r3TuUttOD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tJ27V55VJaJ5fWLUi9wQSDLvR3M.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 58,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
