@@ -148,6 +148,28 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1519780",
+    "tmdbId": 1519780,
+    "imdbId": "tt48503221",
+    "type": "movie",
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/o35SspEF04m7CkiKaQlyEfxYtxZ.png",
+    "certificate": "PG",
+    "runTimeMinutes": 74,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "CA",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1379537",
     "tmdbId": 1379537,
     "imdbId": "tt34382912",
@@ -2505,27 +2527,6 @@
     "secondaryGenre": "Thriller",
     "originCountries": [
       "AU"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1291829",
-    "tmdbId": 1291829,
-    "imdbId": "tt5265480",
-    "type": "movie",
-    "title": "& Sons",
-    "overview": "A world-renowned but reclusive novelist, believing he is about to die, summons his estranged sons to his home. But instead of seeking forgiveness for their shattered family, he tells them a wild and unbelievable secret that could rewrite their past.",
-    "year": "2026",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/slE4Q17nZe3Bd7PFCrgXXLm6reL.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/u05oHCf0dcGVwi9LT7iwvjEfdN8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uMyoszuFW58tlgD7E7hnKCSWgpx.png",
-    "certificate": "M",
-    "runTimeMinutes": 119,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
     ],
     "originalLanguage": "en"
   },
