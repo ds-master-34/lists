@@ -28,7 +28,7 @@
     "title": "All the Love Our Hearts Carry",
     "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
     "year": "2026",
-    "rating": 7.9,
+    "rating": 7.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/8BaJ3OVeH8F57eucc3EVdmee0w9.png",
@@ -619,7 +619,7 @@
     "title": "Minerva Academy",
     "overview": "At Minerva Military High School, teens navigate discipline, rivalry and family pressure as a young cadet searches for answers about his missing friend.",
     "year": "2026",
-    "rating": 5.9,
+    "rating": 6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/mVXUJjlOSiYMpApFoPyWTnqBhUm.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/zynoUI9kwDQKkGW5KqvxQp8Kj1Q.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/jNoYbHU2oC1njpCTqSILbte0bXK.png",
@@ -808,7 +808,7 @@
     "title": "The Early Spring",
     "overview": "New to Beijing, Shang Zhitao crosses paths with Luan Nian, a true creative genius. Bold and open-hearted, she grows stronger step by step and gradually breaks through the defenses around Luan's guarded heart. Drawn to each other, they find themselves caught in an intense, on-again, off-again relationship in the urban jungle. To love is to summon all your courage and leave no regrets, to heal each other, and to grow together. But when love and her career pull her in different directions, she puts her career first. When she has come into her own and he has learned to soften his sharp edges, they finally stand as equals, ready to write a new ending together...",
     "year": "2026",
-    "rating": 8.1,
+    "rating": 8.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/lGFngmJWMO4HTPcI0sUGKBAFqMe.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/9oO4ovVx0NbmrqNdKVK2OOHKxar.png",
@@ -841,6 +841,27 @@
       "SE"
     ],
     "originalLanguage": "sv"
+  },
+  {
+    "id": "322428",
+    "tmdbId": 322428,
+    "imdbId": "tt41559147",
+    "type": "tv",
+    "title": "Moria",
+    "overview": "Moria Casán transforms her life story into a symbolic spectacle of fame, controversy and ceaseless reinvention.",
+    "year": "2026",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/96vBblVKQfYn24zh1kaC27sPs2H.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wCqQrj4536IkhFlxDSytf4p3H09.jpg",
+    "logoUrl": null,
+    "certificate": "TV-MA",
+    "runTimeMinutes": 42,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "AR"
+    ],
+    "originalLanguage": "es"
   },
   {
     "id": "309798",
@@ -6299,26 +6320,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "274955",
-    "tmdbId": 274955,
-    "imdbId": "tt23480510",
-    "type": "tv",
-    "title": "Asaf",
-    "overview": "A father grapples with his divorce as he spins into a world of organized crime. With his son's life on the line, what will his next move be?",
-    "year": "2024",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zlBMoPwyGOalN0Bu8H6ylsfaYHf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5bFB9muJab5H1ikpKpAQuzlMy92.jpg",
-    "logoUrl": null,
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "TR"
-    ],
-    "originalLanguage": "tr"
   }
 ]
