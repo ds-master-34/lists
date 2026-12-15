@@ -63,6 +63,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "340862",
+    "tmdbId": 340862,
+    "imdbId": "tt43728785",
+    "type": "tv",
+    "title": "Collect & Praise",
+    "overview": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vQTj6Ept6dgsKgXOmHGIyI1Bz1A.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "294607",
     "tmdbId": 294607,
     "imdbId": "tt37433759",
@@ -1094,6 +1115,27 @@
       "JP"
     ],
     "originalLanguage": "ja"
+  },
+  {
+    "id": "254969",
+    "tmdbId": 254969,
+    "imdbId": "tt36413441",
+    "type": "tv",
+    "title": "Breendonk",
+    "overview": "Belgium under Nazi occupation, 1942. Resistance fighter Rik and his father Leon are imprisoned in the brutal Breendonk camp, where survival comes at a devastating price. Forced into a dangerous alliance with a Flemish SS guard, they face impossible choices between loyalty, betrayal and survival.",
+    "year": "2026",
+    "rating": 9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dY5xefZsDLpXFzkSCQc1VGzPoAC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ivJNVWqyLh5LmBcdJKQbWBYPdEO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oTcC1vf4xj07eLOfjlRDvtrF0Or.png",
+    "certificate": "",
+    "runTimeMinutes": 55,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "BE"
+    ],
+    "originalLanguage": "nl"
   },
   {
     "id": "275139",
@@ -4170,47 +4212,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "322570",
-    "tmdbId": 322570,
-    "imdbId": "tt43639297",
-    "type": "tv",
-    "title": "Until the T-Shirt Dries",
-    "overview": "A sudden summer accident shatters the peaceful lives of two couples, dragging a happily married editor into a web of grief, human selfishness, and her husband's hidden secrets.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xVZvNASRqY91hD09g1cXHpErhGX.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9rHrq3mz0hHchk3EJksCco9LJW.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/84eyOn4Fxb5rU0PC7HnfrFAAnSB.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 47,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "JP"
-    ],
-    "originalLanguage": "ja"
-  },
-  {
-    "id": "286506",
-    "tmdbId": 286506,
-    "imdbId": "tt36204806",
-    "type": "tv",
-    "title": "Blossoms of Power",
-    "overview": "The sole survivor of a bloodshed, Gu Qingzhi awakens under a new identity — Shen Xihe, the Princess of the Northwest. Once a proud and spirited rose of the frontier, she has now transformed into a cold, calculating figure, determined to seize control of her destiny and dominate the game of power. Crown Prince Xiao Huayong, frail in body but razor-sharp in mind, sees through the treacherous currents of the court. As their fates intertwine, they grow closer, joining forces to command the winds of destiny.",
-    "year": "2026",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/x7ENbberEtM1sOrTJbfK8RubvB.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/q7aDczLPQxb8rDAz5FzPwmFzDFo.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4Lr39APwRviQM0rmyCUn2XNZ0vH.png",
-    "certificate": "",
-    "runTimeMinutes": 40,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "CN"
-    ],
-    "originalLanguage": "zh"
   }
 ]
