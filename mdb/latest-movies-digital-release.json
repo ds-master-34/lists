@@ -1,5 +1,89 @@
 [
   {
+    "id": "1760638",
+    "tmdbId": 1760638,
+    "imdbId": "tt42192423",
+    "type": "movie",
+    "title": "You Can't Leave",
+    "overview": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/n8X4geolvhtAdcQ4mg8LnLv7gAE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+    "logoUrl": null,
+    "certificate": "R",
+    "runTimeMinutes": 99,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1381273",
+    "tmdbId": 1381273,
+    "imdbId": "tt34385689",
+    "type": "movie",
+    "title": "Paper Tiger",
+    "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yw5ZxHGnVnY6jhilsZI3uKB3on.png",
+    "certificate": "A",
+    "runTimeMinutes": 115,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1379486",
+    "tmdbId": 1379486,
+    "imdbId": "tt34374553",
+    "type": "movie",
+    "title": "Victorian Psycho",
+    "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6tzYYvaSQTdYpJARKff0BrXRXRt.png",
+    "certificate": "R",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Thriller",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1286656",
+    "tmdbId": 1286656,
+    "imdbId": "tt11995650",
+    "type": "movie",
+    "title": "I Play Rocky",
+    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "year": "2026",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hN2wGKbEOmWSduRIdgT05CGVZ8m.png",
+    "certificate": "A",
+    "runTimeMinutes": 128,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "History",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1515392",
     "tmdbId": 1515392,
     "imdbId": "tt37593192",
@@ -2800,71 +2884,6 @@
     "runTimeMinutes": 102,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1339175",
-    "tmdbId": 1339175,
-    "imdbId": "tt33269988",
-    "type": "movie",
-    "title": "The Birthday Party",
-    "overview": "The late 1970s, somewhere in the Mediterranean: Marcos Timoleon, a tycoon, is throwing a lavish, extravagant birthday party for Sofia on his exclusive private island. The party is a perfect excuse for various people in his life to approach him with their own agendas.",
-    "year": "2026",
-    "rating": 4.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sXN4IvB4hM2AYYx9BhdzhokrjvH.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/m4R7poLchSlljvmCgxsfOULwN7o.png",
-    "certificate": "18",
-    "runTimeMinutes": 103,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB",
-      "GR",
-      "ES"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1504358",
-    "tmdbId": 1504358,
-    "imdbId": "tt36590417",
-    "type": "movie",
-    "title": "Don't Say Good Luck",
-    "overview": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qXq4ZQXBUXigx151RfdXlGLyXSA.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 96,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Music",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1315772",
-    "tmdbId": 1315772,
-    "imdbId": "tt32890033",
-    "type": "movie",
-    "title": "Minions & Monsters",
-    "overview": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
-    "year": "2026",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/7bfRNJWmYIwyca2kFyd031wwaJm.png",
-    "certificate": "U/A 7+",
-    "runTimeMinutes": 90,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
