@@ -28,7 +28,7 @@
     "title": "Wildwood",
     "overview": "After her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel launches a desperate rescue mission into the Impassable Wilderness, an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg, Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed.",
     "year": "2026",
-    "rating": 8.5,
+    "rating": 8.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
@@ -400,27 +400,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1599329",
-    "tmdbId": 1599329,
-    "imdbId": "tt39201392",
-    "type": "movie",
-    "title": "All for Christmas",
-    "overview": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she’s been missing. What she doesn’t know is that he’s Luke, the rugged renovator transforming her grandmother’s Christmas Eve venue — and the last guy she’d ever expect to fall for in real life.",
-    "year": "2026",
-    "rating": 4.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
-    "logoUrl": null,
-    "certificate": "PG",
-    "runTimeMinutes": 87,
-    "primaryGenre": "Romance",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "940009",
     "tmdbId": 940009,
     "imdbId": "tt18270542",
@@ -568,27 +547,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "527435",
-    "tmdbId": 527435,
-    "imdbId": "tt2990140",
-    "type": "movie",
-    "title": "The Christmas Chronicles",
-    "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
-    "year": "2018",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/eoSQPH8jVyoYkEixJZxtBmHX55g.png",
-    "certificate": "PG",
-    "runTimeMinutes": 104,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "9021",
     "tmdbId": 9021,
     "imdbId": "tt0304669",
@@ -604,6 +562,27 @@
     "runTimeMinutes": 104,
     "primaryGenre": "Fantasy",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "527435",
+    "tmdbId": 527435,
+    "imdbId": "tt2990140",
+    "type": "movie",
+    "title": "The Christmas Chronicles",
+    "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
+    "year": "2018",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eoSQPH8jVyoYkEixJZxtBmHX55g.png",
+    "certificate": "PG",
+    "runTimeMinutes": 104,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -673,6 +652,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "569094",
+    "tmdbId": 569094,
+    "imdbId": "tt9362722",
+    "type": "movie",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+    "year": "2023",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/cmE0j3mQQe6xrzLryxGF9rF2KC8.png",
+    "certificate": "UA",
+    "runTimeMinutes": 140,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "17979",
     "tmdbId": 17979,
     "imdbId": "tt1067106",
@@ -709,6 +709,27 @@
     "runTimeMinutes": 111,
     "primaryGenre": "Family",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1087192",
+    "tmdbId": 1087192,
+    "imdbId": "tt26743210",
+    "type": "movie",
+    "title": "How to Train Your Dragon",
+    "overview": "On the rugged isle of Berk, where Vikings and dragons have been bitter enemies for generations, Hiccup stands apart, defying centuries of tradition when he befriends Toothless, a feared Night Fury dragon. Their unlikely bond reveals the true nature of dragons, challenging the very foundations of Viking society.",
+    "year": "2025",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mhPb94aGQUaDFINeUMYg1gAXPVO.png",
+    "certificate": "U/A 7+",
+    "runTimeMinutes": 125,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -820,21 +841,21 @@
     "originalLanguage": "en"
   },
   {
-    "id": "569094",
-    "tmdbId": 569094,
-    "imdbId": "tt9362722",
+    "id": "1599329",
+    "tmdbId": 1599329,
+    "imdbId": "tt39201392",
     "type": "movie",
-    "title": "Spider-Man: Across the Spider-Verse",
-    "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
-    "year": "2023",
-    "rating": 8.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cmE0j3mQQe6xrzLryxGF9rF2KC8.png",
-    "certificate": "UA",
-    "runTimeMinutes": 140,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action",
+    "title": "All for Christmas",
+    "overview": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she’s been missing. What she doesn’t know is that he’s Luke, the rugged renovator transforming her grandmother’s Christmas Eve venue — and the last guy she’d ever expect to fall for in real life.",
+    "year": "2026",
+    "rating": 4.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+    "logoUrl": null,
+    "certificate": "PG",
+    "runTimeMinutes": 87,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
@@ -919,6 +940,27 @@
     "runTimeMinutes": 99,
     "primaryGenre": "Animation",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "939243",
+    "tmdbId": 939243,
+    "imdbId": "tt18259086",
+    "type": "movie",
+    "title": "Sonic the Hedgehog 3",
+    "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
+    "year": "2024",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6eq5WtD9e4Oh2KzCu14x9hQaFc9.png",
+    "certificate": "PG",
+    "runTimeMinutes": 110,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
     ],
@@ -1240,21 +1282,21 @@
     "originalLanguage": "en"
   },
   {
-    "id": "33475",
-    "tmdbId": 33475,
-    "imdbId": "tt0043255",
+    "id": "10191",
+    "tmdbId": 10191,
+    "imdbId": "tt0892769",
     "type": "movie",
-    "title": "Bud Abbott and Lou Costello Meet the Invisible Man",
-    "overview": "As novice detectives, Bud and Lou come face to face with the Invisible Man.",
-    "year": "1951",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qNsAGXUy2j3pyCc72YntENPUdef.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5pXhfTMklUEKVtDt6EIUKcEqtSx.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/5t8R41AIUCa5wqaElq9qXEQp5TL.png",
-    "certificate": "U",
-    "runTimeMinutes": 83,
-    "primaryGenre": "Horror",
-    "secondaryGenre": "Comedy",
+    "title": "How to Train Your Dragon",
+    "overview": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father.",
+    "year": "2010",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fVx8L4UnxrgRjiyJFPfDt9XU6Nt.png",
+    "certificate": "PG",
+    "runTimeMinutes": 98,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -1366,27 +1408,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1087192",
-    "tmdbId": 1087192,
-    "imdbId": "tt26743210",
-    "type": "movie",
-    "title": "How to Train Your Dragon",
-    "overview": "On the rugged isle of Berk, where Vikings and dragons have been bitter enemies for generations, Hiccup stands apart, defying centuries of tradition when he befriends Toothless, a feared Night Fury dragon. Their unlikely bond reveals the true nature of dragons, challenging the very foundations of Viking society.",
-    "year": "2025",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mhPb94aGQUaDFINeUMYg1gAXPVO.png",
-    "certificate": "U/A 7+",
-    "runTimeMinutes": 125,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "862",
     "tmdbId": 862,
     "imdbId": "tt0114709",
@@ -1402,27 +1423,6 @@
     "runTimeMinutes": 81,
     "primaryGenre": "Family",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "803796",
-    "tmdbId": 803796,
-    "imdbId": "tt14205554",
-    "type": "movie",
-    "title": "KPop Demon Hunters",
-    "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
-    "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mzHotrzOHHvGN4B8fyVQ55h7Z25.png",
-    "certificate": "U/A 7+",
-    "runTimeMinutes": 96,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Music",
     "originCountries": [
       "US"
     ],
@@ -1535,27 +1535,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1773329",
-    "tmdbId": 1773329,
-    "imdbId": "tt46064711",
-    "type": "movie",
-    "title": "Double Booked for the Holidays",
-    "overview": "Identical twins Abigail and Charlie spend their first Christmas without their mother running a bookshop in Wales, where mistaken identities lead to unexpected romance and festive mix-ups.",
-    "year": "2026",
-    "rating": 6.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/wbPUMupk9mmFcjDsdbFR4dszY6J.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cDlT9y8yKuN9n2csHcxxA7vvDWE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dXhn6VsCCjA6KpCIrZDzUeA5vRB.png",
-    "certificate": "",
-    "runTimeMinutes": 84,
-    "primaryGenre": "Romance",
-    "secondaryGenre": "TV Movie",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1593",
     "tmdbId": 1593,
     "imdbId": "tt0477347",
@@ -1634,6 +1613,27 @@
     "runTimeMinutes": 86,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "82702",
+    "tmdbId": 82702,
+    "imdbId": "tt1646971",
+    "type": "movie",
+    "title": "How to Train Your Dragon 2",
+    "overview": "Five years after uniting the dragons and Vikings of Berk, Hiccup and Toothless soar beyond their homeland, charting the vast unknown. During one of their adventures, the pair discover a secret cave that houses hundreds of wild dragons—and a mysterious dragon rider with a startling connection to Hiccup. And as the ruthless conqueror Drago Bludvist rises to seize control of both dragons and people alike, Hiccup must step into his role as a true leader and, alongside his friends and Toothless, protect Berk from a devastating war.",
+    "year": "2014",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4yfkRsREJQGXQtlbfccJNsmM4jw.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Action",
     "originCountries": [
       "US"
     ],
@@ -1782,6 +1782,27 @@
     "runTimeMinutes": 95,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "803796",
+    "tmdbId": 803796,
+    "imdbId": "tt14205554",
+    "type": "movie",
+    "title": "KPop Demon Hunters",
+    "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+    "year": "2025",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mzHotrzOHHvGN4B8fyVQ55h7Z25.png",
+    "certificate": "U/A 7+",
+    "runTimeMinutes": 96,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Music",
     "originCountries": [
       "US"
     ],
@@ -1952,27 +1973,6 @@
     "runTimeMinutes": 100,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "10191",
-    "tmdbId": 10191,
-    "imdbId": "tt0892769",
-    "type": "movie",
-    "title": "How to Train Your Dragon",
-    "overview": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father.",
-    "year": "2010",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fVx8L4UnxrgRjiyJFPfDt9XU6Nt.png",
-    "certificate": "PG",
-    "runTimeMinutes": 98,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -2252,27 +2252,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "10588",
-    "tmdbId": 10588,
-    "imdbId": "tt0312528",
-    "type": "movie",
-    "title": "The Cat in the Hat",
-    "overview": "During a rainy day, and while their mother is out, Conrad and Sally, and their pet fish, are visited by the mischievous Cat in the Hat. Fun soon turns to mayhem, and the siblings must figure out how to rid themselves of the maniacal Cat.",
-    "year": "2003",
-    "rating": 4.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ihOd5W6qOgrBSLj0uDTnGs8k1aa.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gN7otp6ZA6762W3QB2ScWJYJI6i.png",
-    "certificate": "PG",
-    "runTimeMinutes": 82,
-    "primaryGenre": "Fantasy",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "833097",
     "tmdbId": 833097,
     "imdbId": "tt14715170",
@@ -2351,6 +2330,27 @@
     "runTimeMinutes": 103,
     "primaryGenre": "Animation",
     "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1773329",
+    "tmdbId": 1773329,
+    "imdbId": "tt46064711",
+    "type": "movie",
+    "title": "Double Booked for the Holidays",
+    "overview": "Identical twins Abigail and Charlie spend their first Christmas without their mother running a bookshop in Wales, where mistaken identities lead to unexpected romance and festive mix-ups.",
+    "year": "2026",
+    "rating": 6.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wbPUMupk9mmFcjDsdbFR4dszY6J.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cDlT9y8yKuN9n2csHcxxA7vvDWE.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dXhn6VsCCjA6KpCIrZDzUeA5vRB.png",
+    "certificate": "",
+    "runTimeMinutes": 84,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "TV Movie",
     "originCountries": [
       "US"
     ],
@@ -2456,27 +2456,6 @@
     "runTimeMinutes": 128,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "839033",
-    "tmdbId": 839033,
-    "imdbId": "tt14824600",
-    "type": "movie",
-    "title": "The Lord of the Rings: The War of the Rohirrim",
-    "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
-    "year": "2024",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dP5SyBPleX9ieesbHPy2oeZMRZY.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 134,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
@@ -2756,6 +2735,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "10588",
+    "tmdbId": 10588,
+    "imdbId": "tt0312528",
+    "type": "movie",
+    "title": "The Cat in the Hat",
+    "overview": "During a rainy day, and while their mother is out, Conrad and Sally, and their pet fish, are visited by the mischievous Cat in the Hat. Fun soon turns to mayhem, and the siblings must figure out how to rid themselves of the maniacal Cat.",
+    "year": "2003",
+    "rating": 4.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ihOd5W6qOgrBSLj0uDTnGs8k1aa.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gN7otp6ZA6762W3QB2ScWJYJI6i.png",
+    "certificate": "PG",
+    "runTimeMinutes": 82,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "38757",
     "tmdbId": 38757,
     "imdbId": "tt0398286",
@@ -2792,27 +2792,6 @@
     "runTimeMinutes": 84,
     "primaryGenre": "Romance",
     "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "939243",
-    "tmdbId": 939243,
-    "imdbId": "tt18259086",
-    "type": "movie",
-    "title": "Sonic the Hedgehog 3",
-    "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
-    "year": "2024",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6eq5WtD9e4Oh2KzCu14x9hQaFc9.png",
-    "certificate": "PG",
-    "runTimeMinutes": 110,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
     ],
@@ -2981,27 +2960,6 @@
     "runTimeMinutes": 220,
     "primaryGenre": "Drama",
     "secondaryGenre": "History",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "9487",
-    "tmdbId": 9487,
-    "imdbId": "tt0120623",
-    "type": "movie",
-    "title": "A Bug's Life",
-    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
-    "year": "1998",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
-    "certificate": "G",
-    "runTimeMinutes": 95,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -3212,6 +3170,27 @@
     "runTimeMinutes": 94,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "839033",
+    "tmdbId": 839033,
+    "imdbId": "tt14824600",
+    "type": "movie",
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
+    "year": "2024",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dP5SyBPleX9ieesbHPy2oeZMRZY.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 134,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Fantasy",
     "originCountries": [
       "US"
     ],
@@ -3435,7 +3414,7 @@
     "title": "Something from Tiffany's",
     "overview": "One woman's life is forever changed by an engagement ring meant for someone else.",
     "year": "2022",
-    "rating": 6.3,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/hzQV66zQHqWKRjLVphISNOqadIp.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/wug15qrt09vllipUKXr6SNf74QT.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/yHZMnT6iTVWwvgmVS0YF38uk4z4.png",
@@ -3443,6 +3422,27 @@
     "runTimeMinutes": 88,
     "primaryGenre": "Romance",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9487",
+    "tmdbId": 9487,
+    "imdbId": "tt0120623",
+    "type": "movie",
+    "title": "A Bug's Life",
+    "overview": "On behalf of \"oppressed bugs everywhere,\" an inventive ant named Flik hires a troupe of warrior bugs to defend his bustling colony from a horde of freeloading grasshoppers led by the evil-minded Hopper.",
+    "year": "1998",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
+    "certificate": "G",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -3806,6 +3806,69 @@
     "originalLanguage": "en"
   },
   {
+    "id": "10192",
+    "tmdbId": 10192,
+    "imdbId": "tt0892791",
+    "type": "movie",
+    "title": "Shrek Forever After",
+    "overview": "A midlife-crisis burdened Shrek, longing for the days of when he felt like a real ogre, makes a pact with magic deal-maker Rumpelstiltskin. But when he's duped and sent to a twisted version of Far Far Away—where Rumpelstiltskin is king, ogres are hunted, and he and Fiona have never met—he sets out to restore his world and reclaim his true love.",
+    "year": "2010",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fs76dB7Q8QDeVLIBEc4Psh9axbK.png",
+    "certificate": "PG",
+    "runTimeMinutes": 93,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "555604",
+    "tmdbId": 555604,
+    "imdbId": "tt1488589",
+    "type": "movie",
+    "title": "Guillermo del Toro's Pinocchio",
+    "overview": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations.",
+    "year": "2022",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sFHqRdrAw1xvX8ltoJkyAVsHjPh.png",
+    "certificate": "U/A 7+",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "11846",
+    "tmdbId": 11846,
+    "imdbId": "tt0101862",
+    "type": "movie",
+    "title": "Father of the Bride",
+    "overview": "George Banks is an ordinary, middle-class man whose 22 year-old daughter Annie has decided to marry a man from an upper-class family, but George can't think of what life would be like without his daughter. His wife tries to make him happy for Annie, but when the wedding takes place at their home and a foreign wedding planner takes over the ceremony, he becomes slightly insane.",
+    "year": "1991",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bU7HzJbJpY5OiLdqWhKSqGPtYii.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hWUUxtDEhbmii3vrcnPmP5eehPS.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wgRG3Vrpcnahbu6KLvkJyPxHi0y.png",
+    "certificate": "PG",
+    "runTimeMinutes": 105,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "330457",
     "tmdbId": 330457,
     "imdbId": "tt4520988",
@@ -4116,69 +4179,6 @@
     "runTimeMinutes": 85,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1684294",
-    "tmdbId": 1684294,
-    "imdbId": "tt46666760",
-    "type": "movie",
-    "title": "Three Generations, One Christmas",
-    "overview": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank—a legendary song-and-dance man—prepares to sell the family’s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving — and how faith, family, and home can quietly lead us back to where we belong.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/z7q3dah78by61ufMSaF0tqlZqUq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4SaOeGPnXblIq22xVMnf9KXDr5v.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 85,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "936059",
-    "tmdbId": 936059,
-    "imdbId": "tt16491414",
-    "type": "movie",
-    "title": "The Naughty Nine",
-    "overview": "Fifth-grader Andy finds himself without a present from Santa on Christmas morning. Realizing he must have landed on the “naughty list” and feeling unfairly maligned, Andy pulls together a team of eight other naughty-listers to help him execute an elaborate heist on Santa’s Village at the North Pole to get the presents they feel they deserve.",
-    "year": "2023",
-    "rating": 5.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5JoTI5Nrh2U639WfwUk0Akum7fQ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gOJJjBB1aj6vqzuJLspERcwZuPQ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ct2Zv7eewDlk7kfBSxzSMTJBcMW.png",
-    "certificate": "G",
-    "runTimeMinutes": 83,
-    "primaryGenre": "Family",
-    "secondaryGenre": "Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1241982",
-    "tmdbId": 1241982,
-    "imdbId": "tt13622970",
-    "type": "movie",
-    "title": "Moana 2",
-    "overview": "After receiving an unexpected call from her wayfinding ancestors, Moana journeys alongside Maui and a new crew to the far seas of Oceania and into dangerous, long-lost waters for an adventure unlike anything she's ever faced.",
-    "year": "2024",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mLcFQQ1NuhkT3TycMT49IXrCkcC.png",
-    "certificate": "PG",
-    "runTimeMinutes": 100,
-    "primaryGenre": "Adventure",
-    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],

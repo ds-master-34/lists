@@ -301,7 +301,7 @@
     "title": "Primetime Preacher$",
     "overview": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
     "year": "2026",
-    "rating": 6.8,
+    "rating": 6.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/rJ8Kaed58FCDte68xkcTFQd8oMq.png",
@@ -448,7 +448,7 @@
     "title": "Unprotected: Murder in Galicia",
     "overview": "Documentary film that tells the story of Isabel Fuentes. In April 2015, alleged burglars left her on the brink of death in her own home, in the village of Pazos, in Verín. From the very beginning, the Guardia Civil sergeant in charge of the case suspected that the account of what had happened did not add up and tried to protect Isabel from further attack.",
     "year": "2026",
-    "rating": 6.1,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/15Ei7xpsEDTZXstqjFV4790811e.png",
@@ -1080,7 +1080,7 @@
     "title": "El Club del Pie Izquierdo",
     "overview": "A forty-year-old office worker of Mexico City, realizes that he has been trapped in a car and a desk for years. He finds a dance academy, enrolls in reggaeton classes with strict teacher Paulina, and finds renewal. Remake of the Japanese film 'Shall We Dance?'",
     "year": "2026",
-    "rating": 5.4,
+    "rating": 5.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/v6b6cclN83KM8AM6NLSphumlstO.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/6dDCdPSp7ULB1zYimKDE9D48795.jpg",
     "logoUrl": null,
@@ -1816,7 +1816,7 @@
     "title": "In Waves",
     "overview": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
     "year": "2026",
-    "rating": 7.1,
+    "rating": 7.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/jm6O4HlSvsGwzsMQNr5ZTj9tV5i.png",
@@ -1912,6 +1912,27 @@
       "BR"
     ],
     "originalLanguage": "pt"
+  },
+  {
+    "id": "1397485",
+    "tmdbId": 1397485,
+    "imdbId": "tt32432654",
+    "type": "movie",
+    "title": "Girls Like Girls",
+    "overview": "After her mother's passing, 17-year-old Coley navigates new feelings of intimacy with Sonya in rural Oregon, where both girls must overcome their mutual uncertainties and self-doubt to embrace their connection.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/EfTvfnkJReFY2MxquRxZxAMzCJ.png",
+    "certificate": "R",
+    "runTimeMinutes": 95,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "1397385",
@@ -4181,27 +4202,6 @@
     "runTimeMinutes": 130,
     "primaryGenre": "Drama",
     "secondaryGenre": "Romance",
-    "originCountries": [
-      "PH"
-    ],
-    "originalLanguage": "tl"
-  },
-  {
-    "id": "1560148",
-    "tmdbId": 1560148,
-    "imdbId": "tt38779509",
-    "type": "movie",
-    "title": "Rekonek",
-    "overview": "A multi-story film that centers on six different Filipino families during a Christmas Eve when the internet goes out worldwide, forcing them to reconnect with each other through more traditional means.",
-    "year": "2025",
-    "rating": 5.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lUcZ7eAzhol9oB3hgfmA8HldPq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1Mxqd3mzFWaf5BolQq3JjnYt0LM.jpg",
-    "logoUrl": null,
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 115,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Family",
     "originCountries": [
       "PH"
     ],
