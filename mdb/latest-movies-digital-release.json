@@ -21,6 +21,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1461490",
+    "tmdbId": 1461490,
+    "imdbId": "tt17055444",
+    "type": "movie",
+    "title": "Hershey",
+    "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+    "year": "2026",
+    "rating": 8.955,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AokS5vcC2c02vqbXlYbkaABYKkD.png",
+    "certificate": "PG",
+    "runTimeMinutes": 110,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "History",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1458099",
+    "tmdbId": 1458099,
+    "imdbId": "tt36482679",
+    "type": "movie",
+    "title": "The Only Living Pickpocket in New York",
+    "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "year": "2026",
+    "rating": 7.398,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fQEXzveMjVP8n1QkcJVmwp43XvY.png",
+    "certificate": "R",
+    "runTimeMinutes": 89,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1381273",
     "tmdbId": 1381273,
     "imdbId": "tt34385689",
@@ -2864,49 +2906,6 @@
     "secondaryGenre": "Fantasy",
     "originCountries": [
       "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1432706",
-    "tmdbId": 1432706,
-    "imdbId": "tt29719182",
-    "type": "movie",
-    "title": "Bury the Devil",
-    "overview": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
-    "year": "2026",
-    "rating": 4.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yQ3GeVsebrhOPIBhIdoSslbndEv.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lWVnUBYG7nIb84gxa3tSeP8CghA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/nPiCcUe6MQ2aH4Jh2sdNjKLHNW7.png",
-    "certificate": "R",
-    "runTimeMinutes": 84,
-    "primaryGenre": "Horror",
-    "secondaryGenre": "Thriller",
-    "originCountries": [
-      "CA",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1084244",
-    "tmdbId": 1084244,
-    "imdbId": "tt29355505",
-    "type": "movie",
-    "title": "Toy Story 5",
-    "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
-    "certificate": "U",
-    "runTimeMinutes": 102,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Family",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }
