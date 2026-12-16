@@ -28,7 +28,7 @@
     "title": "Bad Day",
     "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
     "year": "2026",
-    "rating": 5.8,
+    "rating": 5.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/lz7VfdJc6DLpvpoMqaHOzidCi40.png",
@@ -731,6 +731,27 @@
     "runTimeMinutes": 126,
     "primaryGenre": "Fantasy",
     "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1381273",
+    "tmdbId": 1381273,
+    "imdbId": "tt34385689",
+    "type": "movie",
+    "title": "Paper Tiger",
+    "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7XNW7hycEZzknkmhukJiGeBcqgH.png",
+    "certificate": "A",
+    "runTimeMinutes": 115,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -1683,6 +1704,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1458099",
+    "tmdbId": 1458099,
+    "imdbId": "tt36482679",
+    "type": "movie",
+    "title": "The Only Living Pickpocket in New York",
+    "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fQEXzveMjVP8n1QkcJVmwp43XvY.png",
+    "certificate": "R",
+    "runTimeMinutes": 89,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1400336",
     "tmdbId": 1400336,
     "imdbId": "tt34966140",
@@ -2440,6 +2482,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1379486",
+    "tmdbId": 1379486,
+    "imdbId": "tt34374553",
+    "type": "movie",
+    "title": "Victorian Psycho",
+    "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6tzYYvaSQTdYpJARKff0BrXRXRt.png",
+    "certificate": "R",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Horror",
+    "secondaryGenre": "Thriller",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "429617",
     "tmdbId": 429617,
     "imdbId": "tt6320628",
@@ -2594,7 +2657,7 @@
     "title": "Drummer Boy",
     "overview": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/bx056S0x0dp7qt5HSQFx5Sc0KAc.png",
@@ -2749,6 +2812,27 @@
     "runTimeMinutes": 125,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1824267",
+    "tmdbId": 1824267,
+    "imdbId": "tt52701409",
+    "type": "movie",
+    "title": "WWE Raw: John Cena Classic",
+    "overview": "History is made with the inaugural John Cena Classic on a special edition of Monday Night Raw.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7nrFNPsMTVu1WqBUvdAuC6hGVgp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/loMKcxVH2cHAxAyeovDtdHUGyY5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pP9Am51KNy8n7BtpsS5Khe5qOPO.png",
+    "certificate": "PG",
+    "runTimeMinutes": 172,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -3178,6 +3262,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "37165",
+    "tmdbId": 37165,
+    "imdbId": "tt0120382",
+    "type": "movie",
+    "title": "The Truman Show",
+    "overview": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+    "year": "1998",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dD0oQGYGTm4oJqte5eCuRtjQtV7.png",
+    "certificate": "PG",
+    "runTimeMinutes": 103,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "293660",
     "tmdbId": 293660,
     "imdbId": "tt1431045",
@@ -3213,6 +3318,27 @@
     "certificate": "UA",
     "runTimeMinutes": 115,
     "primaryGenre": "Fantasy",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "83533",
+    "tmdbId": 83533,
+    "imdbId": "tt1757678",
+    "type": "movie",
+    "title": "Avatar: Fire and Ash",
+    "overview": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+    "year": "2025",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qzuSPiHF08bUZXPaXST24ANfoqK.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 198,
+    "primaryGenre": "Science Fiction",
     "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
@@ -3493,6 +3619,49 @@
     "originalLanguage": "en"
   },
   {
+    "id": "862",
+    "tmdbId": 862,
+    "imdbId": "tt0114709",
+    "type": "movie",
+    "title": "Toy Story",
+    "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+    "year": "1995",
+    "rating": 8.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eX8LcW1zdjxvWNB5ZsZuhPO7NtP.png",
+    "certificate": "G",
+    "runTimeMinutes": 81,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1101412",
+    "tmdbId": 1101412,
+    "imdbId": "tt31192372",
+    "type": "movie",
+    "title": "Fall 2: Deadpoint",
+    "overview": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+    "year": "2026",
+    "rating": 5.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zh2WOCt6cXbBuSFrmdUT1vvM9K1.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 98,
+    "primaryGenre": "Thriller",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US",
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1439930",
     "tmdbId": 1439930,
     "imdbId": "tt36042156",
@@ -3508,6 +3677,27 @@
     "runTimeMinutes": 51,
     "primaryGenre": "Action",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "51052",
+    "tmdbId": 51052,
+    "imdbId": "tt1430607",
+    "type": "movie",
+    "title": "Arthur Christmas",
+    "overview": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves produce gifts and distribute them around the world in a one-night high-tech operation. However, when one of 600 million children to receive a gift from Santa on Christmas Eve is missed, it is deemed ‘acceptable’ to all but one—Arthur Claus, the current Santa’s misfit son deemed ineligible for the title, who executes an unauthorised rookie mission to get the last present halfway around the globe before dawn on Christmas morning.",
+    "year": "2011",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yF7SNheAGWavNnjbAronedwjC1N.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gwSzBwjeWU4y75bReq6BbtYqfJD.png",
+    "certificate": "PG",
+    "runTimeMinutes": 97,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],

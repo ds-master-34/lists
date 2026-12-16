@@ -763,7 +763,7 @@
     "title": "Pyramid Game",
     "overview": "Every last Thursday of the month at an all-girls high school, the students of Class 2–5 cast their votes in a popularity poll. The results classify them into Grades A, B, C, D, and F. If they fall into Grade F, they become legitimate victims of school violence.",
     "year": "2024",
-    "rating": 7.5,
+    "rating": 7.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/pBUERwWNCuO36CPxiVFsoQCPu7W.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/dCZ1lUvyItP8z9phfmu871xlFIf.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/9uMnB5gdANzSe0tFLIDa2irsOEc.png",
@@ -1781,6 +1781,27 @@
     "runTimeMinutes": 47,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "91502",
+    "tmdbId": 91502,
+    "imdbId": "tt9272514",
+    "type": "tv",
+    "title": "South Side",
+    "overview": "Two recent community-college graduates get stuck working at Rent-T-Own in the Chicago neighborhood of Englewood and work to achieve their entrepreneurial dreams.",
+    "year": "2019",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xUQ5ApXjd1sHAyZfsuZAN7wokzq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/GHVBJ1gEABrW8dj3ezain7fpj5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/lCwXsv1smLilJrd09OWmeeYy0J2.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 33,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
@@ -4164,27 +4185,6 @@
     "certificate": "TV-Y",
     "runTimeMinutes": 23,
     "primaryGenre": "Animation",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "314",
-    "tmdbId": 314,
-    "imdbId": "tt0244365",
-    "type": "tv",
-    "title": "Star Trek: Enterprise",
-    "overview": "During the mid-22nd century, a century before Captain Kirk's five-year mission, Jonathan Archer captains the United Earth ship Enterprise during the early years of Starfleet, leading up to the Earth-Romulan War and the formation of the Federation.",
-    "year": "2001",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tsbBTABtNgu0ycsFpnIhiQ5woOM.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gH5HQbMsSfPc0R41JYTefjB7klZ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rOcqIDRTJltzOm8fXc7FBXA3X9S.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Sci-Fi & Fantasy",
     "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "US"
