@@ -149,6 +149,27 @@
     "originalLanguage": "es"
   },
   {
+    "id": "300925",
+    "tmdbId": 300925,
+    "imdbId": "tt40250814",
+    "type": "tv",
+    "title": "Paul",
+    "overview": "At nearly 30, Paul Mirabel has just sold Amazon the recording of his show and a documentary about his life. Problem, he spent more time on his PlayStation than working and has no archival footage. In short, he lied. How far will this bluff take him? And to top it off, a childhood love resurfaces, because problems never come alone…",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/u2SKO0CdlpVytRvvoIj16X6vrb1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6rltPS3KE5yvjW2a90nlhKYXg0b.jpg",
+    "logoUrl": null,
+    "certificate": "TV-MA",
+    "runTimeMinutes": 34,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "FR"
+    ],
+    "originalLanguage": "fr"
+  },
+  {
     "id": "284558",
     "tmdbId": 284558,
     "imdbId": "tt35726020",
@@ -4190,27 +4211,6 @@
     "runTimeMinutes": 46,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "138624",
-    "tmdbId": 138624,
-    "imdbId": "tt15565872",
-    "type": "tv",
-    "title": "A Spy Among Friends",
-    "overview": "Follow the defection of notorious British intelligence officer and KGB double agent, Kim Philby, through the lens of his complex relationship with MI6 colleague and close friend, Nicholas Elliott.",
-    "year": "2022",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jWB27W5tuNiRBJbVIbxI68q0buP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bZeDPJdtN0QSeZoTPj4c3JZafZC.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tpGo2WJf4zgpCVC91MKGUmJ0sIY.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 57,
-    "primaryGenre": "War & Politics",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "GB"
     ],
