@@ -63,6 +63,27 @@
     "originalLanguage": "sv"
   },
   {
+    "id": "1824685",
+    "tmdbId": 1824685,
+    "imdbId": "tt50819963",
+    "type": "movie",
+    "title": "Who Killed the Banker's Widow?",
+    "overview": "The crime scene is a car wash — that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
+    "year": "2026",
+    "rating": 5.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3eLdlbmOsICgnik50gPzHdstp5V.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 99,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "ES"
+    ],
+    "originalLanguage": "es"
+  },
+  {
     "id": "1379537",
     "tmdbId": 1379537,
     "imdbId": "tt34382912",
@@ -301,7 +322,7 @@
     "title": "Primetime Preacher$",
     "overview": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
     "year": "2026",
-    "rating": 6.7,
+    "rating": 6.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/rJ8Kaed58FCDte68xkcTFQd8oMq.png",
@@ -322,7 +343,7 @@
     "title": "Russell Brand: Open Secret",
     "overview": "From comedy stardom to a criminal trial, inside voices and archive footage charts British comedian Russell Brand's meteoric rise and steep fall following allegations of sexual offences.",
     "year": "2026",
-    "rating": 6.3,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/78g7VIcJifXkvYP6yClFOJgrX2T.png",
@@ -448,7 +469,7 @@
     "title": "Unprotected: Murder in Galicia",
     "overview": "Documentary film that tells the story of Isabel Fuentes. In April 2015, alleged burglars left her on the brink of death in her own home, in the village of Pazos, in Verín. From the very beginning, the Guardia Civil sergeant in charge of the case suspected that the account of what had happened did not add up and tried to protect Isabel from further attack.",
     "year": "2026",
-    "rating": 6.2,
+    "rating": 6.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ljDe9CMzO7PpM86WOqIZzDfokgE.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/15Ei7xpsEDTZXstqjFV4790811e.png",
@@ -1816,7 +1837,7 @@
     "title": "In Waves",
     "overview": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/jm6O4HlSvsGwzsMQNr5ZTj9tV5i.png",
@@ -4185,26 +4206,5 @@
       "MX"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "1560168",
-    "tmdbId": 1560168,
-    "imdbId": "tt38779673",
-    "type": "movie",
-    "title": "UnMarry",
-    "overview": "In the middle of annulment cases and custody battles, Celine and Ivan meet at the law office of a lawyer and YouTube host of “Walang Butas Ang Batas”. What begins as a chance encounter grows into a friendship that helps them navigate heartbreak, family, and the possibility of starting over.",
-    "year": "2025",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tesrfUyiRpiFAaE9OybSoTo12W5.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wXep06PZjZd9kBmylo3GS6Sry3K.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/xCMG16Un6fvnNXiFiWqY6skrgAX.png",
-    "certificate": "PG",
-    "runTimeMinutes": 130,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Romance",
-    "originCountries": [
-      "PH"
-    ],
-    "originalLanguage": "tl"
   }
 ]
