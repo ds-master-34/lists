@@ -1412,6 +1412,27 @@
     "originalLanguage": "tr"
   },
   {
+    "id": "292985",
+    "tmdbId": 292985,
+    "imdbId": "tt37110450",
+    "type": "tv",
+    "title": "Hazardous History with Henry Winkler",
+    "overview": "Hosted by the iconic Henry Winkler, each 60-minute episode of this nostalgia-drenched series tells the stories of the things we did—for fun, for money, or out of plain boredom—that you can’t do anymore. Pastimes, practices, and products that were once allowed—even encouraged—which you will never see again in modern America.",
+    "year": "2025",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/p4Yxi41CIiwZz24p6qlVBOpeGku.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mBOsxQYAnEx9m3G7wXk7ghVhLqZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/v40bUC54UiUt773ZVEk6jxZO6SO.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 42,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "285801",
     "tmdbId": 285801,
     "imdbId": "tt36020545",
@@ -1555,6 +1576,27 @@
     "secondaryGenre": "Mystery",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "287291",
+    "tmdbId": 287291,
+    "imdbId": "tt36051687",
+    "type": "tv",
+    "title": "Secrets Declassified with David Duchovny",
+    "overview": "From black ops and bizarre experiments to deadly cover-ups and nefarious gadgets, David Duchovny pulls the curtain back on all the government secrets in modern history we always suspected, but were never given the answers to.",
+    "year": "2025",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6NjOcMCbzSqCCFhqrkoejMjONmz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8lHWzdHDwgK9aNepQEH8LBjc3YI.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rmBERxmqta0jIZYbSN4PNa5suUA.png",
+    "certificate": "12",
+    "runTimeMinutes": 42,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   },
@@ -1910,27 +1952,6 @@
     "runTimeMinutes": 33,
     "primaryGenre": "Animation",
     "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "281999",
-    "tmdbId": 281999,
-    "imdbId": "tt35400412",
-    "type": "tv",
-    "title": "The Fall of Diddy",
-    "overview": "Pull back the curtain on music mogul Sean Combs, and the allegations of violence and abuse kept quiet for years. This chilling chronicle redefines the music mogul and business titan everyone thinks they know.",
-    "year": "2025",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1igPXOqx7MUOBs9xjPHUHS3Ey7h.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3BEBbtjkufTiPjJwBhqSBKJM3TK.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rpCRiLBBoZcDBcNr3uOPekKSMVK.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 20,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
@@ -2313,27 +2334,6 @@
       "GB"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "158902",
-    "tmdbId": 158902,
-    "imdbId": "tt18378942",
-    "type": "tv",
-    "title": "Nemesis",
-    "overview": "A public prosecutor in The Hague, and a detective at the Dutch Revenue Service FIOD, follow money trails and investigate hit jobs in search of criminals.",
-    "year": "2024",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/q05ZmLKnxz4HT4UbTm09uzGS3l9.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1TFCivekGNNaLR2t1JmLSe5ULhN.jpg",
-    "logoUrl": null,
-    "certificate": "TV-MA",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "NL"
-    ],
-    "originalLanguage": "nl"
   },
   {
     "id": "262969",
@@ -3156,28 +3156,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "204996",
-    "tmdbId": 204996,
-    "imdbId": "tt31888602",
-    "type": "tv",
-    "title": "UFO Factory",
-    "overview": "",
-    "year": "2024",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/aFWJSTRUgo37zPhuvUHLremdBAe.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8KMf7yA78dtXS7K0tbWipP3IblC.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3jbwdVWTeqZBtn4Nz4Q26s8N2yv.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 27,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "AR",
-      "MX"
-    ],
-    "originalLanguage": "es"
-  },
-  {
     "id": "157569",
     "tmdbId": 157569,
     "imdbId": "tt14502758",
@@ -3493,6 +3471,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "240166",
+    "tmdbId": 240166,
+    "imdbId": "tt29484940",
+    "type": "tv",
+    "title": "The Prison Confessions of Gypsy Rose Blanchard",
+    "overview": "Currently still incarcerated, Gypsy's shocking story has been told by many others but now, as she approaches her release in December, she is finally ready to tell her truth before she becomes a free woman for the first time in her life.",
+    "year": "2024",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/A1z1S3jje7lUUpBNJ511giwLZ95.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nu2w2XVwB5H4cZO8MSIsAGjtKHz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aBgT5xEB5TWxCTb7KGZfVkzpDRz.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 50,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "236520",
     "tmdbId": 236520,
     "imdbId": "tt23874192",
@@ -3554,27 +3553,6 @@
       "BR"
     ],
     "originalLanguage": "pt"
-  },
-  {
-    "id": "202208",
-    "tmdbId": 202208,
-    "imdbId": "tt20285780",
-    "type": "tv",
-    "title": "The Artful Dodger",
-    "overview": "It's a tale of reinvention, betrayal, redemption, and love with a twist. Jack Dawkins is The Artful Dodger, whose pickpocketing fingers have become the skilled hands of a surgeon. He is torn between an impossible love and the criminal underworld he secretly craves. This will require Artfulness.",
-    "year": "2023",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/lcyax0pIH6vZWbho2hxsMTt9KpN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8SqmduaPoPvSpqPUEw0YNXvJoQj.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cWyoGzW9tIayiq57lzgsz4kSZoo.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "AU"
-    ],
-    "originalLanguage": "en"
   },
   {
     "id": "206689",
@@ -4206,6 +4184,27 @@
     "secondaryGenre": "Documentary",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "202162",
+    "tmdbId": 202162,
+    "imdbId": "tt20259432",
+    "type": "tv",
+    "title": "The Clearing",
+    "overview": "When a local girl goes missing, a woman is forced to face the demons from her traumatic childhood.",
+    "year": "2023",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iqJpQPAKZq73wIex5f0bSZkYfoT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bvqNRMMl1gXYceHhpe5FHqYHr4d.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sXq0XA0hBgd5djLyafnvPzqZn3f.png",
+    "certificate": "15",
+    "runTimeMinutes": 51,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "AU"
     ],
     "originalLanguage": "en"
   }
