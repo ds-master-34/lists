@@ -1,5 +1,26 @@
 [
   {
+    "id": "337372",
+    "tmdbId": 337372,
+    "imdbId": "tt47723123",
+    "type": "tv",
+    "title": "Eshref Tek",
+    "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+    "year": "2026",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+    "logoUrl": null,
+    "certificate": "TV-MA",
+    "runTimeMinutes": 113,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "TR"
+    ],
+    "originalLanguage": "tr"
+  },
+  {
     "id": "343253",
     "tmdbId": 343253,
     "imdbId": "tt52101992",
@@ -28,7 +49,7 @@
     "title": "The Murder of JonBenét Ramsey",
     "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
     "year": "2026",
-    "rating": 7,
+    "rating": 6.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
@@ -61,6 +82,27 @@
       "PL"
     ],
     "originalLanguage": "pl"
+  },
+  {
+    "id": "340516",
+    "tmdbId": 340516,
+    "imdbId": "tt39444596",
+    "type": "tv",
+    "title": "The December Breeze",
+    "overview": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9OkgNdtMV11aSXe5h5J9iP3A0Y9.png",
+    "certificate": "R21",
+    "runTimeMinutes": 54,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "CO"
+    ],
+    "originalLanguage": "es"
   },
   {
     "id": "288672",
@@ -211,6 +253,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "342297",
+    "tmdbId": 342297,
+    "imdbId": "tt40855481",
+    "type": "tv",
+    "title": "Amici",
+    "overview": "Struggling to cope with his father's death, Miguel finds solace in a new friendship, only to discover that losing someone who is still alive can sometimes hurt even more.",
+    "year": "2026",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jQvDPHQUaJZm5PpIry5iL8SJSvu.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/x3n7hD99RV20emf8Dk6PqZuZRIr.jpg",
+    "logoUrl": null,
+    "certificate": "12",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "PT"
+    ],
+    "originalLanguage": "pt"
+  },
+  {
     "id": "340615",
     "tmdbId": 340615,
     "imdbId": "tt33004920",
@@ -302,7 +365,7 @@
     "title": "Bill's Included",
     "overview": "Well-meaning, overly enthusiastic divorcee Bill opens up his home to students for extra cash - creating a mismatched, bumbling houseshare in the process. Starring Rob Brydon.",
     "year": "2026",
-    "rating": 5.7,
+    "rating": 5.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/czxopkFXg5u7iNwnqZpGfDD1Y6t.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vZ3VaxfGWMcdaCen2T0nmdGDDxZ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/p46hFAGlCV7hitGmpRMwxU18GbX.png",
@@ -512,7 +575,7 @@
     "title": "Hunting Alice Bell",
     "overview": "Psychological thriller. When vigilantes accuse five women of being serial killer’s accomplice Alice Bell, they join forces to clear their names. But is one of them lying? Who is the real Alice Bell?",
     "year": "2026",
-    "rating": 6.2,
+    "rating": 6.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/fy0upYhAyJQ6WF77XTZRd3tfo9x.png",
@@ -1040,7 +1103,7 @@
     "title": "The Northumbria Mysteries",
     "overview": "Set on Northumberland's coast, the series follows unlikely partners Joe Ruby, a jack-of-all-trades marked by regrets, and Oxford-educated DI Rose O'Connell, a brilliant intellectual, as they solve crimes together.",
     "year": "2026",
-    "rating": 6.1,
+    "rating": 6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/eAlM5vJwQs18crVjMyRt3jHmce9.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/4i43wR5Pabh99fQIs6oYwzjSGRp.jpg",
     "logoUrl": null,
@@ -1439,7 +1502,7 @@
     "title": "Treasure Island",
     "overview": "Young Jim Hawkins and his mother Bess come into possession of a legendary pirate’s treasure map and are drawn into a deadly voyage across the Atlantic, where Jim is forced to navigate mutiny, violence and betrayal, leaving him forever changed.",
     "year": "2026",
-    "rating": 4.8,
+    "rating": 4.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/xZQ5ABJF1iLjGq9xR4MthpgQEFF.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/cv102XnL9r7M9jFr0hsMeqzpAWW.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/hL0kOXZMmv3VYAb5ldP2jMK5GWr.png",
@@ -4144,69 +4207,6 @@
     "certificate": "TV-14",
     "runTimeMinutes": 61,
     "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "301412",
-    "tmdbId": 301412,
-    "imdbId": "tt39028251",
-    "type": "tv",
-    "title": "Dream to You",
-    "overview": "Two high school classmates bond over a shared love of filmmaking, turning a deep friendship into first love before an unexpected separation tears them apart. Years later, they reunite with their lives completely transformed—she’s lost her passion, while he’s become a celebrated director. Determined to reignite her dreams, he must first confront the hurt he left behind.",
-    "year": "2026",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cBiwrUwUNNYXTc5xrDEQWcMqftd.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5AhL7NKa8UC6QOyzKiDohUM9VYT.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6Tou2BGxiDMVCdvIlbD056pqixt.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "298939",
-    "tmdbId": 298939,
-    "imdbId": "tt37510653",
-    "type": "tv",
-    "title": "The Dark",
-    "overview": "A serial killer stalks the Scottish wilderness. When a young man’s body is discovered, DI Monica Kennedy must catch the murderer before a small community is torn apart.",
-    "year": "2026",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ym3eW2NwcOqa1tBdSmckk8Oy3kG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jr9K685rBXicWemYiAfmnojdikp.png",
-    "certificate": "",
-    "runTimeMinutes": 46,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "286709",
-    "tmdbId": 286709,
-    "imdbId": "tt31849235",
-    "type": "tv",
-    "title": "The Westies",
-    "overview": "As the Javits Center construction project ignites a battle for profit in early 1980s Hell's Kitchen, a generational rift threatens the uneasy peace between violent Irish gang the Westies and the Mafia, and draws FBI heat.",
-    "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9SSDfJOl6HS2DLTEyIfxQPspr5j.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
     "originCountries": [
       "US"

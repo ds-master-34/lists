@@ -7,7 +7,7 @@
     "title": "The Murder of JonBenét Ramsey",
     "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
     "year": "2026",
-    "rating": 7,
+    "rating": 6.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
@@ -4032,7 +4032,7 @@
     "title": "Glass Heart",
     "overview": "An aspiring drummer suddenly loses her spot in the band. But when a brilliant musician recruits her for his new band, her life takes a passionate turn.",
     "year": "2025",
-    "rating": 8.1,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/q8Ox2gMtjvav2luHSQ7xdJXnmPn.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/aXSpfdWM9G5BMPG8emP8enP9MGV.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/hDgNFUsla7E16y6sEk2xY5cjBAw.png",
@@ -4595,6 +4595,27 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "261009",
+    "tmdbId": 261009,
+    "imdbId": "tt33078939",
+    "type": "tv",
+    "title": "Football Parents",
+    "overview": "When it comes to their children's amateur football careers, this group of parents has no shame, no chill — and a peculiar sense of team spirit.",
+    "year": "2025",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pmGteaQ3EjEHW8cdShQm3VHpPL2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f7RaZEBSJQRx5ijJMQlCShNkRrA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ihcI0FzbkEgSd2UtRGvNUMof3jg.png",
+    "certificate": "NC16",
+    "runTimeMinutes": 32,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "NL"
+    ],
+    "originalLanguage": "nl"
   },
   {
     "id": "224819",
@@ -5950,7 +5971,7 @@
     "title": "Subteran",
     "overview": "A young mother's life is upended when she finds herself hiding behind a secret identity to escape the Bucharest gang responsible for her fiancé's death.",
     "year": "2025",
-    "rating": 6.5,
+    "rating": 6.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/sEPtLYooqRKsjAFirxyYRELKRpS.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/sbBiDH41uDR2PlRtdCYT5c3inyp.jpg",
     "logoUrl": null,
@@ -6295,27 +6316,6 @@
     "runTimeMinutes": 30,
     "primaryGenre": "Animation",
     "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "275571",
-    "tmdbId": 275571,
-    "imdbId": "tt34379135",
-    "type": "tv",
-    "title": "Churchill at War",
-    "overview": "This captivating docuseries examines Winston Churchill's pivotal role in World War II and the formative events that made him an ideal leader for the era.",
-    "year": "2024",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tsgqBgTYMqTlpJZWlJK3mdZMu7I.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/p7yp9P2K2XHqJO1ZglXJUU1mSWb.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dCRKEXvYE9i6b7rdhNSq12rIE4M.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "War & Politics",
     "originCountries": [
       "US"
     ],

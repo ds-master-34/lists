@@ -737,6 +737,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "246473",
+    "tmdbId": 246473,
+    "imdbId": "tt33298903",
+    "type": "tv",
+    "title": "Made in Korea",
+    "overview": "In 1970s South Korea, follow two men on opposite sides of power — one driven by ambition, the other by justice. As their worlds collide, greed, loyalty, and survival intertwine in a battle that will shape a nation.",
+    "year": "2025",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fRR6jHutlHuYxMeZp4cZfjgafzd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sYnPiZTw8VqB2gOyncrgusDNQCI.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 77,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "304790",
     "tmdbId": 304790,
     "imdbId": "tt32126001",
@@ -1166,7 +1187,7 @@
     "title": "Breakdown",
     "overview": "Miranda faces a mighty family and chooses between revenge and forgiveness as she uncovers her past.",
     "year": "2025",
-    "rating": 5.7,
+    "rating": 5.6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/97DObn7sMv3dAONLa6cUA5n8TEM.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gtR3IGkb0X1qwPZxFFbDViDLrxX.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/nXCNAUwfyxCYqs0ucchjWBJdrfj.png",
@@ -4184,27 +4205,6 @@
     "secondaryGenre": "Documentary",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "202162",
-    "tmdbId": 202162,
-    "imdbId": "tt20259432",
-    "type": "tv",
-    "title": "The Clearing",
-    "overview": "When a local girl goes missing, a woman is forced to face the demons from her traumatic childhood.",
-    "year": "2023",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iqJpQPAKZq73wIex5f0bSZkYfoT.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bvqNRMMl1gXYceHhpe5FHqYHr4d.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sXq0XA0hBgd5djLyafnvPzqZn3f.png",
-    "certificate": "15",
-    "runTimeMinutes": 51,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "AU"
     ],
     "originalLanguage": "en"
   }
