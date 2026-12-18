@@ -1,5 +1,26 @@
 [
   {
+    "id": "940009",
+    "tmdbId": 940009,
+    "imdbId": "tt18270542",
+    "type": "movie",
+    "title": "Ray Gunn",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "year": "2026",
+    "rating": 7.842,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+    "certificate": "PG",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1760638",
     "tmdbId": 1760638,
     "imdbId": "tt42192423",
@@ -164,6 +185,27 @@
     "runTimeMinutes": 121,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1389765",
+    "tmdbId": 1389765,
+    "imdbId": "tt38807532",
+    "type": "movie",
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dekP9sA258va9mblJ64anWDqorP.png",
+    "certificate": "R",
+    "runTimeMinutes": 76,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action",
     "originCountries": [
       "US"
     ],
@@ -2929,27 +2971,6 @@
     "secondaryGenre": "Horror",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1232569",
-    "tmdbId": 1232569,
-    "imdbId": "tt30887701",
-    "type": "movie",
-    "title": "Pinocchio: Unstrung",
-    "overview": "Influenced by a sinister Cricket and created by Geppetto, Pinocchio launches a violent crusade to carve himself into a real boy like his brother James, one piece at a time.",
-    "year": "2026",
-    "rating": 5.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/hJNdizFlxOW89edX3Rzr6OliSFI.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/2NcVNNhso3w90GwbDjAuWmp0mSG.png",
-    "certificate": "R",
-    "runTimeMinutes": 82,
-    "primaryGenre": "Horror",
-    "secondaryGenre": "Fantasy",
-    "originCountries": [
-      "GB"
     ],
     "originalLanguage": "en"
   }
