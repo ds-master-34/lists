@@ -462,27 +462,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "219937",
-    "tmdbId": 219937,
-    "imdbId": "tt32252772",
-    "type": "tv",
-    "title": "Dexter: Original Sin",
-    "overview": "In 1991 Miami, Dexter Morgan transitions from student to avenging serial killer. When his bloodthirsty urges can't be ignored any longer, Dexter must learn to channel his inner darkness. With the guidance of his father, Harry, he adopts a Code designed to help him find and kill people who deserve to be eliminated from society without getting on law enforcements' radar. This is a particular challenge for young Dexter as he begins a forensics internship at the Miami Metro Police Department.",
-    "year": "2024",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jmbtI8hhNkw5Hpksr34x3gCCmjS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7f2bZ9TdBOlnKpdiir8xWDv6yOi.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/dfqnNvicjlul2LAZzet1AePHIAg.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 50,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "157741",
     "tmdbId": 157741,
     "imdbId": "tt14186672",
@@ -1324,27 +1303,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "153742",
-    "tmdbId": 153742,
-    "imdbId": "tt16378210",
-    "type": "tv",
-    "title": "We Need to Talk About Cosby",
-    "overview": "During his nearly 50 years in show business, Bill Cosby became one of America's most recognizable black celebrities: his career was a model of excellence for millions of Americans, until the painful testimonies of dozens of women uncovered the sinister grimace behind the smile of the so-called America's dad.",
-    "year": "2022",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jaQq8yngDA1pnMRcFcxfq6Hhrop.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cTCZNEM6tXeyCotgsYlVw5lT1tF.jpg",
-    "logoUrl": null,
-    "certificate": "TV-MA",
-    "runTimeMinutes": 59,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "118357",
     "tmdbId": 118357,
     "imdbId": "tt13991232",
@@ -1907,27 +1865,6 @@
     "runTimeMinutes": 22,
     "primaryGenre": "Comedy",
     "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "72039",
-    "tmdbId": 72039,
-    "imdbId": "tt6866266",
-    "type": "tv",
-    "title": "Escape at Dannemora",
-    "overview": "The stranger-than-fiction account of a prison break in upstate New York in the summer of 2015, which spawned a massive manhunt for two convicted murderers who were aided in their escape by a married female prison employee with whom they both became sexually entangled.",
-    "year": "2018",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/odk6ccUtUJlGTzPApKS6s4CTTrK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/chu6bVjN5viCdfmzBcx5R3xYfTj.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uducy1VEwwWqGJ7GmMRZsOUmtPu.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 99,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
@@ -4183,6 +4120,70 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/nZIyDG56SZFAzdt6HT1LWzl6roS.png",
     "certificate": "PG",
     "runTimeMinutes": 30,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "11982",
+    "tmdbId": 11982,
+    "imdbId": "tt0367367",
+    "type": "tv",
+    "title": "Max & Ruby",
+    "overview": "Meet two funny bunny siblings, the energetic and mischievous Max, and the patient, smart and goal-oriented Ruby. The show models empowering messages by showing Max and Ruby playing together and resolving their differences respectfully and supportively.",
+    "year": "2002",
+    "rating": 6.583,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bIiWnjewlhINR1bv1sRfBiIEn9a.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/TA1KW3JyEENbKabqlAx76Xe47h.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/waW8eZxFynzMfO0DmK5SMQ7UKwZ.png",
+    "certificate": "TV-Y",
+    "runTimeMinutes": 30,
+    "primaryGenre": "Kids",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "CA",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2129",
+    "tmdbId": 2129,
+    "imdbId": "tt0320808",
+    "type": "tv",
+    "title": "The Adventures of Jimmy Neutron: Boy Genius",
+    "overview": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures.",
+    "year": "2002",
+    "rating": 7.394,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mBg482Hvmej3LCyEpG26B1RjiyH.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 12,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2097",
+    "tmdbId": 2097,
+    "imdbId": "tt0318959",
+    "type": "tv",
+    "title": "Crank Yankers",
+    "overview": "Yankerville's puppet citizens -- voiced by celebrities and stand-up comedians -- make real calls to real people, whether they like it or not. They make all the crank phone calls you wish you'd made when you were a kid.",
+    "year": "2002",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tkYBiyme6bbQdx3rGaIhrfOXn8c.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dHYqHLMlP0aT94ypgAKi9rVu1zk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/v79Mkr0TXoeT15kdjJO42dCnonp.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 21,
     "primaryGenre": "Comedy",
     "secondaryGenre": "",
     "originCountries": [
