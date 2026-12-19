@@ -21,6 +21,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1559982",
+    "tmdbId": 1559982,
+    "imdbId": "tt38884617",
+    "type": "movie",
+    "title": "Give Me Some Sugah",
+    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+    "year": "2026",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 99,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1760638",
     "tmdbId": 1760638,
     "imdbId": "tt42192423",
@@ -2907,70 +2928,6 @@
     "secondaryGenre": "Horror",
     "originCountries": [
       "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1560520",
-    "tmdbId": 1560520,
-    "imdbId": "tt32333324",
-    "type": "movie",
-    "title": "Batman: Knightfall Part 1: Knightfall",
-    "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
-    "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/yH9NHHGZx4H5Zt7dZtCJqbUdViN.png",
-    "certificate": "R",
-    "runTimeMinutes": 79,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1514682",
-    "tmdbId": 1514682,
-    "imdbId": "tt37603783",
-    "type": "movie",
-    "title": "Above & Below",
-    "overview": "A group of friends' dream diving vacation turns into a fight for survival when brutal criminals attack their boat in open waters.",
-    "year": "2026",
-    "rating": 4.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/7bOuu1SRALGwsG2fLCTvRkCmQBj.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/j5f6yg5SdxdKGqqdrGf7qLFxv1H.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 95,
-    "primaryGenre": "Thriller",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US",
-      "ES"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1469342",
-    "tmdbId": 1469342,
-    "imdbId": "tt36629665",
-    "type": "movie",
-    "title": "Her Private Hell",
-    "overview": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
-    "year": "2026",
-    "rating": 4.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pyIDpB5iZMRB5PdV9an146QEXAl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6EnT8apJKN1KOcS1UMJPj9XjSxV.png",
-    "certificate": "R",
-    "runTimeMinutes": 110,
-    "primaryGenre": "Thriller",
-    "secondaryGenre": "Horror",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }
