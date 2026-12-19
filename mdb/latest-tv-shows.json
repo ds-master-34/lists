@@ -84,6 +84,27 @@
     "originalLanguage": "pl"
   },
   {
+    "id": "336108",
+    "tmdbId": 336108,
+    "imdbId": "tt52075430",
+    "type": "tv",
+    "title": "Grifters",
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/alirgrIH5ye9PL49Na2nLy2Xjol.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 56,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "BR"
+    ],
+    "originalLanguage": "pt"
+  },
+  {
     "id": "340516",
     "tmdbId": 340516,
     "imdbId": "tt39444596",
@@ -484,6 +505,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "305245",
+    "tmdbId": 305245,
+    "imdbId": "tt38961437",
+    "type": "tv",
+    "title": "Silent Night",
+    "overview": "Christmas Day, 1976. Snow, silence, darkness. Three young people—a pregnant woman, her husband, and his younger brother—are killed by a bus while returning from Midnight Mass.  No one saw anything. Or perhaps no one wants to talk. Instead of answers, there is a wall of silence. The incident is officially ruled an accident. But the victims’ mother and a young investigator named Maczek refuse to believe it was mere chance. Both are desperate to uncover the truth.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/i4k40zWFmZomQ8TfF6Usk1vCGFi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
     "id": "303182",
     "tmdbId": 303182,
     "imdbId": "tt38707741",
@@ -756,6 +798,27 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "315663",
+    "tmdbId": 315663,
+    "imdbId": "tt44924302",
+    "type": "tv",
+    "title": "Pro Deo",
+    "overview": "",
+    "year": "2026",
+    "rating": 9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pswTClxQyFZgXm4wSDFU800DVwT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yG7EfrzAjwDM1NkipBBOyt70AeG.jpg",
+    "logoUrl": null,
+    "certificate": "12",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "NL"
+    ],
+    "originalLanguage": "nl"
   },
   {
     "id": "338684",
@@ -4145,69 +4208,6 @@
     "runTimeMinutes": 56,
     "primaryGenre": "Action & Adventure",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "313808",
-    "tmdbId": 313808,
-    "imdbId": "tt39399104",
-    "type": "tv",
-    "title": "The Real Wolf of Wall Street",
-    "overview": "A three-part docuseries, revealing the true story of Jordan Belfort and his boiler room brokers at Stratton Oakmont, which is even darker and more debauched than previously known.",
-    "year": "2026",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9xuzQwRAqIpMGi4404BjYjjhxAn.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oQdkBoIjjHAtBF2YU1u4FlNcUnK.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/kRFbMMMFnK5vfdFfAhCKL5ZkeXg.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "278624",
-    "tmdbId": 278624,
-    "imdbId": "tt34866681",
-    "type": "tv",
-    "title": "Lucky",
-    "overview": "When a multi-million-dollar heist goes sideways, con artist Lucky is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life—and a way out.",
-    "year": "2026",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ofBcrmZTjCSh2bL9Cpy6AgJQX2J.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 45,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "325622",
-    "tmdbId": 325622,
-    "imdbId": "tt39163341",
-    "type": "tv",
-    "title": "Murder 101",
-    "overview": "Part teen drama, part masterclass, and part edge-of-your-seat crime investigation, follow a high school sociology class in rural Tennessee who help revive a decades-old case into a present-day hunt for a killer.",
-    "year": "2026",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cy7sdlwtaiZYkpykbnzBtb4IoHs.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j3Unn0ynJIWrsmWMcPA4mBIk3Qf.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/lXMUTmyspVWEIzzjhbtzFNjjBe7.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 61,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
