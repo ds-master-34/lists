@@ -1,41 +1,62 @@
 [
   {
-    "id": "320406",
-    "tmdbId": 320406,
-    "imdbId": "tt43619121",
+    "id": "256726",
+    "tmdbId": 256726,
+    "imdbId": "tt35685457",
     "type": "tv",
-    "title": "Family Register",
-    "overview": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+    "title": "Tantara",
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
     "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wAqlwWfsYYpAbQtbUNVHmNfiIcv.png",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
     "certificate": "TV-MA",
-    "runTimeMinutes": 0,
+    "runTimeMinutes": 52,
     "primaryGenre": "Drama",
-    "secondaryGenre": "Family",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
     "originalLanguage": "ko"
   },
   {
-    "id": "310209",
-    "tmdbId": 310209,
-    "imdbId": "tt41743360",
+    "id": "243761",
+    "tmdbId": 243761,
+    "imdbId": "tt32840498",
     "type": "tv",
-    "title": "Nine to Six",
-    "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
-    "year": "2026",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tigIkwkOyi9LJAYqxjg3DgV2PZT.png",
-    "certificate": "TV-G",
-    "runTimeMinutes": 60,
+    "title": "Good Partner",
+    "overview": "Cha Eun-kyung, a 17-year veteran divorce lawyer, faces a personal crisis when her own marriage is threatened while working alongside rookie lawyer Han Yu-ri, whose differing values lead to tension as they navigate their complex cases at Law Firm Daejung.",
+    "year": "2024",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5I9RHQXYhEF0bLP5Waal6iQfnWq.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lmr79Dvaa5efF5rtDqUbLWCUfa8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uVb0hTTsJDIPgxG1NAA92aRk5xy.png",
+    "certificate": "15",
+    "runTimeMinutes": 66,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "236356",
+    "tmdbId": 236356,
+    "imdbId": "tt31510539",
+    "type": "tv",
+    "title": "Family Matters",
+    "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+    "year": "2024",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h5OFsjZCPyoTjLyWarFyPzMrZQp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5kLv2yxi2Zj6ZsHssvCR4GvVKWK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yxYSGwIvkZPGZP7Y8IUlSlNtr6Q.png",
+    "certificate": "19",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "KR"
     ],
@@ -57,6 +78,27 @@
     "runTimeMinutes": 0,
     "primaryGenre": "Mystery",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "320406",
+    "tmdbId": 320406,
+    "imdbId": "tt43619121",
+    "type": "tv",
+    "title": "Family Register",
+    "overview": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+    "year": "2026",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wAqlwWfsYYpAbQtbUNVHmNfiIcv.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Family",
     "originCountries": [
       "KR"
     ],
@@ -97,6 +139,27 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/c2Etry6Sci6Eqzvot53ztQzVPgR.png",
     "certificate": "15",
     "runTimeMinutes": 57,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "310209",
+    "tmdbId": 310209,
+    "imdbId": "tt41743360",
+    "type": "tv",
+    "title": "Nine to Six",
+    "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tigIkwkOyi9LJAYqxjg3DgV2PZT.png",
+    "certificate": "TV-G",
+    "runTimeMinutes": 60,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
     "originCountries": [
@@ -210,6 +273,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "301354",
+    "tmdbId": 301354,
+    "imdbId": "tt42152429",
+    "type": "tv",
+    "title": "Sword & Silence",
+    "overview": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+    "year": "2026",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jlHH1OGMrupWfVSeiGkxPabmSYN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ohxUMg44IaMTtdaSmPn1M1QW3Js.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zVesES4JoBINv8umnEWucabaBno.png",
+    "certificate": "15",
+    "runTimeMinutes": 69,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "302987",
     "tmdbId": 302987,
     "imdbId": "tt47963072",
@@ -246,69 +330,6 @@
     "runTimeMinutes": 65,
     "primaryGenre": "Family",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "301354",
-    "tmdbId": 301354,
-    "imdbId": "tt42152429",
-    "type": "tv",
-    "title": "Sword & Silence",
-    "overview": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
-    "year": "2026",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/jlHH1OGMrupWfVSeiGkxPabmSYN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ohxUMg44IaMTtdaSmPn1M1QW3Js.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zVesES4JoBINv8umnEWucabaBno.png",
-    "certificate": "15",
-    "runTimeMinutes": 69,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "War & Politics",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "243761",
-    "tmdbId": 243761,
-    "imdbId": "tt32840498",
-    "type": "tv",
-    "title": "Good Partner",
-    "overview": "Cha Eun-kyung, a 17-year veteran divorce lawyer, faces a personal crisis when her own marriage is threatened while working alongside rookie lawyer Han Yu-ri, whose differing values lead to tension as they navigate their complex cases at Law Firm Daejung.",
-    "year": "2024",
-    "rating": 7.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/5I9RHQXYhEF0bLP5Waal6iQfnWq.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lmr79Dvaa5efF5rtDqUbLWCUfa8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uVb0hTTsJDIPgxG1NAA92aRk5xy.png",
-    "certificate": "15",
-    "runTimeMinutes": 66,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "256726",
-    "tmdbId": 256726,
-    "imdbId": "tt35685457",
-    "type": "tv",
-    "title": "Tantara",
-    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-    "year": "2026",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 52,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -4763,27 +4784,6 @@
     "runTimeMinutes": 67,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "236356",
-    "tmdbId": 236356,
-    "imdbId": "tt31510539",
-    "type": "tv",
-    "title": "Family Matters",
-    "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
-    "year": "2024",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/h5OFsjZCPyoTjLyWarFyPzMrZQp.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5kLv2yxi2Zj6ZsHssvCR4GvVKWK.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/yxYSGwIvkZPGZP7Y8IUlSlNtr6Q.png",
-    "certificate": "19",
-    "runTimeMinutes": 65,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
     "originCountries": [
       "KR"
     ],

@@ -864,27 +864,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "278274",
-    "tmdbId": 278274,
-    "imdbId": "tt34779099",
-    "type": "tv",
-    "title": "Entrepreneurs",
-    "overview": "Gonzalo, a bar owner's son, keeps failing at nightlife ventures funded by his father. Given one last chance with a new space, he partners with a self-proclaimed guru to open a coworking space, supervised by his sister Julia.",
-    "year": "2025",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dk0cSgzkceAyNKtgfhAbKULlnps.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mkaNtktJwAASDMMhK7Mh22kOAko.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cUQgUP2WPK1hiW2WBu52T8nYBZH.png",
-    "certificate": "M18",
-    "runTimeMinutes": 30,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "ES"
-    ],
-    "originalLanguage": "es"
-  },
-  {
     "id": "281555",
     "tmdbId": 281555,
     "imdbId": "tt23772966",
@@ -4205,6 +4184,27 @@
     "secondaryGenre": "Documentary",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "202162",
+    "tmdbId": 202162,
+    "imdbId": "tt20259432",
+    "type": "tv",
+    "title": "The Clearing",
+    "overview": "When a local girl goes missing, a woman is forced to face the demons from her traumatic childhood.",
+    "year": "2023",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iqJpQPAKZq73wIex5f0bSZkYfoT.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bvqNRMMl1gXYceHhpe5FHqYHr4d.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sXq0XA0hBgd5djLyafnvPzqZn3f.png",
+    "certificate": "15",
+    "runTimeMinutes": 51,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "AU"
     ],
     "originalLanguage": "en"
   }
