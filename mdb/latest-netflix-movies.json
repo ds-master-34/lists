@@ -1,5 +1,47 @@
 [
   {
+    "id": "1559982",
+    "tmdbId": 1559982,
+    "imdbId": "tt38884617",
+    "type": "movie",
+    "title": "Give Me Some Sugah",
+    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+    "year": "2026",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 99,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1620662",
+    "tmdbId": 1620662,
+    "imdbId": "tt39385923",
+    "type": "movie",
+    "title": "The Champs",
+    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aj1zNBceONIa1F2wSRZcbTj4iKe.png",
+    "certificate": "14",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "IT"
+    ],
+    "originalLanguage": "it"
+  },
+  {
     "id": "1623160",
     "tmdbId": 1623160,
     "imdbId": "tt38973703",
@@ -141,6 +183,27 @@
     "runTimeMinutes": 107,
     "primaryGenre": "Romance",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "940009",
+    "tmdbId": 940009,
+    "imdbId": "tt18270542",
+    "type": "movie",
+    "title": "Ray Gunn",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "year": "2026",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+    "certificate": "PG",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Science Fiction",
     "originCountries": [
       "US"
     ],
@@ -4141,69 +4204,6 @@
     "secondaryGenre": "Thriller",
     "originCountries": [
       "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1306368",
-    "tmdbId": 1306368,
-    "imdbId": "tt32642706",
-    "type": "movie",
-    "title": "The Rip",
-    "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
-    "year": "2026",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/bYEgKXNr6TtRK6rPGf5VmEhn2YP.png",
-    "certificate": "A",
-    "runTimeMinutes": 113,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Thriller",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1610413",
-    "tmdbId": 1610413,
-    "imdbId": "tt39307872",
-    "type": "movie",
-    "title": "One Last Adventure: The Making of Stranger Things 5",
-    "overview": "An inside look at the years of effort and craft that went into the final installment of the Duffer Brothers' generation-defining series.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/edGuDPKY6qHBg9hYvmnvLjcFoy4.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1SYLgTq7s1p6wjwDzIj7kMo2UR1.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 123,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1263012",
-    "tmdbId": 1263012,
-    "imdbId": "tt15181326",
-    "type": "movie",
-    "title": "Dead Man's Wire",
-    "overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology.",
-    "year": "2026",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ulw8SrKbDeDrsSVNKPb5211AseI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3MJ24TlK3ctzWa5KpzU80kATNlP.png",
-    "certificate": "R",
-    "runTimeMinutes": 106,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }
