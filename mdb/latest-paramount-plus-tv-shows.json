@@ -70,7 +70,7 @@
     "title": "Among Us",
     "overview": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/xolhstrPkFi6fvHk34YbASuRuaY.png",
@@ -2419,6 +2419,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "64180",
+    "tmdbId": 64180,
+    "imdbId": "tt5103536",
+    "type": "tv",
+    "title": "WITS Academy",
+    "overview": "Now a Guardian in training at WITS Academy, the Magic Realm's most esteemed school for Witches and Wizards in Training, it seems like Andi’s dream has finally come true. But as the best friend and unofficial Guardian to the Chosen One, she’ll have to work hard to prove that she can live up to expectations as the first (and only) human Guardian. Plus, she’s in charge of getting the Magical Realm’s toughest witch and wizard to graduation day, one of which is Jax's little sister Jessie! Along the way she’ll have to decide who is a friend, who is a foe and who may be more…",
+    "year": "2015",
+    "rating": 5.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pKng6ZWCnugUbdOiHD1BCt9CSXS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/whGVMgf5rslhyHi7nWDiKtUqeOa.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uyr9wVPcudrUKAkj9cZv9B6yp0d.png",
+    "certificate": "TV-G",
+    "runTimeMinutes": 22,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "62687",
     "tmdbId": 62687,
     "imdbId": "tt4422836",
@@ -4165,27 +4186,6 @@
     "runTimeMinutes": 12,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2097",
-    "tmdbId": 2097,
-    "imdbId": "tt0318959",
-    "type": "tv",
-    "title": "Crank Yankers",
-    "overview": "Yankerville's puppet citizens -- voiced by celebrities and stand-up comedians -- make real calls to real people, whether they like it or not. They make all the crank phone calls you wish you'd made when you were a kid.",
-    "year": "2002",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tkYBiyme6bbQdx3rGaIhrfOXn8c.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dHYqHLMlP0aT94ypgAKi9rVu1zk.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/v79Mkr0TXoeT15kdjJO42dCnonp.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 21,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],

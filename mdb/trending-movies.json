@@ -7,7 +7,7 @@
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "year": "2026",
-    "rating": 6.9,
+    "rating": 6.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/ggTGX5lMwzoSbm2WmlAFBK0EQdO.png",
@@ -1102,7 +1102,7 @@
     "title": "Victorian Psycho",
     "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
     "year": "2026",
-    "rating": 6.1,
+    "rating": 6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/6tzYYvaSQTdYpJARKff0BrXRXRt.png",
@@ -1522,7 +1522,7 @@
     "title": "The Cat in the Hat",
     "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "year": "2026",
-    "rating": 6.5,
+    "rating": 6.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/f6uRbYmnEl4XGW2P4WGbnQcl6iT.png",
@@ -1964,7 +1964,7 @@
     "title": "LA BOLA NEGRA",
     "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
     "year": "2026",
-    "rating": 8.1,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/6MCU6m6kgtbSoh5UuUD069fRVn4.png",
@@ -2490,7 +2490,7 @@
     "title": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "year": "2026",
-    "rating": 8.3,
+    "rating": 8.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/mqLJOuLekXpQ3AkaA19pPAAwOzj.png",
@@ -2837,6 +2837,27 @@
     "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "787699",
+    "tmdbId": 787699,
+    "imdbId": "tt6166392",
+    "type": "movie",
+    "title": "Wonka",
+    "overview": "Willy Wonka – chock-full of ideas and determined to change the world one delectable bite at a time – is proof that the best things in life begin with a dream, and if you’re lucky enough to meet Willy Wonka, anything is possible.",
+    "year": "2023",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pihHK60EsvDnaFEUbHjhYokOoH4.png",
+    "certificate": "U",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -3683,6 +3704,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "102899",
+    "tmdbId": 102899,
+    "imdbId": "tt0478970",
+    "type": "movie",
+    "title": "Ant-Man",
+    "overview": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
+    "year": "2015",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oUDRlRmP1BkIjKR97UJ7hAP5t2r.png",
+    "certificate": "UA",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1439930",
     "tmdbId": 1439930,
     "imdbId": "tt36042156",
@@ -3738,6 +3780,27 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/d3vdGM4NBUTnzyjWn5h1qfJNczj.png",
     "certificate": "PG-13",
     "runTimeMinutes": 132,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "497698",
+    "tmdbId": 497698,
+    "imdbId": "tt3480822",
+    "type": "movie",
+    "title": "Black Widow",
+    "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+    "year": "2021",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zvA336zpabTaFKfgdQc3rmWx3KD.png",
+    "certificate": "U/A 13+",
+    "runTimeMinutes": 134,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
     "originCountries": [
@@ -3956,6 +4019,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "9969",
+    "tmdbId": 9969,
+    "imdbId": "tt0790604",
+    "type": "movie",
+    "title": "Deck the Halls",
+    "overview": "Determined to unseat Steve Finch's reign as the town's holiday season king, Buddy Hall plasters his house with so many decorative lights that it'll be visible from space! When their wives bond, and their kids follow suit, the two men only escalate their rivalry - and their decorating.",
+    "year": "2006",
+    "rating": 5.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/smJDzhYGhl6j9OrucsB7IkMNy82.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lVSj3d2dvTaK3qO9K2aD1W4L7R0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/iEHbbfafThc858kyJDwCTT7QcyE.png",
+    "certificate": "PG",
+    "runTimeMinutes": 93,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1814154",
+    "tmdbId": 1814154,
+    "imdbId": "tt47597064",
+    "type": "movie",
+    "title": "AEW Worlds End 2026",
+    "overview": "The 2026 Worlds End was a professional wrestling pay-per-view event produced by All Elite Wrestling (AEW) on December 19, 2026, at the Target Center in Minneapolis, Minnesota. The event featured the semifinals and final of the 2026 Continental Classic and a ladder match between MJF and Kyle Fletcher for the vacant AEW World Championship.",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vTNFfU2h6TTxSai1MeRXLZjnyD0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2PrsBd4PncqJ4Ec4Sr2izkUr77c.jpg",
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 271,
+    "primaryGenre": "Action",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "57158",
     "tmdbId": 57158,
     "imdbId": "tt1170358",
@@ -3971,6 +4076,27 @@
     "runTimeMinutes": 161,
     "primaryGenre": "Fantasy",
     "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1213643",
+    "tmdbId": 1213643,
+    "imdbId": "tt30057115",
+    "type": "movie",
+    "title": "Killing Castro",
+    "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+    "year": "2026",
+    "rating": 5.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1dN9pANrq4w6cGh8dUV03DiC1TN.png",
+    "certificate": "R",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "History",
     "originCountries": [
       "US"
     ],
@@ -4026,7 +4152,7 @@
     "title": "Chor Nikal Ke Bhaga 2",
     "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
     "year": "2026",
-    "rating": 6,
+    "rating": 5.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
     "logoUrl": null,
@@ -4097,6 +4223,27 @@
     "runTimeMinutes": 119,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "296100",
+    "tmdbId": 296100,
+    "imdbId": "tt3530002",
+    "type": "movie",
+    "title": "The Night Before",
+    "overview": "In New York City for their annual tradition of Christmas Eve debauchery, three lifelong best friends set out to find the Holy Grail of Christmas parties since their yearly reunion might be coming to an end.",
+    "year": "2015",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rfeNBaiMBg0UQsBQFv1qsjTjZWn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eSZSS4TJ5W67OQp77AEx3T00DYn.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fHGmWlR5rCFeelXoTG1I6un0urI.png",
+    "certificate": "R",
+    "runTimeMinutes": 101,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -4272,6 +4419,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1619544",
+    "tmdbId": 1619544,
+    "imdbId": "tt39379537",
+    "type": "movie",
+    "title": "Crappy Birthday to You",
+    "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+    "year": "2026",
+    "rating": 3.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+    "logoUrl": null,
+    "certificate": "R",
+    "runTimeMinutes": 86,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "AR"
+    ],
+    "originalLanguage": "es"
+  },
+  {
+    "id": "299537",
+    "tmdbId": 299537,
+    "imdbId": "tt4154664",
+    "type": "movie",
+    "title": "Captain Marvel",
+    "overview": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
+    "year": "2019",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/93xWYZfgqcFE1svEgSlBBXS5Zlm.png",
+    "certificate": "UA",
+    "runTimeMinutes": 124,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "654028",
     "tmdbId": 654028,
     "imdbId": "tt11057644",
@@ -4335,6 +4524,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "37165",
+    "tmdbId": 37165,
+    "imdbId": "tt0120382",
+    "type": "movie",
+    "title": "The Truman Show",
+    "overview": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+    "year": "1998",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dD0oQGYGTm4oJqte5eCuRtjQtV7.png",
+    "certificate": "PG",
+    "runTimeMinutes": 103,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "19995",
+    "tmdbId": 19995,
+    "imdbId": "tt0499549",
+    "type": "movie",
+    "title": "Avatar",
+    "overview": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
+    "year": "2009",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eYBa9fpSvZEYOl88ulP5fnRoCIi.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 162,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "557",
     "tmdbId": 557,
     "imdbId": "tt0145487",
@@ -4373,6 +4604,27 @@
     "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "122917",
+    "tmdbId": 122917,
+    "imdbId": "tt2310332",
+    "type": "movie",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "overview": "Following Smaug's attack on Laketown, Bilbo and the dwarves try to defend Erebor's mountain of treasure from others who claim it: the men of the ruined Laketown and the elves of Mirkwood. Meanwhile an army of Orcs led by Azog the Defiler is marching on Erebor, fueled by the rise of the dark lord Sauron. Dwarves, elves and men must unite, and the hope for Middle-Earth falls into Bilbo's hands.",
+    "year": "2014",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/g0qdP2Sy1OodciNtrhcPECwR5DC.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 144,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "NZ"
     ],
     "originalLanguage": "en"
   },
@@ -4421,6 +4673,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "246655",
+    "tmdbId": 246655,
+    "imdbId": "tt3385516",
+    "type": "movie",
+    "title": "X-Men: Apocalypse",
+    "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
+    "year": "2016",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rvVpfnBzNUL3xiFQxyndjDXPJsO.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 144,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1078446",
     "tmdbId": 1078446,
     "imdbId": "tt32432428",
@@ -4434,6 +4707,48 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/pSgertcFBwVeF9ihdfhdbHueekz.png",
     "certificate": "R",
     "runTimeMinutes": 110,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "36668",
+    "tmdbId": 36668,
+    "imdbId": "tt0376994",
+    "type": "movie",
+    "title": "X-Men: The Last Stand",
+    "overview": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants.",
+    "year": "2006",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1FcmNONT3OOKJandZ8bePwfmefv.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 104,
+    "primaryGenre": "Adventure",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1148365",
+    "tmdbId": 1148365,
+    "imdbId": "tt28498219",
+    "type": "movie",
+    "title": "Matchbox the Movie",
+    "overview": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world.",
+    "year": "2026",
+    "rating": 5.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/m68Dkn7fNnhgsvV9VhzxfLFbQMe.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 127,
     "primaryGenre": "Action",
     "secondaryGenre": "Comedy",
     "originCountries": [
@@ -4526,6 +4841,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "454639",
+    "tmdbId": 454639,
+    "imdbId": "tt0427340",
+    "type": "movie",
+    "title": "Masters of the Universe",
+    "overview": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe.",
+    "year": "2026",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aBS0RzFsuKbg7npGADgFEl8bKt2.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 141,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "14813",
     "tmdbId": 14813,
     "imdbId": "tt0085936",
@@ -4547,6 +4883,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "920",
+    "tmdbId": 920,
+    "imdbId": "tt0317219",
+    "type": "movie",
+    "title": "Cars",
+    "overview": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs. On route across the country to the big Piston Cup Championship in California to compete against two seasoned pros, McQueen gets to know the town's offbeat characters.",
+    "year": "2006",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/42wamhnoKqfLBpaXm5gNthHuOLm.png",
+    "certificate": "G",
+    "runTimeMinutes": 117,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1054867",
+    "tmdbId": 1054867,
+    "imdbId": "tt30144839",
+    "type": "movie",
+    "title": "One Battle After Another",
+    "overview": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
+    "year": "2025",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nuAwSIpWScRvVGBBSqXKsYEUdtp.png",
+    "certificate": "A",
+    "runTimeMinutes": 162,
+    "primaryGenre": "Thriller",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "9714",
     "tmdbId": 9714,
     "imdbId": "tt0119303",
@@ -4562,6 +4940,111 @@
     "runTimeMinutes": 102,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1433583",
+    "tmdbId": 1433583,
+    "imdbId": "tt10794054",
+    "type": "movie",
+    "title": "The Weight",
+    "overview": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+    "year": "2026",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eQSz2dWxH8WtqOZ28BGjV6egONp.png",
+    "certificate": "R",
+    "runTimeMinutes": 114,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Thriller",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1724",
+    "tmdbId": 1724,
+    "imdbId": "tt0800080",
+    "type": "movie",
+    "title": "The Incredible Hulk",
+    "overview": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
+    "year": "2008",
+    "rating": 6.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/l0UawWPTpB6uFolo7xqhQdloo8H.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 114,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1773266",
+    "tmdbId": 1773266,
+    "imdbId": "tt46076921",
+    "type": "movie",
+    "title": "Barking All the Way",
+    "overview": "Billie is a workaholic realtor who heads home for Christmas but her journey is derailed after a loveable but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious yet oddly familiar Mrs. C, Billie agrees to watch Yappy while she visits her grandchildren for the holidays. Yappy ends up playing the role of matchmaker and new best friend, pulling Billie towards her traveling contractor ex-boyfriend from high school, Hutch. Eager to move on, she's determined to leave Hutch in the past, but when her mother hires him to work on their shed, she finds herself spending more time with him than she ever expected. As the holidays draw closer, Billie begins to question whether chasing her dream of becoming her firm's number one seller is truly what she wants. When the mysterious Mrs. C leaves her cabin for Billie and Hutch to breathe new life into, her answer may come sooner than expected.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w6RO821LwBp8VNlulTqu2F0mJZq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/eMe4qgt01rU4P1iFxg1Nf2s71CT.png",
+    "certificate": "",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "TV Movie",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "13368",
+    "tmdbId": 13368,
+    "imdbId": "tt0047673",
+    "type": "movie",
+    "title": "White Christmas",
+    "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
+    "year": "1954",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6QkXzdRqZhFUIGWUo7sa0shjKyQ.png",
+    "certificate": "NR",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Music",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "363088",
+    "tmdbId": 363088,
+    "imdbId": "tt5095030",
+    "type": "movie",
+    "title": "Ant-Man and the Wasp",
+    "overview": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
+    "year": "2018",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uHaVcGYwgchi4sYIADiGyEMtVH0.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 119,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
     ],
@@ -4652,6 +5135,69 @@
     "originalLanguage": "en"
   },
   {
+    "id": "49538",
+    "tmdbId": 49538,
+    "imdbId": "tt1270798",
+    "type": "movie",
+    "title": "X-Men: First Class",
+    "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+    "year": "2011",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/AbyvHmfBLOWjA0vL29hK83KnLFc.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 132,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Science Fiction",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "330457",
+    "tmdbId": 330457,
+    "imdbId": "tt4520988",
+    "type": "movie",
+    "title": "Frozen II",
+    "overview": "Elsa, Anna, Kristoff and Olaf head far into the forest to learn the truth about an ancient mystery of their kingdom.",
+    "year": "2019",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/AoSZyb37ljMAxw0RdeQEBHKtgcc.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uVLjCFRS4cv1mFijWkzeKeI16DL.png",
+    "certificate": "PG",
+    "runTimeMinutes": 103,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "931285",
+    "tmdbId": 931285,
+    "imdbId": "tt17490712",
+    "type": "movie",
+    "title": "Mortal Kombat II",
+    "overview": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+    "year": "2026",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vXnxYz3yP9GOV9L9tblSeUAVLKD.png",
+    "certificate": "A",
+    "runTimeMinutes": 116,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1625106",
     "tmdbId": 1625106,
     "imdbId": "tt39396318",
@@ -4687,6 +5233,27 @@
     "certificate": "U/A 7+",
     "runTimeMinutes": 104,
     "primaryGenre": "Animation",
+    "secondaryGenre": "Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "550988",
+    "tmdbId": 550988,
+    "imdbId": "tt6264654",
+    "type": "movie",
+    "title": "Free Guy",
+    "overview": "A bank teller discovers he is actually a background player in an open-world video game, and decides to become the hero of his own story. Now, in a world where there are no limits, he is determined to be the guy who saves his world his way before it's too late.",
+    "year": "2021",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wwkf4lnh67kyFW0wpsfErOxNV1D.png",
+    "certificate": "UA",
+    "runTimeMinutes": 115,
+    "primaryGenre": "Comedy",
     "secondaryGenre": "Adventure",
     "originCountries": [
       "US"
