@@ -2925,27 +2925,6 @@
     "originalLanguage": "de"
   },
   {
-    "id": "254586",
-    "tmdbId": 254586,
-    "imdbId": "tt32381491",
-    "type": "tv",
-    "title": "The Beauty Queen Killer: 9 Days of Terror",
-    "overview": "In 1984, 16-year-old Tina Risico is kidnapped by a killer who takes her on a hellish road trip – and forces her to participate in a brutal crime.",
-    "year": "2024",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yhNy1GMLvZrd7Ozc7LGJJ4yqyRl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/673N8Nu1sxD8rmrrz0NvOlvcPVX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zMg7YW9xCnL5R4pXvUSSllKXJNL.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 45,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "209173",
     "tmdbId": 209173,
     "imdbId": "tt21936640",
@@ -4205,6 +4184,27 @@
     "secondaryGenre": "",
     "originCountries": [
       "AU"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "135615",
+    "tmdbId": 135615,
+    "imdbId": "tt15552018",
+    "type": "tv",
+    "title": "American Born Chinese",
+    "overview": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
+    "year": "2023",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cwTYt6DKuMY6RSmQ269fpYH9ELN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n5StTpznGP2zuagcZlQ3qUWZsrX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/d8J0ASaxu2kpqrofDHdp5PMFarv.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 36,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   }
