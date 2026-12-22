@@ -1,5 +1,26 @@
 [
   {
+    "id": "296244",
+    "tmdbId": 296244,
+    "imdbId": "tt37196475",
+    "type": "tv",
+    "title": "Frisco King",
+    "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+    "year": "2026",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 38,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "284833",
     "tmdbId": 284833,
     "imdbId": "tt35854736",
@@ -4166,27 +4187,6 @@
     "secondaryGenre": "Animation",
     "originCountries": [
       "CA",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2129",
-    "tmdbId": 2129,
-    "imdbId": "tt0320808",
-    "type": "tv",
-    "title": "The Adventures of Jimmy Neutron: Boy Genius",
-    "overview": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures.",
-    "year": "2002",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/mBg482Hvmej3LCyEpG26B1RjiyH.png",
-    "certificate": "TV-Y7",
-    "runTimeMinutes": 12,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"
