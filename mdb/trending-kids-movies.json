@@ -2777,6 +2777,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1770388",
+    "tmdbId": 1770388,
+    "imdbId": "tt40646612",
+    "type": "movie",
+    "title": "Love on the Christmas List",
+    "overview": "When ambitious assistant Lindsay must track down the season’s most sought-after toy to land a long-awaited promotion, she teams up with handsome widowed dad Erik on the same quest for his daughter. But as their practical mission turns into a heartwarming holiday journey, she’s forced to choose between the career she’s always chased and the unexpected joy of love, family, and Christmas magic!",
+    "year": "2026",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4qHHkaiKVF3gscQV3r2G3Mz3UGH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qWnqbnKEyPLACWEZhnJe64yUuKY.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nKEfMg34F9DIFrc5WpQRHOYJ2RQ.png",
+    "certificate": "PG",
+    "runTimeMinutes": 90,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "9637",
     "tmdbId": 9637,
     "imdbId": "tt0267913",
@@ -3088,6 +3109,28 @@
     "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "250535",
+    "tmdbId": 250535,
+    "imdbId": "tt1935940",
+    "type": "movie",
+    "title": "Get Santa",
+    "overview": "A father and son must team up to save Christmas when they discover Santa Claus sleeping in their garage, having crashed his sleigh and found himself on the run from the police.",
+    "year": "2014",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gW4FX4DFRnKlGINzB4UdZJnSdgE.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/51Rslb4Lg3Y3NjDUEoqWfwHljUY.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7Zgcg0KE7bguimbBuJwcBthOog1.png",
+    "certificate": "PG",
+    "runTimeMinutes": 102,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "US",
+      "GB"
     ],
     "originalLanguage": "en"
   },
