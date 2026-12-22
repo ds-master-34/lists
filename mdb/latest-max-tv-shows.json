@@ -63,6 +63,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "303630",
+    "tmdbId": 303630,
+    "imdbId": "tt33270224",
+    "type": "tv",
+    "title": "Cupertino",
+    "overview": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+    "year": "2026",
+    "rating": 5.767,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rWpDBJIePBvmMD2GQk0BHRw8xgr.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "231801",
     "tmdbId": 231801,
     "imdbId": "tt33406999",
@@ -4185,26 +4206,5 @@
       "RU"
     ],
     "originalLanguage": "ru"
-  },
-  {
-    "id": "106308",
-    "tmdbId": 106308,
-    "imdbId": "tt12759100",
-    "type": "tv",
-    "title": "Somebody Somewhere",
-    "overview": "Sam is a true Kansan on the surface but beneath it all struggles to fit the hometown mold. As she grapples with loss and acceptance, singing is Sam’s saving grace and leads her on a journey to discover herself and a community of outsiders that don’t fit in but don’t give up, showing that finding your people, and finding your voice, is possible. Anywhere. Somewhere.",
-    "year": "2022",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1GkoExnlnyTcyGWIoHA4YG8mysc.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/thu4Jh90HdLmI0QXrGlMwyC3bUP.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jO3SC8MvqBqPAqAcbyCT9rEXHMw.png",
-    "certificate": "NR",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
