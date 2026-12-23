@@ -1,5 +1,26 @@
 [
   {
+    "id": "1457866",
+    "tmdbId": 1457866,
+    "imdbId": "tt36408401",
+    "type": "movie",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png",
+    "certificate": "R",
+    "runTimeMinutes": 141,
+    "primaryGenre": "Thriller",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1585239",
     "tmdbId": 1585239,
     "imdbId": "tt38058097",
@@ -15,6 +36,27 @@
     "runTimeMinutes": 122,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1241478",
+    "tmdbId": 1241478,
+    "imdbId": "tt31179962",
+    "type": "movie",
+    "title": "Jimmy",
+    "overview": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7QHI8syadhKob0MxdS7bR9owfDb.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 120,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "History",
     "originCountries": [
       "US"
     ],
@@ -2863,48 +2905,6 @@
     "runTimeMinutes": 27,
     "primaryGenre": "Animation",
     "secondaryGenre": "Action",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "860508",
-    "tmdbId": 860508,
-    "imdbId": "tt11561116",
-    "type": "movie",
-    "title": "The Whisper Man",
-    "overview": "When his young son vanishes, a widower enlists help from his estranged father, a retired detective who put away the serial killer now linked to the case.",
-    "year": "2026",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/j8Wy7e1yuJfTsC3LU0nAQKV44RJ.png",
-    "certificate": "A",
-    "runTimeMinutes": 111,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1729723",
-    "tmdbId": 1729723,
-    "imdbId": "tt43141030",
-    "type": "movie",
-    "title": "Yellow Mirror",
-    "overview": "A defective lamp reveals a heartbreaking truth about what Homer believes is reality, and an AI-powered tablet befriends and controls Maggie. The Simpsons struggle to find the light through two dark tales of the curious and bizarre.",
-    "year": "2026",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/v3tBPXzkDSxcQO7RWh7q6dbrPb3.png",
-    "certificate": "PG",
-    "runTimeMinutes": 27,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
     "originCountries": [
       "US"
     ],
