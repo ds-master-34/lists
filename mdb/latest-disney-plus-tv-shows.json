@@ -168,6 +168,28 @@
     "originalLanguage": "nl"
   },
   {
+    "id": "333058",
+    "tmdbId": 333058,
+    "imdbId": "tt44842745",
+    "type": "tv",
+    "title": "Welcome to the Family: The Murder of Dan Markel",
+    "overview": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers – and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oLsJziZaI6gCUhAJOfGdDmlZM3U.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/njX7yYtzO6fS1LvBBPJivZz2ov1.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Documentary",
+    "originCountries": [
+      "GB",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "275224",
     "tmdbId": 275224,
     "imdbId": "tt39278978",
@@ -2154,7 +2176,7 @@
     "title": "Benefits with Friends",
     "overview": "In a life full of surprises, Bia and Victor's friendship is a safe place.",
     "year": "2024",
-    "rating": 7,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/nZcIT8YCPoXOIGHPgCx6TxDuPpJ.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/to8X0d7p3PfOmajWx55p9OyHWrb.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/kRnJsuV3BLqP2zVUOE9DCak1QGc.png",
@@ -2322,7 +2344,7 @@
     "title": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
     "year": "2024",
-    "rating": 7.9,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/92IrjFSaKfd6N7IEwxCrn69uaDE.png",
@@ -4184,27 +4206,6 @@
     "secondaryGenre": "",
     "originCountries": [
       "AU"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "135615",
-    "tmdbId": 135615,
-    "imdbId": "tt15552018",
-    "type": "tv",
-    "title": "American Born Chinese",
-    "overview": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
-    "year": "2023",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cwTYt6DKuMY6RSmQ269fpYH9ELN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n5StTpznGP2zuagcZlQ3qUWZsrX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/d8J0ASaxu2kpqrofDHdp5PMFarv.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 36,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }

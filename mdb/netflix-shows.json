@@ -1251,7 +1251,7 @@
     "title": "Viral Hit",
     "overview": "A bullied high schooler becomes an overnight sensation after a viral video. But when his newfound fame turns sour, he must learn to fight for himself.",
     "year": "2026",
-    "rating": 6.8,
+    "rating": 6.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/kllmJ1DdzuRszNNwFFu0M7V55Fg.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/cUNHl2RBFO7qNoAhmRyML0BdWsY.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/8wzqXKlgCl8v9x2oV1c7scvuYPi.png",
@@ -1629,7 +1629,7 @@
     "title": "Must Date the Playboy!",
     "overview": "A fake relationship. A hidden agenda. A shy girl and a notorious playboy enter a dangerous game of love — where the biggest mistake they can make… is falling for each other.",
     "year": "2026",
-    "rating": 8.2,
+    "rating": 8.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/mxF3z6KmdDGf2jpHR2x0iqhkZyE.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/63smAq7lAw1HcKqNoCAs55pHpDz.jpg",
     "logoUrl": null,
@@ -3626,6 +3626,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "279322",
+    "tmdbId": 279322,
+    "imdbId": "tt34607637",
+    "type": "tv",
+    "title": "Mobius",
+    "overview": "In Hua'ao City, a brilliant detective with a flawless track record faces his toughest case yet when a string of seemingly perfect murders shakes the city. With no evidence, no witnesses, and a killer who vanishes without a trace, he must race against time to uncover the truth. As hidden dangers lurk in every corner, the line between hunter and hunted begins to blur.",
+    "year": "2025",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4ebIeyHZ9Er3qKqzrLPxrLP4ERZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sTtZV6qfAmrTRNnR3crivqIeAJt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/9Hur8anTATUot93yblQabuqPyHM.png",
+    "certificate": "NC16",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "CN"
+    ],
+    "originalLanguage": "zh"
+  },
+  {
     "id": "224414",
     "tmdbId": 224414,
     "imdbId": "tt31014107",
@@ -4910,27 +4931,6 @@
       "BR"
     ],
     "originalLanguage": "pt"
-  },
-  {
-    "id": "280885",
-    "tmdbId": 280885,
-    "imdbId": "tt31724374",
-    "type": "tv",
-    "title": "Carlos Alcaraz: My Way",
-    "overview": "This documentary series follows Carlos Alcaraz as he balances the pressures of a phenomenal tennis career with a 20-year-old's desire to let loose.",
-    "year": "2025",
-    "rating": 7.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/c2o2TdSz9Y8mOtg1l1E24Iimbmy.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yGrheURbBu5MevRBZ8GrK1L7WqG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/efRDxAwQSkmGtUffOvRkyq6mUyv.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 33,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "ES"
-    ],
-    "originalLanguage": "es"
   },
   {
     "id": "254389",

@@ -1,26 +1,5 @@
 [
   {
-    "id": "345848",
-    "tmdbId": 345848,
-    "imdbId": "tt98377480",
-    "type": "tv",
-    "title": "Our Little Secret",
-    "overview": "At work, Do Yun is Jun Seo’s boss. When they’re alone, they’re a couple. How long can they keep their office romance a secret?",
-    "year": "2026",
-    "rating": 0,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/55NTUOypEAitfloIrVUI1viBFAQ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/reH4RRD37plvStjkzRmI4iFyrsM.jpg",
-    "logoUrl": null,
-    "certificate": "",
-    "runTimeMinutes": 6,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "320406",
     "tmdbId": 320406,
     "imdbId": "tt43619121",
@@ -84,6 +63,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "345848",
+    "tmdbId": 345848,
+    "imdbId": "tt98377480",
+    "type": "tv",
+    "title": "Our Little Secret",
+    "overview": "At work, Do Yun is Jun Seo’s boss. When they’re alone, they’re a couple. How long can they keep their office romance a secret?",
+    "year": "2026",
+    "rating": 0,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/55NTUOypEAitfloIrVUI1viBFAQ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/reH4RRD37plvStjkzRmI4iFyrsM.jpg",
+    "logoUrl": null,
+    "certificate": "",
+    "runTimeMinutes": 6,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "303552",
     "tmdbId": 303552,
     "imdbId": "tt50164002",
@@ -91,7 +91,7 @@
     "title": "The Substitute",
     "overview": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
     "year": "2026",
-    "rating": 8.2,
+    "rating": 8.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/31kyh4GXFgv0T7I2y9pwT5LFbUC.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/kO9scAdCAMYXJKQaP4RwIfNp7iQ.png",
@@ -4755,7 +4755,7 @@
     "title": "The Queen Who Crowns: Before Sunrise",
     "overview": "Depicts the beautiful love and dreams of Won Kyung and Lee Bang Won who recognized each other at first sight. It is a fateful romance of the first meeting between them, who shared the same dream before embracing the world. Won Kyung and Bang Won in the late Goryeo Dynasty were lovers who freely shared their love, free from the rules and gaze of the palace before the conflict between the two took hold, the time they shared was filled with love.",
     "year": "2025",
-    "rating": 7.9,
+    "rating": 7.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/cqr9t0dJfkpbYRMh96vaBw82mWx.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/brYg7PyaH7lctxFjNS3PyrJr2IA.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/l9gPR4XXQbsFMatMfy4wN5XqNrD.png",
@@ -6842,27 +6842,6 @@
     "runTimeMinutes": 68,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "245192",
-    "tmdbId": 245192,
-    "imdbId": "tt33383462",
-    "type": "tv",
-    "title": "Cats Dream",
-    "overview": "",
-    "year": "2024",
-    "rating": 3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/8wMxu1CbreAY7ofRiOkq6clSmsh.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vJkr4j50tAh1yHTBZsVGzjHTBRS.jpg",
-    "logoUrl": null,
-    "certificate": "12",
-    "runTimeMinutes": 15,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
