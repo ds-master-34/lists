@@ -357,6 +357,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1457866",
+    "tmdbId": 1457866,
+    "imdbId": "tt36408401",
+    "type": "movie",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png",
+    "certificate": "R",
+    "runTimeMinutes": 141,
+    "primaryGenre": "Thriller",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1829270",
     "tmdbId": 1829270,
     "imdbId": "tt51547822",
@@ -4181,27 +4202,6 @@
     "runTimeMinutes": 108,
     "primaryGenre": "Documentary",
     "secondaryGenre": "History",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1596291",
-    "tmdbId": 1596291,
-    "imdbId": "tt39162904",
-    "type": "movie",
-    "title": "Queen of Chess",
-    "overview": "A Hungarian girl dreams of conquering international men’s chess. After a 15-year battle against world champion Garry Kasparov and her domineering father, Judit Polgár revolutionizes the sport’s patriarchal culture to become one of the greatest chess prodigies in history and the greatest woman chess player of all time.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ag5TZNcK3vHdCCpZIY8syjwzgfr.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/y5haKgSz1hCDatwIOMuqZ1CFKPW.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/eY8W0r1BZ4C9x64cgX3ErzM4yES.png",
-    "certificate": "PG",
-    "runTimeMinutes": 93,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
