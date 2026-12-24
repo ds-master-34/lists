@@ -1896,27 +1896,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "283085",
-    "tmdbId": 283085,
-    "imdbId": "tt35661732",
-    "type": "tv",
-    "title": "Between Walls",
-    "overview": "Marga and Martín meet and feel attracted to each other, not realizing they'll be neighbors.",
-    "year": "2025",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tK0hOBpoUgxmzSbiF67drVJ18JF.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vGroI1ex27huPBxX4MOqH8zTrRi.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/eUo8zlzF0kwmVkWTuL1fGLiD7QI.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 30,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "MX"
-    ],
-    "originalLanguage": "es"
-  },
-  {
     "id": "258927",
     "tmdbId": 258927,
     "imdbId": "tt33022767",
@@ -2323,7 +2302,7 @@
     "title": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
     "year": "2024",
-    "rating": 8,
+    "rating": 7.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/92IrjFSaKfd6N7IEwxCrn69uaDE.png",
@@ -2924,6 +2903,27 @@
       "DE"
     ],
     "originalLanguage": "de"
+  },
+  {
+    "id": "254586",
+    "tmdbId": 254586,
+    "imdbId": "tt32381491",
+    "type": "tv",
+    "title": "The Beauty Queen Killer: 9 Days of Terror",
+    "overview": "In 1984, 16-year-old Tina Risico is kidnapped by a killer who takes her on a hellish road trip – and forces her to participate in a brutal crime.",
+    "year": "2024",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yhNy1GMLvZrd7Ozc7LGJJ4yqyRl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/673N8Nu1sxD8rmrrz0NvOlvcPVX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zMg7YW9xCnL5R4pXvUSSllKXJNL.png",
+    "certificate": "NC16",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   },
   {
     "id": "209173",

@@ -49,7 +49,7 @@
     "title": "The Champs",
     "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
     "year": "2026",
-    "rating": 5.9,
+    "rating": 6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/aj1zNBceONIa1F2wSRZcbTj4iKe.png",
@@ -727,6 +727,27 @@
     "logoUrl": null,
     "certificate": "R",
     "runTimeMinutes": 88,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1811741",
+    "tmdbId": 1811741,
+    "imdbId": "tt50245863",
+    "type": "movie",
+    "title": "Instadocs: Jane Doe v. Cornell",
+    "overview": "Instadocs goes inside the rape investigation and Jane Doe lawsuit at Cornell University, with the student journalists at the forefront of the story.",
+    "year": "2026",
+    "rating": 4.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7lSCZqdOhjsCI1BqZMUr8eNOOl5.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rBH93hvwLZHKjbu2ajNEEET7sz9.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bJT34xUUrgCYZDTWYytERF7m7WO.png",
+    "certificate": "R",
+    "runTimeMinutes": 36,
     "primaryGenre": "Documentary",
     "secondaryGenre": "",
     "originCountries": [
@@ -2173,7 +2194,7 @@
     "title": "Stop! That! Train!",
     "overview": "Best friends and train stewardesses Tess and DeeDee trade their dreary shifts on the Stank Rail for the glitzy Glamazonian Express. However, when a catastrophic Stormaganza threatens to crash the high-speed train into Celebration, Florida, the duo in coach must join forces with the snobby first-class attendants, a hot but dimwitted co-conductor, and fabulous US President Judy Gagwell to save the day.",
     "year": "2026",
-    "rating": 5.8,
+    "rating": 5.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/w90dGS6D2lVO4aO5rdQ8QECrUGY.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/erNAhcSYrDMXQqAU1TVthYyFA71.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/cmPXVV3xC178EHol8F1Kv5M7Siz.png",
@@ -4179,27 +4200,6 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/eY8W0r1BZ4C9x64cgX3ErzM4yES.png",
     "certificate": "PG",
     "runTimeMinutes": 93,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1596294",
-    "tmdbId": 1596294,
-    "imdbId": "tt39162810",
-    "type": "movie",
-    "title": "Paralyzed by Hope: The Maria Bamford Story",
-    "overview": "Blurring the line between performance and personal crisis, comedian Maria Bamford turns her mental health journey into material that’s riotously funny and ultimately inspiring. What emerges is a portrait of an artist transforming vulnerability into creative strength through honesty.",
-    "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/waH2eiMaEW987JUTWyrj4x4d63k.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/toPLP3b8LfH7ix8w7dcrJ9mn5da.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/8mAEphDrPRr4kdcVAC86M2UX2qg.png",
-    "certificate": "R",
-    "runTimeMinutes": 116,
     "primaryGenre": "Documentary",
     "secondaryGenre": "",
     "originCountries": [

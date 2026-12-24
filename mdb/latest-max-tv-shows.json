@@ -28,7 +28,7 @@
     "title": "Melania Rea",
     "overview": "The tragic story of Melania Rea, whose case reveals a toxic marriage marked by lies and manipulation.",
     "year": "2026",
-    "rating": 5.8,
+    "rating": 5.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/6hNf9che0KvninHhKDuniNa2OWQ.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/lHv6PT6hY0G5GbfXxBtZY49O02V.png",
@@ -1641,6 +1641,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "271336",
+    "tmdbId": 271336,
+    "imdbId": "tt33710504",
+    "type": "tv",
+    "title": "Light of My Lion",
+    "overview": "The appearance of a mysterious little boy interrupts the quiet, predictable life shared by an artist with autism and his caring older brother.",
+    "year": "2024",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hyB8p0kImkNhszQo4r4pS7Qrg6w.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/A6k0tlv6rdavSOpvrjtQxZCYZMb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sODeAwUVWVFEqAbZGxk3CgiMDJ1.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Family",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "224011",
@@ -4185,26 +4206,5 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "156014",
-    "tmdbId": 156014,
-    "imdbId": "tt17489430",
-    "type": "tv",
-    "title": "The Gang Restaurant",
-    "overview": "A story about four criminals: an experienced thief, a sneaky gigolo, A troublemaker and naïve stupid pets kidnapper. They all met in prison and now are planning their last big affair before resigning from criminal life. Ex-prisoners rent a restaurant next to a bank planning to secretly dig their way to the safe. Unexpectedly, though, their place with its prison cuisine and no BS attitude becomes a great hit. Now the guys have to decide whether to stay with the romance of the criminal life and go to the end with their plan or to choose a new life with a new business.",
-    "year": "2022",
-    "rating": 6.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/fevqAalcrbFnbsET6rOMvStLn1h.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vMPIloZK1AJ5TxMfsnrwIlsPwfa.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sQ1xI4ldrHCHH4Vytsrg5Oey6Wd.png",
-    "certificate": "18+",
-    "runTimeMinutes": 27,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "RU"
-    ],
-    "originalLanguage": "ru"
   }
 ]
