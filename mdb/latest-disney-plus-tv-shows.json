@@ -1287,27 +1287,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "232869",
-    "tmdbId": 232869,
-    "imdbId": "tt28689687",
-    "type": "tv",
-    "title": "Mickey Mouse Clubhouse+",
-    "overview": "Mickey and pals welcome everyone back to the clubhouse for all-new adventures filled with songs, laughs, handy helping, and fun new surprises.",
-    "year": "2025",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/w4vgYff7qKO8jBQgVIt7F2Buobf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ahedBn0bqv3XZdMufCF9zmOcP9j.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tqUIAZu5scvrqmO159Vi2ONCguw.png",
-    "certificate": "TV-Y",
-    "runTimeMinutes": 24,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Kids",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "211224",
     "tmdbId": 211224,
     "imdbId": "tt37439947",
@@ -4206,6 +4185,27 @@
     "secondaryGenre": "",
     "originCountries": [
       "AU"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "135615",
+    "tmdbId": 135615,
+    "imdbId": "tt15552018",
+    "type": "tv",
+    "title": "American Born Chinese",
+    "overview": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
+    "year": "2023",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cwTYt6DKuMY6RSmQ269fpYH9ELN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n5StTpznGP2zuagcZlQ3qUWZsrX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/d8J0ASaxu2kpqrofDHdp5PMFarv.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 36,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   }

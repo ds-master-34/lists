@@ -252,48 +252,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "99966",
-    "tmdbId": 99966,
-    "imdbId": "tt14169960",
-    "type": "tv",
-    "title": "All of Us Are Dead",
-    "overview": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out — or turn into one of the rabid infected.",
-    "year": "2022",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pTEFqAjLd5YTsMD6NSUxV6Dq7A6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8hp2CuGnw1iP5dLBVMAPUv23swx.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/i3NbH6xn7Y76LV2QmPnG3t6w1Su.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 53,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "303745",
-    "tmdbId": 303745,
-    "imdbId": "tt45246384",
-    "type": "tv",
-    "title": "Love in Disguise",
-    "overview": "Taekang Group's successor, Yoon Yi-jun, is the prime suspect of a shocking murder. To uncover the truth, Kang Jae-hee goes undercover as a male secretary to keep an eye on Yi-jun. The closer they get to what really happened, the closer Yi-jun and Jae-hee become. Will Jae-hee, who is hiding her identity, and Yi-jun, who is hiding a secret, be able to let their true feelings be known to one another?",
-    "year": "2026",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kSAXIAovLC4z7Wp2Hy8oqLmpkox.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/32g5MD6eHPAZ5NAgkNAURb4eupm.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/e4PFz0r4GlFX4WOhFm0RpI9CgdM.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 64,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "117378",
     "tmdbId": 117378,
     "imdbId": "tt13634792",
@@ -309,27 +267,6 @@
     "runTimeMinutes": 100,
     "primaryGenre": "Crime",
     "secondaryGenre": "Mystery",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "293610",
-    "tmdbId": 293610,
-    "imdbId": "tt39328047",
-    "type": "tv",
-    "title": "Doctor X: Mafia in White",
-    "overview": "In a hospital dominated by ego and corruption, an enigmatic but brilliant surgeon arrives — taking on seemingly impossible cases amid fierce opposition.",
-    "year": "2026",
-    "rating": 7.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sU3HlqW8J1rtLigitz2rBiTLTUC.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 64,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -456,6 +393,27 @@
     "runTimeMinutes": 48,
     "primaryGenre": "Crime",
     "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "303745",
+    "tmdbId": 303745,
+    "imdbId": "tt45246384",
+    "type": "tv",
+    "title": "Love in Disguise",
+    "overview": "Taekang Group's successor, Yoon Yi-jun, is the prime suspect of a shocking murder. To uncover the truth, Kang Jae-hee goes undercover as a male secretary to keep an eye on Yi-jun. The closer they get to what really happened, the closer Yi-jun and Jae-hee become. Will Jae-hee, who is hiding her identity, and Yi-jun, who is hiding a secret, be able to let their true feelings be known to one another?",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kSAXIAovLC4z7Wp2Hy8oqLmpkox.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/32g5MD6eHPAZ5NAgkNAURb4eupm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/e4PFz0r4GlFX4WOhFm0RpI9CgdM.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 64,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -1554,27 +1512,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "67391",
-    "tmdbId": 67391,
-    "imdbId": "tt5966882",
-    "type": "tv",
-    "title": "The K2",
-    "overview": "A patriotic bodyguard who was abandoned by his country and colleagues, a hidden daughter of leading Presidential candidate who regards love as a tool for revenge, and the First Lady contender who hides her ambition and charisma behind a kind and friendly personality.",
-    "year": "2016",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/oPaN9oWUMsibFfoaXMpv5kG5GsK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jagS23izp1oU48fbKxJFI8KGVv5.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/1Boog9v42xErQhxoSxMP0pSDAu8.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 72,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "135840",
     "tmdbId": 135840,
     "imdbId": "tt19115260",
@@ -1905,27 +1842,6 @@
     "runTimeMinutes": 56,
     "primaryGenre": "Crime",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "96571",
-    "tmdbId": 96571,
-    "imdbId": "tt11052470",
-    "type": "tv",
-    "title": "Move to Heaven",
-    "overview": "Finding life in all that’s left behind, a detail-oriented trauma cleaner and his estranged uncle deliver untold stories of the departed to loved ones.",
-    "year": "2021",
-    "rating": 8.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gUvA20jcHABFPjYMIiZl5o9tWi3.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsdhmP9H7ZDveYDE0wkh90tjX3S.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qXZmSOeeS0JtEUc2imQW0TjRLe9.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 62,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -2325,6 +2241,27 @@
     "runTimeMinutes": 66,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "67391",
+    "tmdbId": 67391,
+    "imdbId": "tt5966882",
+    "type": "tv",
+    "title": "The K2",
+    "overview": "A patriotic bodyguard who was abandoned by his country and colleagues, a hidden daughter of leading Presidential candidate who regards love as a tool for revenge, and the First Lady contender who hides her ambition and charisma behind a kind and friendly personality.",
+    "year": "2016",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oPaN9oWUMsibFfoaXMpv5kG5GsK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jagS23izp1oU48fbKxJFI8KGVv5.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1Boog9v42xErQhxoSxMP0pSDAu8.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 72,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -3717,6 +3654,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "34408",
+    "tmdbId": 34408,
+    "imdbId": "tt2096097",
+    "type": "tv",
+    "title": "Playful Kiss",
+    "overview": "Clumsy high school student Oh Ha-ni falls for the brilliant and aloof Baek Seung-jo, only to have her feelings rejected. When her family home collapses, Ha-ni moves in with her father’s longtime friend, who happens to be Seung-jo’s father, giving her an unexpected chance to win his heart.",
+    "year": "2010",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2j6cpZ5IOMbQYLemqE2fbRgWUwB.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4M8BupjAhDOaaqyEg72uPpEKO5f.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oGLdTXUMgaTspxKEm3de6wRYtsp.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "138663",
     "tmdbId": 138663,
     "imdbId": "tt21049186",
@@ -3879,6 +3837,27 @@
     "runTimeMinutes": 9,
     "primaryGenre": "Animation",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "211747",
+    "tmdbId": 211747,
+    "imdbId": "tt14166656",
+    "type": "tv",
+    "title": "Island",
+    "overview": "Evil took its first step to destroy the world. On the mysterious island of Jeju Island, the gateway to this, \"Van,\" a mix of human and monster, \"Won Mi-ho,\" the one in the center of fate, and \"Johan,\" the one who exercises God’s power, come together. A strange, yet captivating, action-packed exorcism fantasy in which they fight evil, share the fate of saving the world, and defy their own...",
+    "year": "2022",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bpoDjjcj6vE7k9xH14wb13UMYqi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vtdpgm0QR4RDB3tQFIdpYG4QE16.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wloyOUb4x6IkR9XoVd5fIbE0MfX.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 52,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "KR"
     ],
@@ -4137,6 +4116,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "197078",
+    "tmdbId": 197078,
+    "imdbId": "tt23788642",
+    "type": "tv",
+    "title": "Summer Strike",
+    "overview": "After getting dumped by her boyfriend and losing her mother in an accident, Yeo-reum decides to move to a small village to do nothing.",
+    "year": "2022",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ge4M0QHCfegOETAkjAKZroo82Rr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bFIXVd8oxOsFg4GkkTYTvMe7uF6.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7BfJ3p5JnvwC6QA6lHtKRX437M9.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 52,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "127118",
     "tmdbId": 127118,
     "imdbId": "tt14515452",
@@ -4326,27 +4326,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "3215",
-    "tmdbId": 3215,
-    "imdbId": "tt1772685",
-    "type": "tv",
-    "title": "Coffee Prince",
-    "overview": "An immature company heir falls for his hardworking new cafe employee, but there’s a catch: he thinks she’s a man, and he's... ok with it?",
-    "year": "2007",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/58sGxCprk1CSBXiXCG9fpr1S8D0.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3Ujyp6wzwcfPp76K7XqP5CYYxPE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/xCb0J8C5aD2PNS23ek9KExXQWJc.png",
-    "certificate": "TV-Y7",
-    "runTimeMinutes": 63,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
     "id": "310024",
     "tmdbId": 310024,
     "imdbId": "tt39306333",
@@ -4410,6 +4389,48 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "96571",
+    "tmdbId": 96571,
+    "imdbId": "tt11052470",
+    "type": "tv",
+    "title": "Move to Heaven",
+    "overview": "Finding life in all that’s left behind, a detail-oriented trauma cleaner and his estranged uncle deliver untold stories of the departed to loved ones.",
+    "year": "2021",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gUvA20jcHABFPjYMIiZl5o9tWi3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsdhmP9H7ZDveYDE0wkh90tjX3S.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qXZmSOeeS0JtEUc2imQW0TjRLe9.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 62,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "226102",
+    "tmdbId": 226102,
+    "imdbId": "tt32117300",
+    "type": "tv",
+    "title": "Crash",
+    "overview": "A drama about Cha Yeon-ho, a reasonable individualist from KAIST, and Min So-hee, a traffic investigation ace with cool judgment and warm sensitivity at the Traffic Crime Investigation (TCI).",
+    "year": "2024",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/2W3ltEEgCLecn8hxtxGLxS5G5I5.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "285770",
     "tmdbId": 285770,
     "imdbId": "tt37506062",
@@ -4431,21 +4452,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "83634",
-    "tmdbId": 83634,
-    "imdbId": "tt8236556",
+    "id": "152471",
+    "tmdbId": 152471,
+    "imdbId": "tt16493854",
     "type": "tv",
-    "title": "Memories of the Alhambra",
-    "overview": "While looking for the cryptic creator of an innovative augmented-reality game, an investment firm executive meets a woman who runs a hostel in Spain.",
-    "year": "2018",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/18UuytTxcPSrhptyW7hHDenN70C.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lPnWhpVe81isngx5Dmrq3itjuF0.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fH9EpKYo9WhTggKfK3YM3c1iuj4.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 61,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Mystery",
+    "title": "Ghost Doctor",
+    "overview": "A skilled surgeon becomes a coma patient and possesses a first-year resident who is the polar opposite of him in expertise and personality.",
+    "year": "2022",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1TWwuZR398ytSZX0RdsOyECu9sC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/suTqAJACZ1XwUNhOBnKtytKLjSR.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/d6WB6PUo1ByDLtzzud6yTbeqaa6.png",
+    "certificate": "15",
+    "runTimeMinutes": 67,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -4509,6 +4530,27 @@
     "runTimeMinutes": 18,
     "primaryGenre": "Animation",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "196474",
+    "tmdbId": 196474,
+    "imdbId": "tt21627438",
+    "type": "tv",
+    "title": "A Time Called You",
+    "overview": "A grieving woman magically travels through time to 1998, where she meets a man with an uncanny resemblance to her late love.",
+    "year": "2023",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/txBJvZ7cComCxoolgyedsxIyHKF.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bBKE6Sl9NnueGw1qK2HkrlNaIKG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/1bVJ1ffJnYC8bxakKJjieMlX2os.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 76,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -8352,48 +8394,6 @@
     "runTimeMinutes": 64,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "31118",
-    "tmdbId": 31118,
-    "imdbId": "tt1491379",
-    "type": "tv",
-    "title": "Gourmet",
-    "overview": "Kim Rae-Won stars as the warm hearted chef-in-training Lee Sung-Chan, while actress Nam Sang-Mi plays a silly country girl, Kim Jin-soo, who trails Lee with high hopes of becoming a food columnist. Veteran actor Choi Bul-Am appears as Master Oh Sook-soo, Lee's stepfather and the only person who truly believes in Lee's potential.\n\nSung-Chan is a happy and bright young man who loves to cook. Leaving the heavy responsibility of becoming the head chef of Oh's famous restaurant to his stepbrother, he explores the world of cooking and discovers that he's actually good at it. When Oh announces that he will not choose his own son to become the owner and head chef, cold-hearted jealousy and competition arise.",
-    "year": "2008",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sVEcgFM8EIgs46n1Q2AjKDazdLg.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qjTJq4gUlZOi3IhJFjEa6oDHT95.jpg",
-    "logoUrl": null,
-    "certificate": "15",
-    "runTimeMinutes": 70,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "83779",
-    "tmdbId": 83779,
-    "imdbId": "tt9278430",
-    "type": "tv",
-    "title": "Dear My Room",
-    "overview": "The tale of Shim Eun Joo, a self-employed woman who is trying to redefine her life after winning a big project as an editorial designer and subsequently struggling on her own.",
-    "year": "2018",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vVkIXtPt25MwC2mCme4g5hpLJ5t.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/KBFwEj5e67YNlHWf42lKoRZDGg.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/h7RWGW0j2ipPjXQnTkHP4omXNgv.png",
-    "certificate": "15",
-    "runTimeMinutes": 60,
-    "primaryGenre": "",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
