@@ -1,5 +1,26 @@
 [
   {
+    "id": "1179380",
+    "tmdbId": 1179380,
+    "imdbId": "tt39139918",
+    "type": "movie",
+    "title": "Cosmic Samson",
+    "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
+    "year": "2026",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5Cp8muCI4EC3Gxvaa12wskD0sWC.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 123,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Fantasy",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "ml"
+  },
+  {
     "id": "1244547",
     "tmdbId": 1244547,
     "imdbId": "tt32915949",
