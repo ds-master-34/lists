@@ -7,7 +7,7 @@
     "title": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
     "year": "2026",
-    "rating": 7.4,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/z2BkRiYGf48g6OwfpPY0GcZKzfx.png",
@@ -112,7 +112,7 @@
     "title": "12 12 12",
     "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
     "year": "2026",
-    "rating": 5.6,
+    "rating": 5.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
@@ -470,7 +470,7 @@
     "title": "Blade Runner 2099",
     "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
     "year": "2026",
-    "rating": 6.5,
+    "rating": 6.6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/hfkr3vG6vMVr95FZ3TgG6ClhAsm.png",
@@ -491,7 +491,7 @@
     "title": "TIMBERLAKE",
     "overview": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
     "year": "2026",
-    "rating": 4.8,
+    "rating": 5.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/99DfXjzMpG3YuQy59YFVeII5FcL.png",
@@ -974,7 +974,7 @@
     "title": "ted: the animated series",
     "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
     "year": "2026",
-    "rating": 6.4,
+    "rating": 6.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/aDH1YRtXdRrPIa9As6KNU86RooX.png",
@@ -1268,7 +1268,7 @@
     "title": "Strike",
     "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
     "year": "2017",
-    "rating": 7.9,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
@@ -1767,6 +1767,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "283428",
+    "tmdbId": 283428,
+    "imdbId": "tt39123061",
+    "type": "tv",
+    "title": "The Ramparts of Ice",
+    "overview": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/a5okATkpmXxAClSnAjGP4ums77c.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 26,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
+  },
+  {
     "id": "196322",
     "tmdbId": 196322,
     "imdbId": "tt19231492",
@@ -2005,7 +2026,7 @@
     "title": "Raising the Cannons",
     "overview": "Nick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood.",
     "year": "2026",
-    "rating": 6.1,
+    "rating": 5.6,
     "posterUrl": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/mV2TA67xkhYKTUvZiP75rCdWlJB.png",
@@ -2467,7 +2488,7 @@
     "title": "The World's Strongest Witch",
     "overview": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/dJV02YybQWx1RhhEwZdTLOPy1FB.png",
@@ -2742,7 +2763,7 @@
     "title": "Community",
     "overview": "Follow the lives of a group of students at what is possibly the world’s worst community college in the fictional locale of Greendale, Colorado.",
     "year": "2009",
-    "rating": 8.5,
+    "rating": 8.4,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/sLb4LIPchLFWbdKhiFpfu0VADDV.png",
@@ -3226,7 +3247,7 @@
     "title": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
     "year": "2024",
-    "rating": 7.9,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/92IrjFSaKfd6N7IEwxCrn69uaDE.png",
@@ -3383,6 +3404,27 @@
     "secondaryGenre": "Mystery",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1554",
+    "tmdbId": 1554,
+    "imdbId": "tt0380136",
+    "type": "tv",
+    "title": "QI",
+    "overview": "Comedy quiz show full of quirky facts, in which contestants are rewarded more if their answers are 'quite interesting'.",
+    "year": "2003",
+    "rating": 8.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ikS12cRIPV1ZDVmCVKMNfMmow9Y.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3jzcAKcHbAMwuUPYOhZFXj3Z7ah.png",
+    "certificate": "15",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Talk",
+    "originCountries": [
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -3787,6 +3829,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "310209",
+    "tmdbId": 310209,
+    "imdbId": "tt41743360",
+    "type": "tv",
+    "title": "Nine to Six",
+    "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tigIkwkOyi9LJAYqxjg3DgV2PZT.png",
+    "certificate": "TV-G",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "46533",
     "tmdbId": 46533,
     "imdbId": "tt2149175",
@@ -3997,6 +4060,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "134667",
+    "tmdbId": 134667,
+    "imdbId": "tt15483602",
+    "type": "tv",
+    "title": "Reincarnated as a Sword",
+    "overview": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
+    "year": "2022",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/n7zVxzyhaB2vLdyF5XwwynrgcXO.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 24,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
+  },
+  {
     "id": "1409",
     "tmdbId": 1409,
     "imdbId": "tt1124373",
@@ -4102,6 +4186,27 @@
     "originalLanguage": "ja"
   },
   {
+    "id": "207863",
+    "tmdbId": 207863,
+    "imdbId": "tt15428778",
+    "type": "tv",
+    "title": "Mayfair Witches",
+    "overview": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+    "year": "2023",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6odEastthWLJCaSlFc9QmdEgToK.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "68598",
     "tmdbId": 68598,
     "imdbId": "tt4226226",
@@ -4201,6 +4306,27 @@
     "runTimeMinutes": 56,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "91555",
+    "tmdbId": 91555,
+    "imdbId": "tt10691888",
+    "type": "tv",
+    "title": "All Elite Wrestling: Dynamite",
+    "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
+    "year": "2019",
+    "rating": 8.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uXst536FXtszhbUJzFikifRKvrK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vWdiP5OtIRqKyi6yKj8o6Wkaljp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/3abhCrdeZn5tm2YQHoAlkwSPVRV.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 86,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "US"
     ],
@@ -4396,6 +4522,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "90228",
+    "tmdbId": 90228,
+    "imdbId": "tt10466872",
+    "type": "tv",
+    "title": "Dune: Prophecy",
+    "overview": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind.",
+    "year": "2024",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mfUk6BXJzddFXBB5V7hYDqF5YZ5.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 81,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "63639",
     "tmdbId": 63639,
     "imdbId": "tt3230854",
@@ -4529,7 +4676,7 @@
     "title": "Liao Zhai",
     "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
     "year": "2026",
-    "rating": 9,
+    "rating": 9.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
     "logoUrl": null,
@@ -4579,6 +4726,27 @@
     "runTimeMinutes": 60,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "313630",
+    "tmdbId": 313630,
+    "imdbId": "tt33078239",
+    "type": "tv",
+    "title": "Eternally Yours",
+    "overview": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t exactly an option. Together, they navigate modern society and their daughter dating a human.",
+    "year": "2026",
+    "rating": 6.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/s5osBcZC9XgCDQCghdaf37UEvbO.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 21,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "US"
     ],
@@ -4711,6 +4879,27 @@
     "originalLanguage": "ja"
   },
   {
+    "id": "306956",
+    "tmdbId": 306956,
+    "imdbId": "tt42751057",
+    "type": "tv",
+    "title": "To Love Is To Care",
+    "overview": "After a devastating flood leaves her with nothing, physiotherapist Adriana finds work as a caregiver for Arthur Brandão, a reclusive jewelry tycoon surrounded by ambitious heirs. The trust that develops between them leads to a marriage of convenience designed to protect Arthur’s legacy, but the arrangement turns tragic when he is murdered on their wedding night.​ Wrongfully convicted of the crime, Adriana spends six years in prison, losing her identity and her future.​Now free, she embarks on an intense journey of revenge and justice to unmask the real killer, reclaim her life, and confront a forbidden love from her past.",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tYg2JidpURBwngJ1NVKlVIaBAz7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qd0i6q09P4TsBuwGkckWZwMAvFA.jpg",
+    "logoUrl": null,
+    "certificate": "14",
+    "runTimeMinutes": 53,
+    "primaryGenre": "Soap",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "BR"
+    ],
+    "originalLanguage": "pt"
+  },
+  {
     "id": "69478",
     "tmdbId": 69478,
     "imdbId": "tt5834204",
@@ -4730,6 +4919,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "320909",
+    "tmdbId": 320909,
+    "imdbId": "tt39394153",
+    "type": "tv",
+    "title": "Firefly Wedding",
+    "overview": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both.",
+    "year": "2026",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jF0Y73x1pWq6noava9Cp900i8Tm.png",
+    "certificate": "M18",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "68689",
@@ -4753,6 +4963,48 @@
     "originalLanguage": "pt"
   },
   {
+    "id": "14544",
+    "tmdbId": 14544,
+    "imdbId": "tt0445883",
+    "type": "tv",
+    "title": "Koffee with Karan",
+    "overview": "Koffee with Karan is an Indian talk show hosted by filmmaker and television personality Karan Johar and produced by Dharmatic Entertainment, the digital content division of Johar's production company Dharma Productions",
+    "year": "2004",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qfOxUHGlElgn74ODNoMYfTPR1A.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/5wQdC2IkYZLG8bAYJnjDJWJZa5V.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 59,
+    "primaryGenre": "Talk",
+    "secondaryGenre": "",
+    "originCountries": [
+      "IN"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "203489",
+    "tmdbId": 203489,
+    "imdbId": "tt20859904",
+    "type": "tv",
+    "title": "Mike Judge's Beavis and Butt-Head",
+    "overview": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored. For them, everything is \"cool\" or \"sucks.\"",
+    "year": "2022",
+    "rating": 8.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/caRCqMwsn7vJTvlo3u4FSv59KEl.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 11,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "83631",
     "tmdbId": 83631,
     "imdbId": "tt7908628",
@@ -4768,6 +5020,27 @@
     "runTimeMinutes": 33,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "97951",
+    "tmdbId": 97951,
+    "imdbId": "tt11712058",
+    "type": "tv",
+    "title": "Mayor of Kingstown",
+    "overview": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain.",
+    "year": "2021",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/s5HR61MSSI3cFJpR77iUqXAWXLO.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
     "originCountries": [
       "US"
     ],
@@ -4816,6 +5089,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "194583",
+    "tmdbId": 194583,
+    "imdbId": "tt18546730",
+    "type": "tv",
+    "title": "The Walking Dead: Dead City",
+    "overview": "Maggie and Negan travel to post-apocalyptic Manhattan - long ago cut off from the mainland. The crumbling city is filled with the dead and denizens who have made it a world full of anarchy, danger, beauty, and terror.",
+    "year": "2023",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wq3vuQzQgbS83zX3malAFWMsSwX.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/ybJWS5ax2iJjfJ22SwYEYXDXWrB.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 47,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "83867",
     "tmdbId": 83867,
     "imdbId": "tt9253284",
@@ -4833,6 +5127,27 @@
     "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "108255",
+    "tmdbId": 108255,
+    "imdbId": "tt10590066",
+    "type": "tv",
+    "title": "All Creatures Great & Small",
+    "overview": "The heartwarming and humorous adventures of a young country vet in the Yorkshire Dales in the 1930s. A remake of the 1978 series.",
+    "year": "2020",
+    "rating": 8.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/t3Tox9KYwO1b7agpyJkUseYUQM4.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 50,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "GB"
     ],
     "originalLanguage": "en"
   },
@@ -4873,6 +5188,48 @@
     "runTimeMinutes": 84,
     "primaryGenre": "Drama",
     "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "85552",
+    "tmdbId": 85552,
+    "imdbId": "tt8772296",
+    "type": "tv",
+    "title": "Euphoria",
+    "overview": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+    "year": "2019",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/mez2Z3WqlPKNXpi7mWoiiE5guE9.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hp9ztcz0fMyztCKeQmNQg0F5dao.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 93,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "48866",
+    "tmdbId": 48866,
+    "imdbId": "tt2661044",
+    "type": "tv",
+    "title": "The 100",
+    "overview": "100 years in the future, when the Earth has been abandoned due to radioactivity, the last surviving humans live on an ark orbiting the planet — but the ark won't last forever. So the repressive regime picks 100 expendable juvenile delinquents to send down to Earth to see if the planet is still habitable.",
+    "year": "2014",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/diuGY6h8kwQe1kxnyZvofoWuGpu.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "US"
     ],

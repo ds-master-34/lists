@@ -28,7 +28,7 @@
     "title": "Avatar: Seven Havens",
     "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
     "year": "2026",
-    "rating": 8.1,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/3t6Yes1JJxr4e9Sk6Wl6WpAuY5d.png",
@@ -3219,27 +3219,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "1411",
-    "tmdbId": 1411,
-    "imdbId": "tt1839578",
-    "type": "tv",
-    "title": "Person of Interest",
-    "overview": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. ",
-    "year": "2011",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/f8aIvYk5h7Z8EP3dinCmVgQFYow.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fMnD6iTWfrVWyQnKqPqTcPpy2iX.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "39859",
     "tmdbId": 39859,
     "imdbId": "tt1663676",
@@ -4187,6 +4166,27 @@
     "secondaryGenre": "Animation",
     "originCountries": [
       "CA",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2129",
+    "tmdbId": 2129,
+    "imdbId": "tt0320808",
+    "type": "tv",
+    "title": "The Adventures of Jimmy Neutron: Boy Genius",
+    "overview": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures.",
+    "year": "2002",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/mBg482Hvmej3LCyEpG26B1RjiyH.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 12,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"

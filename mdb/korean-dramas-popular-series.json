@@ -49,7 +49,7 @@
     "title": "Sacred Jewel",
     "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
     "year": "2026",
-    "rating": 7.2,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/rheGLI0ZZpMs7kV0ZVe9ZjDiOWb.png",
@@ -259,7 +259,7 @@
     "title": "Mouse",
     "overview": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely.",
     "year": "2021",
-    "rating": 8.6,
+    "rating": 8.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/nU9egcLr002U23IPBqoCWqXkdwf.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ikU9een11dr6UFy0XzQMJv3YJQq.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/vV5DlRybmNJrfmyymkv6yaAD3og.png",
@@ -3087,6 +3087,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "310326",
+    "tmdbId": 310326,
+    "imdbId": "tt43643492",
+    "type": "tv",
+    "title": "Love on the Menu",
+    "overview": "A cheerful side dish shop owner and a chef hiding a secret cross paths at a local market, but their path to romance won't be easy.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6M34aDRWttbjApzgWqYr43xpJzA.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1tuHcp4IAwBZWK82UtmsdQk98Uw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sDa74kaZNLMjnLRfBYaXBkPuPrW.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Family",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "154523",
     "tmdbId": 154523,
     "imdbId": "tt19818310",
@@ -3129,6 +3150,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "210781",
+    "tmdbId": 210781,
+    "imdbId": "tt27203727",
+    "type": "tv",
+    "title": "My Lovely Liar",
+    "overview": "A woman who can't trust people because of her ability to hear lies and a mystic composer who hid his indescribable identity, become involved in each other's lives to uncover the truth.",
+    "year": "2023",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lDxDrALYgBFKyr2xTY9EHZ7GaW6.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pxjR0Wds0gkwY8pYDYExf6DuLoL.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/dn8IwNeeqhYYDC3UeRkZyJDaqk4.png",
+    "certificate": "15",
+    "runTimeMinutes": 71,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "307106",
     "tmdbId": 307106,
     "imdbId": "tt39087958",
@@ -3142,6 +3184,27 @@
     "logoUrl": "https://image.tmdb.org/t/p/w500/7s3J50pv03FnB1wj6d3mdTOt1iw.png",
     "certificate": "TV-14",
     "runTimeMinutes": 73,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "301412",
+    "tmdbId": 301412,
+    "imdbId": "tt39028251",
+    "type": "tv",
+    "title": "Dream to You",
+    "overview": "Two high school classmates bond over a shared love of filmmaking, turning a deep friendship into first love before an unexpected separation tears them apart. Years later, they reunite with their lives completely transformed—she’s lost her passion, while he’s become a celebrated director. Determined to reignite her dreams, he must first confront the hurt he left behind.",
+    "year": "2026",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cBiwrUwUNNYXTc5xrDEQWcMqftd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5AhL7NKa8UC6QOyzKiDohUM9VYT.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/6Tou2BGxiDMVCdvIlbD056pqixt.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 62,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
     "originCountries": [
@@ -3199,7 +3262,7 @@
     "title": "Wintertime",
     "overview": "Seunghyeok and Ihyeon were once inseparable friends in high school who were clearly in love, yet neither could bring themselves to say the words outright. Then an irreversible choice led to a misunderstanding, and now, years later, they meet again. Driven purely by necessity, the two join as if entering a contract, yet their feelings have never changed. Can the two former friends put the past behind and move towards a new season in their relationship?",
     "year": "2026",
-    "rating": 7.4,
+    "rating": 7.5,
     "posterUrl": "https://image.tmdb.org/t/p/w500/6NLUre9zwm43d659sYCZs4AC0DV.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/5gB4CYt9LDJNiifDGVZs6Za5bLd.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/ui7MhVp4Y5aqZYyxXLMSrGXJmHR.png",
@@ -3367,7 +3430,7 @@
     "title": "Siren's Kiss",
     "overview": "Ace insurance investigator Cha Woo-seok hunts a fraud ring tied to mysterious deaths and becomes dangerously entangled with Han Seol-ah, a flawless art auctioneer whose lovers all seem to die. As attraction and suspicion blur, he must uncover whether she’s a killer or a victim, before the truth costs him his life.",
     "year": "2026",
-    "rating": 6.7,
+    "rating": 6.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/8r8YU97YfSf6QtMKfePmTqhFTeQ.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/dWSR0GpWsgnLZCEe6bGZZIzw8YP.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/3Z8kcFjYf2eSz89QrihhnXv36jl.png",
@@ -3871,7 +3934,7 @@
     "title": "Happy Anding",
     "overview": "The story of three unknown comedians who are running towards their dreams and a woman whose life has collapsed, getting back up and finding her dream.",
     "year": "2026",
-    "rating": 7,
+    "rating": 7.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/4fjhWeTNyTz0ElvDpjOthABNp3g.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/iWXz4xwyNdBXuNotTn8ekHZXQPy.png",
@@ -8268,6 +8331,69 @@
     "runTimeMinutes": 58,
     "primaryGenre": "Drama",
     "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "71908",
+    "tmdbId": 71908,
+    "imdbId": "tt5932188",
+    "type": "tv",
+    "title": "Crime Scene",
+    "overview": "A mystery game show in which six celebrity players become suspects in a murder case and they have to prove themselves innocent while at the same time try to solve the mystery of who killed the victim among them like the game 'Clue'.",
+    "year": "2014",
+    "rating": 8.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9cto9OAYhk43L1OrjcKisviDtTl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/g58VzimThJuoJl0bENQ1DhAhrSe.jpg",
+    "logoUrl": null,
+    "certificate": "15",
+    "runTimeMinutes": 46,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Reality",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "5711",
+    "tmdbId": 5711,
+    "imdbId": "tt1504547",
+    "type": "tv",
+    "title": "One Fine Day",
+    "overview": "A brother and sister are separated when their parents die in a car accident. 15 years later, with Seo Gun living in Australia and Park Hae-won living in South Korea, fate brings them together.",
+    "year": "2006",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jYzFPQ7wdJlLvZbdDTSvJrkUMpV.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/62W1i4XTTeK2QkoecfF8IHey4Cm.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aTGlG8u3kihpN2LgXGGy0M52wCU.png",
+    "certificate": "15",
+    "runTimeMinutes": 63,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "86542",
+    "tmdbId": 86542,
+    "imdbId": "tt2678208",
+    "type": "tv",
+    "title": "Rude Miss Young Ae",
+    "overview": "The seventeenth season of the realistic drama about the thrills and sadness of working women in their 30s, centered around a single woman named Lee Young-ae.",
+    "year": "2007",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/czIb8j2yO2F5shxtJCLLGEdx4qw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/zP0F1GMdi91HmXCxyN4ps6dtSUu.jpg",
+    "logoUrl": null,
+    "certificate": "15",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
