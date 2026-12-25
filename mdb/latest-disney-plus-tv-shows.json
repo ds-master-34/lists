@@ -759,6 +759,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "308762",
+    "tmdbId": 308762,
+    "imdbId": "tt39219780",
+    "type": "tv",
+    "title": "Crime in Progress",
+    "overview": "Follows investigations as they unfold in real time, told exclusively through raw body cam, dash cam and surveillance footage, capturing crimes as they happened. From the first 911 call to the final verdict, every angle, split-second decision and pulse-pounding confrontation captures the weight of responsibility as officers make instant, life-altering choices, giving an unparalleled, 360-degree view of each case.",
+    "year": "2026",
+    "rating": 8.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1sfAau6iipRgi671BtVbYYHEfgU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/m34ZKGnWobTp1tbn4V8QyPCpMPt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uNQa3tTaZ0dVVXLJNhZDmmDpBMY.png",
+    "certificate": "",
+    "runTimeMinutes": 41,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "246473",
     "tmdbId": 246473,
     "imdbId": "tt33298903",
@@ -4185,27 +4206,6 @@
     "secondaryGenre": "",
     "originCountries": [
       "AU"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "135615",
-    "tmdbId": 135615,
-    "imdbId": "tt15552018",
-    "type": "tv",
-    "title": "American Born Chinese",
-    "overview": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
-    "year": "2023",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cwTYt6DKuMY6RSmQ269fpYH9ELN.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/n5StTpznGP2zuagcZlQ3qUWZsrX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/d8J0ASaxu2kpqrofDHdp5PMFarv.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 36,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }

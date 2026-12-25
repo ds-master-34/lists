@@ -4639,27 +4639,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "261009",
-    "tmdbId": 261009,
-    "imdbId": "tt33078939",
-    "type": "tv",
-    "title": "Football Parents",
-    "overview": "When it comes to their children's amateur football careers, this group of parents has no shame, no chill — and a peculiar sense of team spirit.",
-    "year": "2025",
-    "rating": 6.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pmGteaQ3EjEHW8cdShQm3VHpPL2.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/f7RaZEBSJQRx5ijJMQlCShNkRrA.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ihcI0FzbkEgSd2UtRGvNUMof3jg.png",
-    "certificate": "NC16",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "NL"
-    ],
-    "originalLanguage": "nl"
-  },
-  {
     "id": "224819",
     "tmdbId": 224819,
     "imdbId": "tt27554348",
@@ -6318,6 +6297,27 @@
     "secondaryGenre": "Mystery",
     "originCountries": [
       "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "223447",
+    "tmdbId": 223447,
+    "imdbId": "tt27368999",
+    "type": "tv",
+    "title": "Jentry Chau vs the Underworld",
+    "overview": "As her 16th birthday approaches, a not-so-average teen rediscovers the fiery powers she's long suppressed and is forced to face her demons — literally.",
+    "year": "2024",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gCVwVPOajqfILlAUwKGmNwVZofb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dF5O0dEvxf95FgNMGqYnieExyrw.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7yQDDDmWgjwWPTnzQRBbRQLbgiG.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 30,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
     ],
     "originalLanguage": "en"
   }

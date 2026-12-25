@@ -1748,6 +1748,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "261572",
+    "tmdbId": 261572,
+    "imdbId": "tt33343774",
+    "type": "tv",
+    "title": "Cabin in the Woods",
+    "overview": "In horror movies, nothing good ever happens to those in a cabin in the woods. In this series, true stories of ghastly, sometimes convoluted crimes take place in remote cabins around the country and for good reason: they allow those with evil intentions to carry out the most heinous of acts in peace and quiet away from prying eyes and ears. Combining hard-hitting investigative elements with spine-tingling thrills and chills, this true-crime-meets-true-horror series features the most terrifying crimes ever committed in isolated and otherwise picturesque cabin dwellings.",
+    "year": "2024",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5W5irin7GwjeyzP5eP3ictEcYnU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r1mEjjvoJWtRiNKzFs9yTp3kws0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zygPRZjTiq6Go2VZT5WRVDnPH1a.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 41,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "260843",
     "tmdbId": 260843,
     "imdbId": "tt32254668",
@@ -4185,26 +4206,5 @@
       "AR"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "81723",
-    "tmdbId": 81723,
-    "imdbId": "tt4406178",
-    "type": "tv",
-    "title": "The Gilded Age",
-    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-    "year": "2022",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 52,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
