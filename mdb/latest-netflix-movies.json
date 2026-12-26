@@ -21,6 +21,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "1760714",
+    "tmdbId": 1760714,
+    "imdbId": "tt51547785",
+    "type": "movie",
+    "title": "The Faithful Gathering",
+    "overview": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+    "year": "2026",
+    "rating": 4.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+    "logoUrl": null,
+    "certificate": "10",
+    "runTimeMinutes": 65,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "BR"
+    ],
+    "originalLanguage": "pt"
+  },
+  {
     "id": "1559982",
     "tmdbId": 1559982,
     "imdbId": "tt38884617",
@@ -859,6 +880,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "1487852",
+    "tmdbId": 1487852,
+    "imdbId": "tt37042061",
+    "type": "movie",
+    "title": "March of the Jaguars",
+    "overview": "Follow the journey of three jaguars in the Pantanal region.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vnoQL5i7p7IV3G7vkysuVRK0ndn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hP2fwUHdm7AP64GU5lkn5BYsBsz.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/hQGA3qgSN75EXX7UNu31GceQiDs.png",
+    "certificate": "12",
+    "runTimeMinutes": 75,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "BR"
+    ],
+    "originalLanguage": "pt"
   },
   {
     "id": "1623256",
@@ -4164,47 +4206,5 @@
       "TW"
     ],
     "originalLanguage": "zh"
-  },
-  {
-    "id": "1620991",
-    "tmdbId": 1620991,
-    "imdbId": "tt39389929",
-    "type": "movie",
-    "title": "The Investigation of Lucy Letby",
-    "overview": "An engaging and thought-provoking look at Lucy Letby, the former nurse serving life in prison after being convicted of the murders of seven infants and the attempted murders of seven others.",
-    "year": "2026",
-    "rating": 5.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qhSfXdkrIzwYsyQ3Z9ehFmO3zjy.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/o91H0YaPYRu6c9DH1oAVsuy9SCO.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 95,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1613335",
-    "tmdbId": 1613335,
-    "imdbId": "tt39320452",
-    "type": "movie",
-    "title": "Miracle: The Boys of '80",
-    "overview": "This is the story of the “Miracle on Ice,” when the 1980 US Hockey Team beat the USSR in the Olympic semi-finals at the height of the Cold War to bring home a gold medal. Their iconic underdog story is told with never-before-seen 16mm footage and firsthand reflections from the players who were brought back to the scene of their historic victory.",
-    "year": "2026",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1VSS8owtFBcpeH2b9vWRLsH7IBv.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ictVJzR3lE3W4nNQeCmTMeB79R1.png",
-    "certificate": "U/A 13+",
-    "runTimeMinutes": 108,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "History",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
