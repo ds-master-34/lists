@@ -1033,6 +1033,27 @@
     "originalLanguage": "es"
   },
   {
+    "id": "247168",
+    "tmdbId": 247168,
+    "imdbId": "tt31449991",
+    "type": "tv",
+    "title": "Chad Powers",
+    "overview": "Eight years after an unforgivable mistake nukes his promising college football career, hotshot quarterback Russ Holliday tries to resurrect his dreams by disguising himself as Chad Powers - a talented oddball who walks on to the struggling South Georgia Catfish.",
+    "year": "2025",
+    "rating": 7.903,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aXetUcD4wfalCj90QmT6kSvwO6D.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r7uH0Wa7rzHyK83XQpxRZVH76u7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wKidD9vnnlrzer87unYXvFNeE3Z.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 37,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "295755",
     "tmdbId": 295755,
     "imdbId": "tt37542748",
@@ -1323,6 +1344,27 @@
     "runTimeMinutes": 48,
     "primaryGenre": "Drama",
     "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "232869",
+    "tmdbId": 232869,
+    "imdbId": "tt28689687",
+    "type": "tv",
+    "title": "Mickey Mouse Clubhouse+",
+    "overview": "Mickey and pals welcome everyone back to the clubhouse for all-new adventures filled with songs, laughs, handy helping, and fun new surprises.",
+    "year": "2025",
+    "rating": 7.941,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/w4vgYff7qKO8jBQgVIt7F2Buobf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/ahedBn0bqv3XZdMufCF9zmOcP9j.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tqUIAZu5scvrqmO159Vi2ONCguw.png",
+    "certificate": "TV-Y",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Kids",
     "originCountries": [
       "US"
     ],
@@ -4164,48 +4206,6 @@
     "originCountries": [
       "US",
       "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "224773",
-    "tmdbId": 224773,
-    "imdbId": "tt14107656",
-    "type": "tv",
-    "title": "The Actress",
-    "overview": "Yasemin Derin, a famous actress in Turkey, has been living a double life for many years. Hiding behind her fame, this unexpected second life of Yasemin drags her into the middle of an adventure full of secrets.",
-    "year": "2023",
-    "rating": 5.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/whJkC6iQP51Af38zpz3a3nT4zvU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vxwluiLo7MlARgI8NIon1kDt8Z7.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zF1K5plX4rjWs27zNaoK7zTwsl.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "TR"
-    ],
-    "originalLanguage": "tr"
-  },
-  {
-    "id": "226706",
-    "tmdbId": 226706,
-    "imdbId": "tt27896931",
-    "type": "tv",
-    "title": "The Curious Case of Natalia Grace",
-    "overview": "This stranger-than-fiction series explores the question of whether Natalia Barnett is an exploited Ukrainian child with dwarfism or a dangerous adult masquerading as a child. Featuring exclusive bombshell interviews with members of Natalia's adoptive family, relatives, friends, legal experts, and neighbors, this docuseries offers a never-before-seen glimpse into the Barnett family, Natalia's identity, Michael Barnett's October 2022 trial, as well as key insights into new theories and evidence.",
-    "year": "2023",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/nob2INC40ytwbMnHC2bneDz9k5D.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wdZxm1K8EnW5E8yOvxXpRMPUEcq.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/A9ImLcmUpqrwYpAHQV0HeecVoYC.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 42,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Documentary",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   }
