@@ -1,5 +1,26 @@
 [
   {
+    "id": "1579433",
+    "tmdbId": 1579433,
+    "imdbId": "tt38958590",
+    "type": "movie",
+    "title": "Mission: Cross 2",
+    "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/o8AGCrzysXkuQJyE3VtL8bjsqNo.png",
+    "certificate": "16",
+    "runTimeMinutes": 113,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "1483525",
     "tmdbId": 1483525,
     "imdbId": "tt37803364",
@@ -2055,27 +2076,6 @@
     "runTimeMinutes": 107,
     "primaryGenre": "Action",
     "secondaryGenre": "Adventure",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "656156",
-    "tmdbId": 656156,
-    "imdbId": "tt21387514",
-    "type": "movie",
-    "title": "A Man of Reason",
-    "overview": "After spending a decade in prison, a hitman learns that he has a daughter and just wants a chance at a normal life. But his former mob boss wants him back at any cost, sending merciless assassins after him.",
-    "year": "2023",
-    "rating": 5.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ePwZs1oOh4pg8UZP8DuVZZeIn89.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tB59fpPnQITgnfxPfMf2gxASTeC.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/y3nPsBKs21ZmM93E76Jkxv7Raie.png",
-    "certificate": "16",
-    "runTimeMinutes": 99,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Thriller",
     "originCountries": [
       "KR"
     ],
