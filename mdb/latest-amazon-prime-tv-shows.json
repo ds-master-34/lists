@@ -1187,27 +1187,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "207484",
-    "tmdbId": 207484,
-    "imdbId": "tt18332852",
-    "type": "tv",
-    "title": "Outlander: Blood of My Blood",
-    "overview": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time.",
-    "year": "2025",
-    "rating": 8.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1pGBdq4ssO2p5H2WFMlADH6pwZ6.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3WqbicAKsH65x4nA02cTegs82ra.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 72,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "259823",
     "tmdbId": 259823,
     "imdbId": "tt33083565",
@@ -4215,5 +4194,26 @@
       "PH"
     ],
     "originalLanguage": "tl"
+  },
+  {
+    "id": "209751",
+    "tmdbId": 209751,
+    "imdbId": "tt23860034",
+    "type": "tv",
+    "title": "Payback: Money and Power",
+    "overview": "Eun Yong, a money business titan and an affluent financial capitalist, has been living a life of a recluse in the pastures of Mongolia. Eun returns to Korea when his nephew Tae-chun and his late benefactor's daughter Joon-gyeong enlists his help. He prepares for war against corrupt powers to protect his beloved family and to avenge the death of a dear old friend.",
+    "year": "2023",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gYMPoSUPI0MQPMKUFPVa32aXxPb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o7RHjxKydqkkzLrFpZtrnBBQUr0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/h1geSh2buHe6ED1pU7sQxMQdUab.png",
+    "certificate": "15",
+    "runTimeMinutes": 63,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
   }
 ]
