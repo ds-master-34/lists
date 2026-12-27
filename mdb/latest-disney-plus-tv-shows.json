@@ -977,7 +977,7 @@
     "title": "Would You Marry Me?",
     "overview": "A couple who pretend to be newlyweds, find themselves developing genuine feelings for each other as they navigate their fake marriage.",
     "year": "2025",
-    "rating": 7.3,
+    "rating": 7.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/pfN6Ln8a6Xw23LQw0vL1YL8Kwqh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwbw9uaUyO1mUJMuhhWCttBWdVX.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/bjYcqd70Crs56bN46ARtVwYYHIG.png",
@@ -2386,7 +2386,7 @@
     "title": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
     "year": "2024",
-    "rating": 7.9,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/92IrjFSaKfd6N7IEwxCrn69uaDE.png",
@@ -2689,27 +2689,6 @@
     "runTimeMinutes": 29,
     "primaryGenre": "Drama",
     "secondaryGenre": "Crime",
-    "originCountries": [
-      "AR"
-    ],
-    "originalLanguage": "es"
-  },
-  {
-    "id": "153577",
-    "tmdbId": 153577,
-    "imdbId": "tt15675338",
-    "type": "tv",
-    "title": "Selenkay",
-    "overview": "After constantly traveling due to her parents' work, sixteen-year-old Sofía wants stability: to go to school and have friends. When they move to Río Vivo, a small town in the mountains, she finally gets what she wants, until a strange water-bound power threatens the normal teenage life she's worked so hard to achieve.",
-    "year": "2024",
-    "rating": 6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/2oCXH9pDFfU7bpyxyusCjYIgeGO.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/3zYzO62ps6WhtdR39BGKlQr50mQ.jpg",
-    "logoUrl": null,
-    "certificate": "TV-PG",
-    "runTimeMinutes": 0,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "AR"
     ],
@@ -4208,5 +4187,26 @@
       "GB"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "224773",
+    "tmdbId": 224773,
+    "imdbId": "tt14107656",
+    "type": "tv",
+    "title": "The Actress",
+    "overview": "Yasemin Derin, a famous actress in Turkey, has been living a double life for many years. Hiding behind her fame, this unexpected second life of Yasemin drags her into the middle of an adventure full of secrets.",
+    "year": "2023",
+    "rating": 5.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/whJkC6iQP51Af38zpz3a3nT4zvU.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/vxwluiLo7MlARgI8NIon1kDt8Z7.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zF1K5plX4rjWs27zNaoK7zTwsl.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "TR"
+    ],
+    "originalLanguage": "tr"
   }
 ]

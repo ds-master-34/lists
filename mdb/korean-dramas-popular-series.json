@@ -7,7 +7,7 @@
     "title": "Tantara",
     "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
     "year": "2026",
-    "rating": 7.9,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
@@ -273,6 +273,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "236356",
+    "tmdbId": 236356,
+    "imdbId": "tt31510539",
+    "type": "tv",
+    "title": "Family Matters",
+    "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+    "year": "2024",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yxYSGwIvkZPGZP7Y8IUlSlNtr6Q.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 61,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "94796",
     "tmdbId": 94796,
     "imdbId": "tt10850932",
@@ -364,7 +385,7 @@
     "title": "The Substitute",
     "overview": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
     "year": "2026",
-    "rating": 8.1,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/kO9scAdCAMYXJKQaP4RwIfNp7iQ.png",
@@ -2352,6 +2373,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "229915",
+    "tmdbId": 229915,
+    "imdbId": "tt29899652",
+    "type": "tv",
+    "title": "Night Has Come",
+    "overview": "Trapped in a deadly cursed Mafia game, the students of Yoo-il High must play the game to survive while unraveling the mysteries behind the curse.",
+    "year": "2023",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ah8TT3algh20oiQUWUgxbqX35bn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w5ICY18bp2i8vvXeHYL2jkuSvoD.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gJLKUo5y7N4MGuASLLCAG3GuVVN.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 43,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "66433",
     "tmdbId": 66433,
     "imdbId": "tt5320412",
@@ -2709,6 +2751,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "297424",
+    "tmdbId": 297424,
+    "imdbId": "tt39453765",
+    "type": "tv",
+    "title": "Our Universe",
+    "overview": "Two in-laws forced to raise their orphaned nephew together slowly overcome their misunderstandings, finding personal growth and an unexpected romance through co-parenting under one roof.",
+    "year": "2026",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d0ZW2r5L8Ma50gvkvSY7BZSE6fb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bHv9tTPd0dxpV2OD3WeDoZOFzPQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vFFP8pU2zkywEhBk84loUAC9SQJ.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 61,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "96162",
     "tmdbId": 96162,
     "imdbId": "tt11239552",
@@ -2892,27 +2955,6 @@
     "runTimeMinutes": 78,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "229915",
-    "tmdbId": 229915,
-    "imdbId": "tt29899652",
-    "type": "tv",
-    "title": "Night Has Come",
-    "overview": "Trapped in a deadly cursed Mafia game, the students of Yoo-il High must play the game to survive while unraveling the mysteries behind the curse.",
-    "year": "2023",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ah8TT3algh20oiQUWUgxbqX35bn.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/w5ICY18bp2i8vvXeHYL2jkuSvoD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gJLKUo5y7N4MGuASLLCAG3GuVVN.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -4033,6 +4075,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "227190",
+    "tmdbId": 227190,
+    "imdbId": "tt31187621",
+    "type": "tv",
+    "title": "Wonderful World",
+    "overview": "A mother who unfairly lost her young son, takes revenge against the perpetrator who has been forgiven by the law and heals her wounds.",
+    "year": "2024",
+    "rating": 7.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/h6sUmEotEp3gw2j0ThpTL6CdwJd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/9MoVZ6nkBJv45TlYnw3RWnxbzJk.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/JlQoNmTtP9HbY6ibsGMphX6MVj.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 73,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "284744",
     "tmdbId": 284744,
     "imdbId": "tt39012462",
@@ -4138,21 +4201,21 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "280946",
-    "tmdbId": 280946,
-    "imdbId": "tt36856846",
+    "id": "127358",
+    "tmdbId": 127358,
+    "imdbId": "tt14482296",
     "type": "tv",
-    "title": "Typhoon Family",
-    "overview": "Depicts the struggles of small and medium-sized businesses and their families who face the 1997 IMF crisis head-on.",
-    "year": "2025",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/wPbW5Ll3xNP1PT99Odh6kawkJSM.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qb9e6TO8UU1DNkiGxHHOiqNA5iF.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/o7CPRoPXTogJuiz7UcPHYzNpXC9.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 86,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
+    "title": "The Veil",
+    "overview": "Han Ji-hyuk, an NIS agent gone MIA, returns after one year to join a new team as he searches for his lost past.",
+    "year": "2021",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sGQWaBDIUoiH7pCWBfOguTdjn4J.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/oj0SCJnzIJEulOAy1TYrLbxzknq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/b9vZHgVjlsbWh8UyRV3BkAaFbua.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 68,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Mystery",
     "originCountries": [
       "KR"
     ],
@@ -4174,6 +4237,27 @@
     "runTimeMinutes": 50,
     "primaryGenre": "Drama",
     "secondaryGenre": "Mystery",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "81822",
+    "tmdbId": 81822,
+    "imdbId": "tt8801670",
+    "type": "tv",
+    "title": "The Guest",
+    "overview": "The story of a psychic, a priest, and a detective who fight unusual crimes committed by strange powers.",
+    "year": "2018",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5Y0apzo2oc0dBjDKQRZR7vjGRC7.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1uoxcWjmrJTKtzZPb5kuH8LcCnf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zAFkpCfiNbDLlYnwvzgFj0SigKO.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 80,
+    "primaryGenre": "Mystery",
+    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],
@@ -4342,48 +4426,6 @@
     "runTimeMinutes": 83,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "201852",
-    "tmdbId": 201852,
-    "imdbId": "tt22248254",
-    "type": "tv",
-    "title": "One Dollar Lawyer",
-    "overview": "Courts are not equally accessible to everyone and people lose trust in the judicial system. But here comes a lawyer with the best skills and a commission fee of just one dollar, committed to social justice and defending fundamental human rights. This extraordinary defense lawyer confronts blindfolded justice and highly paid opposing counsel for his clients' rights.",
-    "year": "2022",
-    "rating": 8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/kLmEtlcZJyk2r8UQZ6Zdmx0A13w.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lem4oW4vcI1nf0OR4DdJLoBE3h1.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pgq6xpr73UPB06E6sh7wDnAfNPC.png",
-    "certificate": "15",
-    "runTimeMinutes": 67,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "126035",
-    "tmdbId": 126035,
-    "imdbId": "tt14518284",
-    "type": "tv",
-    "title": "Nevertheless,",
-    "overview": "The intoxicating charm of a flirtatious art school classmate pulls a reluctant love cynic into a friends-with-benefits relationship.",
-    "year": "2021",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pWIcIhpQibR1eDU0As4HRZeb8EL.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cPLtnxTlFpCIyH6AkGNuGCluvY1.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/fDsFgLql4MBm3pebGfqB4L4fOWZ.png",
-    "certificate": "12",
-    "runTimeMinutes": 70,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "KR"
     ],
@@ -4838,7 +4880,7 @@
     "title": "Secret Door",
     "overview": "A re-imagining of the legendary tale of the troubled father-son relationship between King Yeongjo and his only son Prince Sado. While his father insists on a strong and centralized government, Crown Prince Sado promotes social justice and equality throughout the kingdom. Throughout eight fateful years, the strain on their relationship — both familial and political — eventually evolves into a total breakdown, ending with one of the most tragic stories in Joseon history.",
     "year": "2014",
-    "rating": 7.2,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/4XAt4Kv21qhdd6niXdLRr2kLxpl.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/75TpHbSORP8v29FLv9wxtUEOUlN.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/aBg5iRZi6aEg9Rgcpao3PkFXEj4.png",
@@ -8352,48 +8394,6 @@
     "certificate": "ALL",
     "runTimeMinutes": 18,
     "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "30735",
-    "tmdbId": 30735,
-    "imdbId": "tt3375828",
-    "type": "tv",
-    "title": "Dream",
-    "overview": "Dream is a 2009 South Korean television series that follows the lives of a sports agent and K-1 fighters. Starring Joo Jin-mo, Kim Bum and Son Dam-bi, it aired on SBS from July 27 to September 29, 2009 on Mondays and Tuesdays at 21:55 for 20 episodes.",
-    "year": "2009",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/fhvBI3paDEhAFXKPR4zNPVdlSVY.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xzKZ6wk5dCT7DjvnzbPEu9kPaIF.jpg",
-    "logoUrl": null,
-    "certificate": "15",
-    "runTimeMinutes": 60,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Romance",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "32614",
-    "tmdbId": 32614,
-    "imdbId": "tt1819921",
-    "type": "tv",
-    "title": "Prosecutor Princess",
-    "overview": "Ma Hye Ri is a woman with an excellent memory and ability to focus, which allowed her to pass the bar exam with ease. Despite her talents, she is more interested in being fashionable and dislikes hard work, so she is far from being an ideal prosecutor and has doubts about her suitability for her job. Through her conflicts with senior colleagues and struggles with difficult cases, however, Hye Ri gradually matures into a brilliant prosecutor with a sense of duty and justice.",
-    "year": "2010",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/dE1IML0dc278FDelf9dG35rMQRD.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/99cOxach9UaBVRLmK1oztEFC56d.jpg",
-    "logoUrl": null,
-    "certificate": "15",
-    "runTimeMinutes": 65,
-    "primaryGenre": "Drama",
     "secondaryGenre": "",
     "originCountries": [
       "KR"
