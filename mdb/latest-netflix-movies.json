@@ -84,27 +84,6 @@
     "originalLanguage": "it"
   },
   {
-    "id": "1780021",
-    "tmdbId": 1780021,
-    "imdbId": "tt45862036",
-    "type": "movie",
-    "title": "Another Disaster Holiday",
-    "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-    "year": "2026",
-    "rating": 3.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/vR9m2HeMrA36kkrFpr60rVOui7g.png",
-    "certificate": "PG13",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "ZA"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "1623160",
     "tmdbId": 1623160,
     "imdbId": "tt38973703",
@@ -4206,5 +4185,26 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "1272405",
+    "tmdbId": 1272405,
+    "imdbId": "tt32080771",
+    "type": "movie",
+    "title": "Kung Fu",
+    "overview": "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
+    "year": "2026",
+    "rating": 6.417,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/tdh38eHNA2AQnJdAPfDRbcSkRs4.png",
+    "certificate": "12",
+    "runTimeMinutes": 127,
+    "primaryGenre": "Action",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "TW"
+    ],
+    "originalLanguage": "zh"
   }
 ]
