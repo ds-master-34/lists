@@ -5805,12 +5805,33 @@
     "title": "Would You Marry Me?",
     "overview": "A couple who pretend to be newlyweds, find themselves developing genuine feelings for each other as they navigate their fake marriage.",
     "year": "2025",
-    "rating": 7.2,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/pfN6Ln8a6Xw23LQw0vL1YL8Kwqh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwbw9uaUyO1mUJMuhhWCttBWdVX.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/bjYcqd70Crs56bN46ARtVwYYHIG.png",
     "certificate": "U/A 16+",
     "runTimeMinutes": 72,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
+    "id": "297424",
+    "tmdbId": 297424,
+    "imdbId": "tt39453765",
+    "type": "tv",
+    "title": "Our Universe",
+    "overview": "Two in-laws forced to raise their orphaned nephew together slowly overcome their misunderstandings, finding personal growth and an unexpected romance through co-parenting under one roof.",
+    "year": "2026",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d0ZW2r5L8Ma50gvkvSY7BZSE6fb.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bHv9tTPd0dxpV2OD3WeDoZOFzPQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/vFFP8pU2zkywEhBk84loUAC9SQJ.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 61,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Drama",
     "originCountries": [
@@ -8318,6 +8339,27 @@
     "originalLanguage": "ko"
   },
   {
+    "id": "64127",
+    "tmdbId": 64127,
+    "imdbId": "tt4775200",
+    "type": "tv",
+    "title": "EXO Next Door",
+    "overview": "Ji Yeon-hee is an extremely shy, introverted 23-year-old girl with zero dating experience and a tendency to blush when talking to someone she likes. One day, four young men move into the house right next door to Yeon-hee's home, and to her surprise, they turn out to be Chanyeol, D.O, Baekhyun, and Sehun from her favorite boy band EXO, who are looking to lay low for a while. They hire her to clean their house part-time during the winter vacation and that's when Yeon-hee found out that Chanyeol was her long lost childhood friend and crush \"Chan\" and is the grandson of the house owner. As the story goes on, Yeon-hee soon becomes involved in a love triangle with Chanyeol and D.O.",
+    "year": "2015",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tLdmI6Hp4sr325NwPVHmxiA7VpC.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rzHzViGVmMAMjdcc8wTO46UdI0u.jpg",
+    "logoUrl": null,
+    "certificate": "12",
+    "runTimeMinutes": 15,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "47091",
     "tmdbId": 47091,
     "imdbId": "tt2806646",
@@ -8354,48 +8396,6 @@
     "runTimeMinutes": 60,
     "primaryGenre": "Drama",
     "secondaryGenre": "Mystery",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "215000",
-    "tmdbId": 215000,
-    "imdbId": "tt32380398",
-    "type": "tv",
-    "title": "My Sweet Mobster",
-    "overview": "Once a convict, Ji-hwan is now a successful, albeit overly cautious CEO, who has yet to experience any of life’s more enjoyable pleasures: namely falling in love. But all that changes when fate brings beloved children’s content creator Eun-ha into his life. The unlikely pair find love most unexpectedly but Eun-ha’s longtime fan, Prosecutor Hyun-woo isn’t ready to let her go without a fight.",
-    "year": "2024",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zlSvVgzBcVPx7cus93c3Amdb4py.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jLDPdyYbwjCGv54yNT3KPS3TkQk.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/trNMy9YHnOpvBxBtmpBbSpZURip.png",
-    "certificate": "15",
-    "runTimeMinutes": 63,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
-  },
-  {
-    "id": "233219",
-    "tmdbId": 233219,
-    "imdbId": "tt34622123",
-    "type": "tv",
-    "title": "ONE: High School Heroes",
-    "overview": "A former model student, pushed by domestic abuse and bullying, joins a group that stands up to school violence and defends its victims.",
-    "year": "2025",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uWK4QcYrLGITRNDvhLelm66j4Er.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6Ohfk6UG6BstEQbwqJ0JHSjHl3O.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/yuXuRIReuqyM3iY6qpB13dKWqpl.png",
-    "certificate": "15",
-    "runTimeMinutes": 49,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
     "originCountries": [
       "KR"
     ],

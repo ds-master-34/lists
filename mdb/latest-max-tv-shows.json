@@ -1,5 +1,26 @@
 [
   {
+    "id": "224377",
+    "tmdbId": 224377,
+    "imdbId": "tt13918446",
+    "type": "tv",
+    "title": "Harry Potter",
+    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yt48YkQPnutGCyCXSXkHnpRjPFM.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 63,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "305245",
     "tmdbId": 305245,
     "imdbId": "tt38961437",
@@ -355,27 +376,6 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "315610",
-    "tmdbId": 315610,
-    "imdbId": "tt41050785",
-    "type": "tv",
-    "title": "Proud",
-    "overview": "When his carefree life is upended by an unexpected family tragedy, Filip is forced to grow up or risk losing all that he has left.",
-    "year": "2026",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/8k5jU8aEQYRN2MS054OmzvVCmyd.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xVdm4eAmypUH7gwGYqPARLKSaSb.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/z3MvPoFmZFRecujPA5GzStvtvsI.png",
-    "certificate": "16",
-    "runTimeMinutes": 38,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "PL"
-    ],
-    "originalLanguage": "pl"
   },
   {
     "id": "256695",
@@ -869,7 +869,7 @@
     "title": "The Heritage",
     "overview": "In the seaside town of Hel, the death of a prominent local naval captain threatens to expose the web of lies tying his family together.",
     "year": "2025",
-    "rating": 6.2,
+    "rating": 6.1,
     "posterUrl": "https://image.tmdb.org/t/p/w500/7gEsIe3u0Py6nkQuieJq77xZ7F4.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/r1cbjlVcADjxkgSxSFEPlBXLytn.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/6kWPKGfe1IzJIQtSw6757T8OqpZ.png",

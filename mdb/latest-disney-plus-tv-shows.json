@@ -295,27 +295,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "204137",
-    "tmdbId": 204137,
-    "imdbId": "tt21057046",
-    "type": "tv",
-    "title": "The Doomies",
-    "overview": "When best friends Bobby and Romy mistakenly open up a gateway to another world, they turn their sleepy coastal town into a hotspot for terrifying creatures of doom. Roped into an epic supernatural mystery, they will cross paths with the so-called “Chosen One” and do battle with both literal and inner monsters.",
-    "year": "2026",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/zTUuiutD2Kj8lwd552uX8dzxA24.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dT7ARI93vfbP1Tf8fuVfDFMyQqE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pSjgrVQwOItiEyrpzqEtkey8E9O.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 23,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "301284",
     "tmdbId": 301284,
     "imdbId": "tt38448408",
@@ -977,7 +956,7 @@
     "title": "Would You Marry Me?",
     "overview": "A couple who pretend to be newlyweds, find themselves developing genuine feelings for each other as they navigate their fake marriage.",
     "year": "2025",
-    "rating": 7.2,
+    "rating": 7.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/pfN6Ln8a6Xw23LQw0vL1YL8Kwqh.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/gwbw9uaUyO1mUJMuhhWCttBWdVX.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/bjYcqd70Crs56bN46ARtVwYYHIG.png",
@@ -1441,7 +1420,7 @@
     "title": "Electric Bloom",
     "overview": "Follow the three members of a mega-famous pop group, Electric Bloom, as they look back and tell the story of their band and friendship, starting with the day they all met in middle school. The girls go on a journey to becoming the biggest band in the world and the best friends in the universe.",
     "year": "2025",
-    "rating": 6.8,
+    "rating": 6.7,
     "posterUrl": "https://image.tmdb.org/t/p/w500/2QZAkwZZ1SI72YD2IygwVMDSP4k.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/yJNopTE4y4kOvdC0uPCdxLaGB6j.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/sTAxfWZN1RkuMoIaA68EwRBcXnh.png",
@@ -4208,5 +4187,26 @@
       "TR"
     ],
     "originalLanguage": "tr"
+  },
+  {
+    "id": "226706",
+    "tmdbId": 226706,
+    "imdbId": "tt27896931",
+    "type": "tv",
+    "title": "The Curious Case of Natalia Grace",
+    "overview": "This stranger-than-fiction series explores the question of whether Natalia Barnett is an exploited Ukrainian child with dwarfism or a dangerous adult masquerading as a child. Featuring exclusive bombshell interviews with members of Natalia's adoptive family, relatives, friends, legal experts, and neighbors, this docuseries offers a never-before-seen glimpse into the Barnett family, Natalia's identity, Michael Barnett's October 2022 trial, as well as key insights into new theories and evidence.",
+    "year": "2023",
+    "rating": 6.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nob2INC40ytwbMnHC2bneDz9k5D.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wdZxm1K8EnW5E8yOvxXpRMPUEcq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/A9ImLcmUpqrwYpAHQV0HeecVoYC.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 42,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Documentary",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
   }
 ]
