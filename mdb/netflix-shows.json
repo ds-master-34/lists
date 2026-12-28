@@ -1,5 +1,26 @@
 [
   {
+    "id": "320759",
+    "tmdbId": 320759,
+    "imdbId": "tt39973316",
+    "type": "tv",
+    "title": "Hide and See!",
+    "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+    "year": "2026",
+    "rating": 6.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fHw37GHJmRyluBnvz4m58kgwmMm.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 52,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "TR"
+    ],
+    "originalLanguage": "tr"
+  },
+  {
     "id": "270596",
     "tmdbId": 270596,
     "imdbId": "tt31614143",
@@ -587,6 +608,28 @@
     "secondaryGenre": "Mystery",
     "originCountries": [
       "ES"
+    ],
+    "originalLanguage": "es"
+  },
+  {
+    "id": "310290",
+    "tmdbId": 310290,
+    "imdbId": "tt37158600",
+    "type": "tv",
+    "title": "My Sad Dead",
+    "overview": "A reclusive doctor with supernatural abilities faces a disruption when her young niece visits, bringing a different and more intense approach to their shared gift of communicating with spirits.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7FEUvXEgpsevAse8gNFk1h1RPRd.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gvBZ7qSCsszgUX74y8VLNw2in03.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/baCiWISZB2rb0zjzmR16pb5RZNG.svg",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 48,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "AR",
+      "CL"
     ],
     "originalLanguage": "es"
   },
@@ -6278,47 +6321,5 @@
       "EG"
     ],
     "originalLanguage": "ar"
-  },
-  {
-    "id": "225385",
-    "tmdbId": 225385,
-    "imdbId": "tt27995113",
-    "type": "tv",
-    "title": "Black Doves",
-    "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-    "year": "2024",
-    "rating": 7.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uoXtkm2P4HPPL8T3IBJ02G3hCC4.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6wpnQHsHKbW6WXMHsdxoXyFy5T.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 54,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "223447",
-    "tmdbId": 223447,
-    "imdbId": "tt27368999",
-    "type": "tv",
-    "title": "Jentry Chau vs the Underworld",
-    "overview": "As her 16th birthday approaches, a not-so-average teen rediscovers the fiery powers she's long suppressed and is forced to face her demons — literally.",
-    "year": "2024",
-    "rating": 7.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gCVwVPOajqfILlAUwKGmNwVZofb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dF5O0dEvxf95FgNMGqYnieExyrw.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/7yQDDDmWgjwWPTnzQRBbRQLbgiG.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 30,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Action & Adventure",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
