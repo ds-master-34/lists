@@ -1,5 +1,26 @@
 [
   {
+    "id": "224377",
+    "tmdbId": 224377,
+    "imdbId": "tt13918446",
+    "type": "tv",
+    "title": "Harry Potter",
+    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+    "year": "2026",
+    "rating": 7.919,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yt48YkQPnutGCyCXSXkHnpRjPFM.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 63,
+    "primaryGenre": "Sci-Fi & Fantasy",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "296244",
     "tmdbId": 296244,
     "imdbId": "tt37196475",
@@ -4190,27 +4211,6 @@
     "secondaryGenre": "Drama",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "325785",
-    "tmdbId": 325785,
-    "imdbId": "tt38990474",
-    "type": "tv",
-    "title": "Treasure & Dirt",
-    "overview": "When a headless torso is found deep inside an opal mine, Ivan Lucic and Nell Buchanan are seconded to the desolate outback mining town of Nullah where law and order is optional.",
-    "year": "2026",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/v8hb74CKH7R2fUNXqpRiME2UZBQ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8R9cO2QIdU9OFnWhXZAHqhTbEGu.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/zuqXldmH4ijoQqmYPkZE4tJLOEY.png",
-    "certificate": "M",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "AU"
     ],
     "originalLanguage": "en"
   }
