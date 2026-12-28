@@ -1,5 +1,69 @@
 [
   {
+    "id": "1567605",
+    "tmdbId": 1567605,
+    "imdbId": "tt38773219",
+    "type": "movie",
+    "title": "Ebenezer",
+    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7sOSDgy7H5tYKBw4f2kkEcATDTT.png",
+    "certificate": "PG-13",
+    "runTimeMinutes": 115,
+    "primaryGenre": "Fantasy",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US",
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1300968",
+    "tmdbId": 1300968,
+    "imdbId": "tt32558705",
+    "type": "movie",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/saubzsVS7BhgYx67CasOAl4r83t.png",
+    "certificate": "U/A 16+",
+    "runTimeMinutes": 159,
+    "primaryGenre": "Science Fiction",
+    "secondaryGenre": "Action",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1248832",
+    "tmdbId": 1248832,
+    "imdbId": "tt31450459",
+    "type": "movie",
+    "title": "Digger",
+    "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+    "year": "2026",
+    "rating": 7.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/yihRNwM4YjIaDHGd3K9pHCfJweo.png",
+    "certificate": "A",
+    "runTimeMinutes": 129,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1562642",
     "tmdbId": 1562642,
     "imdbId": "tt38686316",
@@ -2844,70 +2908,6 @@
     "secondaryGenre": "Drama",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1137844",
-    "tmdbId": 1137844,
-    "imdbId": "tt28014327",
-    "type": "movie",
-    "title": "Mayday",
-    "overview": "When a U.S. Navy pilot on a top-secret mission during the Cold War gets trapped behind enemy lines, his only chance at survival is to form an alliance with an eccentric ex-KGB agent.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/pGv2k86yKzO4viRfKvRlYbbedQ2.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 111,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1386315",
-    "tmdbId": 1386315,
-    "imdbId": "tt34564059",
-    "type": "movie",
-    "title": "The Runner",
-    "overview": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
-    "year": "2026",
-    "rating": 4.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/jzBWExXacS33rMQ2zLBrqIVweyG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/L3ZBm0slDHruUcZ4dgkvWHh0rq.png",
-    "certificate": "PG-13",
-    "runTimeMinutes": 86,
-    "primaryGenre": "Thriller",
-    "secondaryGenre": "Action",
-    "originCountries": [
-      "GB",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1742458",
-    "tmdbId": 1742458,
-    "imdbId": "tt38907741",
-    "type": "movie",
-    "title": "Confinement",
-    "overview": "Pregnant and recently widowed, Stella is taken in by her late husband’s estranged family. But beneath their generosity lies something deeply unsettling, leaving Stella fighting for her life as their obsession with her unborn child turns deadly.",
-    "year": "2026",
-    "rating": 4.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jYAwtOIZ8L6hwmcsErWMHk9aKYu.png",
-    "certificate": "R",
-    "runTimeMinutes": 92,
-    "primaryGenre": "Thriller",
-    "secondaryGenre": "Horror",
-    "originCountries": [
-      "GB"
     ],
     "originalLanguage": "en"
   }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "1827575",
+    "tmdbId": 1827575,
+    "imdbId": "tt51227859",
+    "type": "movie",
+    "title": "Untold: One Giant Upset",
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "year": "2026",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/eEHzyly6Vzl82KOWr0IMK96QvvQ.jpg",
+    "logoUrl": null,
+    "certificate": "12",
+    "runTimeMinutes": 92,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1831555",
     "tmdbId": 1831555,
     "imdbId": "tt51547873",
@@ -4185,26 +4206,5 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "1272405",
-    "tmdbId": 1272405,
-    "imdbId": "tt32080771",
-    "type": "movie",
-    "title": "Kung Fu",
-    "overview": "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
-    "year": "2026",
-    "rating": 5.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tdh38eHNA2AQnJdAPfDRbcSkRs4.png",
-    "certificate": "12",
-    "runTimeMinutes": 127,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "TW"
-    ],
-    "originalLanguage": "zh"
   }
 ]
