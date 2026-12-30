@@ -1346,6 +1346,27 @@
     "originalLanguage": "ja"
   },
   {
+    "id": "279379",
+    "tmdbId": 279379,
+    "imdbId": "tt34998832",
+    "type": "tv",
+    "title": "The Curious Case of...",
+    "overview": "Take a deep dive into real-life scandals, exposing bizarre secrets, shattered lives, and twisted motives. Led by Beth Karas, each gripping story uncovers deceit, greed, and manipulation, proving truth is far more chilling than fiction.",
+    "year": "2025",
+    "rating": 7.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hcaR5QJRW11R7rtUySBHMY2qi0h.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/l4ccONzoHm1KicygrMluuO25y1K.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/sYQNGxiOHOUFq2RG8VqCSTWnptc.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Documentary",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "250307",
     "tmdbId": 250307,
     "imdbId": "tt31938062",
@@ -4183,27 +4204,6 @@
     "secondaryGenre": "Sci-Fi & Fantasy",
     "originCountries": [
       "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "96323",
-    "tmdbId": 96323,
-    "imdbId": "tt16986646",
-    "type": "tv",
-    "title": "The Green Planet",
-    "overview": "This documentary series about plants is the first immersive portrayal of an unseen, inter-connected world, full of remarkable new behaviour, emotional stories and surprising heroes in the plant world. Planet Earth from the perspective of plants.",
-    "year": "2022",
-    "rating": 9.1,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/vmdPMlNQIWf7R7sjYTVmnNgcucf.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/yEpS6lVOdUMUO7U3tSLZ8wiGhKT.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/r71kGlNfZN4J8ueeVefTax8RG2U.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 58,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "",
-    "originCountries": [
-      "GB"
     ],
     "originalLanguage": "en"
   }
