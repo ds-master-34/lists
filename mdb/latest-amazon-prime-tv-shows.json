@@ -2723,6 +2723,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "244814",
+    "tmdbId": 244814,
+    "imdbId": "tt31100088",
+    "type": "tv",
+    "title": "The Silent Service",
+    "overview": "An MSDF submarine collides with a U.S. nuclear submarine, crushing all 76 people on board, including its CO, Shiro Kaieda. However, the crew survives. The accident is a cover story to get the MSDF submarine's crew on board the Seabat, a nuclear submarine secretly built by the Japanese and U.S. governments. However, Kaieda loads the Seabat with nuclear missiles and suddenly mutinies and flees.",
+    "year": "2024",
+    "rating": 6.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4TZa3muX3y0BSVmtdI4iU3vOKIl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/Aj2xk03XSszpaKykfVcpxhrVbZy.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/jydc9XT75ooZUQ4DyEizS7aBIr9.png",
+    "certificate": "PG13",
+    "runTimeMinutes": 57,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "War & Politics",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
+  },
+  {
     "id": "118642",
     "tmdbId": 118642,
     "imdbId": "tt14044212",
@@ -4194,26 +4215,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "112581",
-    "tmdbId": 112581,
-    "imdbId": "tt14273790",
-    "type": "tv",
-    "title": "The Rig",
-    "overview": "When the crew of the Kinloch Bravo find themselves cut off from all communication with the Scottish mainland by a mysterious fog, they must fight to find a way home whilst managing environmental pressures, mounting paranoia and rising tensions. But as the threat facing them reveals itself to be something beyond their wildest imagination, the divided crew must form an alliance to ensure survival.",
-    "year": "2023",
-    "rating": 6.585,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/o8KxvfdpSVCP53d4S6a4DPHOqNh.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bGMLZoRtfIY0OxtCOpZiwkUzeQl.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uUhXgQAJOHJhrSqVuS6kvFHa4RV.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 55,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   }
 ]
