@@ -21,6 +21,27 @@
     "originalLanguage": "tr"
   },
   {
+    "id": "256726",
+    "tmdbId": 256726,
+    "imdbId": "tt35685457",
+    "type": "tv",
+    "title": "Tantara",
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+    "year": "2026",
+    "rating": 8.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 61,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "270596",
     "tmdbId": 270596,
     "imdbId": "tt31614143",
@@ -6300,26 +6321,5 @@
       "EG"
     ],
     "originalLanguage": "ar"
-  },
-  {
-    "id": "225385",
-    "tmdbId": 225385,
-    "imdbId": "tt27995113",
-    "type": "tv",
-    "title": "Black Doves",
-    "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-    "year": "2024",
-    "rating": 7.076,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gDhD19ZXs1JzyWT642h5t365pLz.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 54,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "GB"
-    ],
-    "originalLanguage": "en"
   }
 ]
