@@ -238,7 +238,7 @@
     "title": "Who Killed the Banker's Widow?",
     "overview": "The crime scene is a car wash — that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
     "year": "2026",
-    "rating": 5.2,
+    "rating": 5.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/3eLdlbmOsICgnik50gPzHdstp5V.png",
@@ -847,7 +847,7 @@
     "title": "You, Me, Us",
     "overview": "A couple faces the difficult path to adoption, determined to become parents despite their complex vulnerabilities.",
     "year": "2026",
-    "rating": 6.4,
+    "rating": 6.3,
     "posterUrl": "https://image.tmdb.org/t/p/w500/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/9uU3523A14KJ90Jr8pQx0NGGIgb.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/rdXOJM4FUgNxlVoMqFs64SagHCO.png",
@@ -1111,6 +1111,27 @@
       "SA"
     ],
     "originalLanguage": "ar"
+  },
+  {
+    "id": "1748404",
+    "tmdbId": 1748404,
+    "imdbId": "tt44112032",
+    "type": "movie",
+    "title": "Always Yours, Never Mine",
+    "overview": "Across thirty years, several almosts, and timing that is never quite right, two people keep crossing paths – always on the verge of being together, but never quite making it.",
+    "year": "2026",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sDAbgrVhhdQxkPQwtBWpGhVtJ5b.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/b30BEsc6z7sni9AtkHAL1WuxkYP.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/loUrAUnzeiVpghyzX0sSPHxbKZl.png",
+    "certificate": "NR",
+    "runTimeMinutes": 115,
+    "primaryGenre": "Romance",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "PH"
+    ],
+    "originalLanguage": "tl"
   },
   {
     "id": "1758536",
@@ -4185,26 +4206,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "1426964",
-    "tmdbId": 1426964,
-    "imdbId": "tt39369643",
-    "type": "movie",
-    "title": "State of Fear",
-    "overview": "As São Paulo erupts in an unprecedented wave of violence, a lawyer with underworld ties must strike a deal with the police to rescue her kidnapped niece.",
-    "year": "2026",
-    "rating": 4.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/3Eaqedg8MAlnP51GYY8MCSIdTnV.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/1Xdsq7U7bvJJd2X7Jg4qNaKVkYO.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/cPDjPWNs5fVWwZHahXAcIYLHmUA.png",
-    "certificate": "U/A 16+",
-    "runTimeMinutes": 103,
-    "primaryGenre": "Action",
-    "secondaryGenre": "Thriller",
-    "originCountries": [
-      "BR"
-    ],
-    "originalLanguage": "pt"
   }
 ]
