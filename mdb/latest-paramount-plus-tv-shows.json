@@ -1471,6 +1471,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "133174",
+    "tmdbId": 133174,
+    "imdbId": "tt14321632",
+    "type": "tv",
+    "title": "All the Queen's Men",
+    "overview": "Marilyn \"Madam\" DeVille is at the top of her game in the Atlanta nightclub industry, and she won't let anyone or anything stand her in way as she rules a crew of male exotic dancers.",
+    "year": "2021",
+    "rating": 6.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4KeqUHmW16bBVYLGQnPSh01cmRM.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 50,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "119243",
     "tmdbId": 119243,
     "imdbId": "tt13657062",
@@ -2693,6 +2714,28 @@
     "originalLanguage": "en"
   },
   {
+    "id": "64198",
+    "tmdbId": 64198,
+    "imdbId": "tt4458594",
+    "type": "tv",
+    "title": "Blaze and the Monster Machines",
+    "overview": "AJ is an 8-year-old techie who drives monster-truck Blaze, the top racer in Axle City. The two go on adventures that have them taking on problems involving science and math. Many predicaments they face are caused by Blaze's rival, Crusher, a tractor-trailer that will do anything to beat other vehicles to the finish line. The animated series is billed as the first TV show for preschoolers to comprehensively cover areas of science, technology, engineering and math. Each episode introduces different STEM concepts, including buoyancy and trajectory.",
+    "year": "2014",
+    "rating": 5.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/aW0PfdOZyf9JVh06Nee6DBikhjw.png",
+    "certificate": "TV-Y",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Kids",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "CA",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "61418",
     "tmdbId": 61418,
     "imdbId": "tt3566726",
@@ -3360,6 +3403,27 @@
     "runTimeMinutes": 43,
     "primaryGenre": "Crime",
     "secondaryGenre": "Drama",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "39107",
+    "tmdbId": 39107,
+    "imdbId": "tt0965404",
+    "type": "tv",
+    "title": "Bubble Guppies",
+    "overview": "The adventures of seven fish-tailed kids- Molly, Gil, Oona, Deema, Nonny, Goby, and Zooli!",
+    "year": "2011",
+    "rating": 6.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mxZOTFDGsvQ7YD2zxWrWVInqBxw.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/rtcczrybvkMYid4KkqPPLB9GHlY.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4Kmla583yoD5dD3NOTZ0vnKafKA.png",
+    "certificate": "TV-Y",
+    "runTimeMinutes": 25,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Family",
     "originCountries": [
       "US"
     ],
@@ -4123,69 +4187,6 @@
     "secondaryGenre": "Kids",
     "originCountries": [
       "KR",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "130",
-    "tmdbId": 130,
-    "imdbId": "tt0387714",
-    "type": "tv",
-    "title": "All Grown Up!",
-    "overview": "The former \"Rugrats\" tots now face preteen issues and dilemmas.",
-    "year": "2003",
-    "rating": 5.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/e950CuuRk3MdRytXJ9cE905QrLS.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GMQBGCiDUOKAsJeldusezidedt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/rPX1sq5UwgIhyUTQqWYmm3BwAlZ.png",
-    "certificate": "TV-Y7",
-    "runTimeMinutes": 23,
-    "primaryGenre": "Animation",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2284",
-    "tmdbId": 2284,
-    "imdbId": "tt0318913",
-    "type": "tv",
-    "title": "Teenage Mutant Ninja Turtles",
-    "overview": "When four pet turtles were bathed in alien ooze, they began to mutate and became the Teenage Mutant Ninja Turtles. Raised in New York City sewers by their foster father and wise sensei, Master Splinter, Leonardo, Michelangelo, Donatello, and Raphael wage war against crime. Led by Master Splinter, the four turtles learn the ancient martial art of Ninjitsu, mastering skills of stealth, weapons, and fighting. They stop evildoers in all forms, whether barbaric gangs, lowlife crooks, deranged cyborgs, or even the crime syndicate The Foot, led by their archrival, The Shredder.",
-    "year": "2003",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6xqMp5UfKUlYPSjwJ6jzRFxG5qR.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4BtFgLXJzwWsc3eB3LvodpPmJPw.png",
-    "certificate": "TV-Y7",
-    "runTimeMinutes": 21,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Animation",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1620",
-    "tmdbId": 1620,
-    "imdbId": "tt0313043",
-    "type": "tv",
-    "title": "CSI: Miami",
-    "overview": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second.",
-    "year": "2002",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhG1XJ1fubbZkLnoBAxNrzzGXOg.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gnThzFN5qgTW3vKLl5mVlqRBQ5T.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"
