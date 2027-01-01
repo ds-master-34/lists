@@ -1,5 +1,26 @@
 [
   {
+    "id": "1720486",
+    "tmdbId": 1720486,
+    "imdbId": "tt43621069",
+    "type": "movie",
+    "title": "Lilo & Scratch",
+    "overview": "Stitch is tasked with looking after Scratch, a cat Lilo has found, but Scratch has more similarities with Stitch than meets the eye.",
+    "year": "2026",
+    "rating": 7.1,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xCpiWEUyP7bXDwvGj67He77kfTG.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/zdMjdqYGgG0EbiB5Kmb5WlwYy6.png",
+    "certificate": "PG",
+    "runTimeMinutes": 6,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1400336",
     "tmdbId": 1400336,
     "imdbId": "tt34966140",
