@@ -21,6 +21,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "331137",
+    "tmdbId": 331137,
+    "imdbId": "tt39000125",
+    "type": "tv",
+    "title": "The Secret Diary of Adrian Mole Aged 13¾",
+    "overview": "It’s New Year’s Day 1981 and teenage Adrian Mole starts his uniquely funny diary about family life and being a teenager before the advent of mobile phones and social media.",
+    "year": "2026",
+    "rating": 5.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rbTCNqVgjANoFfsDjDawEwewfJO.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gXsRkaKRNACNSUwzYRkA4aDSfYK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oQG9UBBREvTF8KcUPtvGq8vXn4l.png",
+    "certificate": "",
+    "runTimeMinutes": 29,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "305520",
     "tmdbId": 305520,
     "imdbId": "tt38935871",
@@ -839,6 +860,27 @@
     "secondaryGenre": "Drama",
     "originCountries": [
       "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "338904",
+    "tmdbId": 338904,
+    "imdbId": "tt21236532",
+    "type": "tv",
+    "title": "The Galway Bay Murders",
+    "overview": "An NYPD detective arrives in Galway on an exchange with the Gardaí, and investigates the death of a climate activist, unearthing a more convoluted truth and her own buried trauma.",
+    "year": "2026",
+    "rating": 5.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xwH6XFIpKV8P8a5psd2IqsEJ8Uv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/nLOLG2uJpjePRp4TRcy0q0vl2UQ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/7fapAuRuu0OWxeQQcZvRp5ODT5X.png",
+    "certificate": "",
+    "runTimeMinutes": 49,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "IE"
     ],
     "originalLanguage": "en"
   },
@@ -4171,47 +4213,5 @@
       "MX"
     ],
     "originalLanguage": "es"
-  },
-  {
-    "id": "281281",
-    "tmdbId": 281281,
-    "imdbId": "tt35495063",
-    "type": "tv",
-    "title": "Elite Force",
-    "overview": "After an unprecedented attack on his unit, a high-ranking officer set to leave the field leads a perilous mission that forces him to confront his past.",
-    "year": "2026",
-    "rating": 6.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ymjYmuHG4Af93fcoF0NKwx9Rovb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/tMpfa73LmKpeZ3Fix1QmFGIUrKI.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/3t431Q0O1o8Yq81DzBNHaftC4S2.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 48,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "FR"
-    ],
-    "originalLanguage": "fr"
-  },
-  {
-    "id": "277640",
-    "tmdbId": 277640,
-    "imdbId": "tt34688214",
-    "type": "tv",
-    "title": "Pompeii: Out of Time with Tom Hiddleston",
-    "overview": "A historical exploration about the eruption of Vesuvius in 79 A.D. and the preserved Roman city it left behind.",
-    "year": "2026",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/qnOYQ6uqxj5HEuXtVf1vSZicok.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/x5OMugUeHZ1TvxXMu2yFz7sYSa3.png",
-    "certificate": "TV-PG",
-    "runTimeMinutes": 47,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
