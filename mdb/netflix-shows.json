@@ -2972,6 +2972,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "296520",
+    "tmdbId": 296520,
+    "imdbId": "tt38856763",
+    "type": "tv",
+    "title": "Cooper & Fry",
+    "overview": "Set in the mystery-shrouded Peak District, the series follows two mismatched young detectives: affable local Ben Cooper and guarded newcomer Diane Fry. Thrown together to investigate a string of mysterious deaths they must learn to work together to get results. As their personal lives begin to intertwine, a unique friendship begins to form... but it won't always be easy.",
+    "year": "2025",
+    "rating": 7.107,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/frDntanA2DMcNppQYBY5NfHmMM2.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kgWPwLlDW6Ay8f4jvwybZKA0L9A.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/skb0NvP5KQy7wSNWSpI1371JBmc.png",
+    "certificate": "",
+    "runTimeMinutes": 94,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "GB"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "274979",
     "tmdbId": 274979,
     "imdbId": "tt34231642",
@@ -6300,26 +6321,5 @@
       "US"
     ],
     "originalLanguage": "en"
-  },
-  {
-    "id": "246496",
-    "tmdbId": 246496,
-    "imdbId": "tt31106358",
-    "type": "tv",
-    "title": "Echoes of the Past",
-    "overview": "Accused of his sister's murder, Yehia is fiercely determined to seek vengeance and unmask the true perpetrator.",
-    "year": "2024",
-    "rating": 6.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/f1alpxrEE6lFfrXVtQapwFxOfsU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lcTwCXIoNr6J9rJeGy4uuOp9Uns.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/sjNL3NFM6fv2ldxgyQsuG11T4dA.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 34,
-    "primaryGenre": "Mystery",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "EG"
-    ],
-    "originalLanguage": "ar"
   }
 ]
