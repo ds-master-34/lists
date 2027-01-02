@@ -295,6 +295,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "204137",
+    "tmdbId": 204137,
+    "imdbId": "tt21057046",
+    "type": "tv",
+    "title": "The Doomies",
+    "overview": "When best friends Bobby and Romy mistakenly open up a gateway to another world, they turn their sleepy coastal town into a hotspot for terrifying creatures of doom. Roped into an epic supernatural mystery, they will cross paths with the so-called “Chosen One” and do battle with both literal and inner monsters.",
+    "year": "2026",
+    "rating": 8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zTUuiutD2Kj8lwd552uX8dzxA24.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dT7ARI93vfbP1Tf8fuVfDFMyQqE.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/pSjgrVQwOItiEyrpzqEtkey8E9O.png",
+    "certificate": "TV-PG",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Sci-Fi & Fantasy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "301284",
     "tmdbId": 301284,
     "imdbId": "tt38448408",
@@ -1012,27 +1033,6 @@
     "originalLanguage": "es"
   },
   {
-    "id": "247168",
-    "tmdbId": 247168,
-    "imdbId": "tt31449991",
-    "type": "tv",
-    "title": "Chad Powers",
-    "overview": "Eight years after an unforgivable mistake nukes his promising college football career, hotshot quarterback Russ Holliday tries to resurrect his dreams by disguising himself as Chad Powers - a talented oddball who walks on to the struggling South Georgia Catfish.",
-    "year": "2025",
-    "rating": 7.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/aXetUcD4wfalCj90QmT6kSvwO6D.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r7uH0Wa7rzHyK83XQpxRZVH76u7.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/wKidD9vnnlrzer87unYXvFNeE3Z.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 37,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "295755",
     "tmdbId": 295755,
     "imdbId": "tt37542748",
@@ -1303,6 +1303,27 @@
     "secondaryGenre": "Crime",
     "originCountries": [
       "GB",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "294862",
+    "tmdbId": 294862,
+    "imdbId": "tt37458027",
+    "type": "tv",
+    "title": "Hurricane Katrina: Race Against Time",
+    "overview": "Offers the most intimate and profound exploration into the wide-ranging impacts of the Hurricane Katrina disaster to date. Weaving together critical moments of the crisis and the past events that precipitated it, the series delivers an unparalleled, emotionally raw examination of the storm’s personal, political and societal fallout.",
+    "year": "2025",
+    "rating": 5.7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/o1wXiQvxCCZXvhQZaADaSumhVYv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6xaB8qT8IiEvOSgmJ8JPzLE9IxV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/qcixVzJOqM7pzTzDxM85hW7C02P.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"
@@ -3789,6 +3810,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "230228",
+    "tmdbId": 230228,
+    "imdbId": "tt29306658",
+    "type": "tv",
+    "title": "JFK: One Day in America",
+    "overview": "On the 22nd of November 1963, the President of the United States of America, John F. Kennedy, was assassinated. For the 60th anniversary, this series takes us into the day almost in real-time. Across three episodes, what unfolds is a presidential assassination, a full-scale manhunt, a murder of a policeman, and the killing of the assassin. Giving insight into the multiple perspectives of a day in a brand-new way that will cut through the clutter and appeal to audiences around the world.",
+    "year": "2023",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zW0JsmG8o8RA8BanKWa1c64cT8H.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/dc5ADwN2cz0JZph0KFto60JzPNZ.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/wnHtqW5P5qtDfc6NaWrkSHoIgjk.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 45,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "230225",
     "tmdbId": 230225,
     "imdbId": "tt15475330",
@@ -4165,47 +4207,5 @@
       "KR"
     ],
     "originalLanguage": "ko"
-  },
-  {
-    "id": "114472",
-    "tmdbId": 114472,
-    "imdbId": "tt13157618",
-    "type": "tv",
-    "title": "Secret Invasion",
-    "overview": "Nick Fury and Talos discover a faction of shapeshifting Skrulls who have been infiltrating Earth for years.",
-    "year": "2023",
-    "rating": 5.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/3rINdUPSy9AklJg74jWHOyUXuZd.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6mOK9j99OFlxGc3ird2jWUeUha9.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/qVjHrEd3g2mYkOx5GuAlbE1pImV.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 36,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "226675",
-    "tmdbId": 226675,
-    "imdbId": "tt21308714",
-    "type": "tv",
-    "title": "The Search",
-    "overview": "Nisan, an unhappy, sick, lost woman trapped in the hustle of city life, discovers a shady cult in her search for her friend who disappeared after a healing session they attended together. Despite all her doubts, Nisan can't turn a blind eye to the cult's promises, and follows a mysterious man, Tufan, into an adventure full of unknowns.",
-    "year": "2023",
-    "rating": 4.5,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/h7rFo3iJa47HmqjkcawMsAJGb0Q.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/FwDq4ZDYzO7Od62bVo1YJNy4dv.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/41AanBuWl8INt5ZYpXqRn0KkfNQ.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 57,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
-    "originCountries": [
-      "TR"
-    ],
-    "originalLanguage": "tr"
   }
 ]
