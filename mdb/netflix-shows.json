@@ -63,6 +63,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "338215",
+    "tmdbId": 338215,
+    "imdbId": "tt38681839",
+    "type": "tv",
+    "title": "The Riot",
+    "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+    "year": "2026",
+    "rating": 7.292,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 54,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
+    "id": "336108",
+    "tmdbId": 336108,
+    "imdbId": "tt52075430",
+    "type": "tv",
+    "title": "Grifters",
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "year": "2026",
+    "rating": 7.691,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/lZzdHFrZiExhcKGWLMOjQt3k5Nq.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/alirgrIH5ye9PL49Na2nLy2Xjol.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 56,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Crime",
+    "originCountries": [
+      "BR"
+    ],
+    "originalLanguage": "pt"
+  },
+  {
     "id": "233732",
     "tmdbId": 233732,
     "imdbId": "tt28756872",
@@ -1306,6 +1348,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "324115",
+    "tmdbId": 324115,
+    "imdbId": "tt39749708",
+    "type": "tv",
+    "title": "The Evil Lawyer",
+    "overview": "When a young attorney is accused of murdering a police officer's son, he teams up with the \"Evil Lawyer\" to exploit loopholes and prove his innocence.",
+    "year": "2026",
+    "rating": 7.235,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/srwzPdGdkCdDzmhBpNoOGwNrBNf.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/gC6NyZkkyxwzip33k6XJ5ngP0dy.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/boFWJTWGQLmQPvqxA5sNWw91O0E.png",
+    "certificate": "A",
+    "runTimeMinutes": 67,
+    "primaryGenre": "Crime",
+    "secondaryGenre": "Drama",
+    "originCountries": [
+      "TH"
+    ],
+    "originalLanguage": "th"
   },
   {
     "id": "312493",
@@ -6258,68 +6321,5 @@
       "NO"
     ],
     "originalLanguage": "no"
-  },
-  {
-    "id": "241112",
-    "tmdbId": 241112,
-    "imdbId": "tt19891306",
-    "type": "tv",
-    "title": "No Good Deed",
-    "overview": "The sale of Paul and Lydia's picture-perfect LA home forces them to face painful family secrets — and hide them from prying eyes and cutthroat buyers.",
-    "year": "2024",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4DHRgkvn8nY5yWBcFIu0urJr6bU.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/4VKhaoO1rhPBVG2iTyFpyipmryG.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ypAMENFJdajpwitMua0wdmpTgGx.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 39,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "207333",
-    "tmdbId": 207333,
-    "imdbId": "tt9892936",
-    "type": "tv",
-    "title": "One Hundred Years of Solitude",
-    "overview": "In the mythical town Macondo, seven generations of the Buendía family navigate love, oblivion and the inescapability of their past — and their fate.",
-    "year": "2024",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9zrvktj9JYQwQxZD4lAySfcYlmI.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6vGU2nX4NlqoaKH6WlaVRsOJD2k.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 103,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "CO"
-    ],
-    "originalLanguage": "es"
-  },
-  {
-    "id": "277789",
-    "tmdbId": 277789,
-    "imdbId": "tt34682275",
-    "type": "tv",
-    "title": "The Kings of Tupelo: A Southern Crime Saga",
-    "overview": "An Elvis impersonator's conspiracy theory sets off a feud that spirals into an attempted presidential assassination.",
-    "year": "2024",
-    "rating": 6.6,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gsAMK2p6hzEvxQLHgkj0AGyl6RR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/s1NqerQGfvcUX6848PVAjwCmpk4.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/uF8rYvKwmiLsMWhXxMPkQvFR8Pj.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 75,
-    "primaryGenre": "Documentary",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]
