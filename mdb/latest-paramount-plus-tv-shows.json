@@ -420,6 +420,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "286170",
+    "tmdbId": 286170,
+    "imdbId": "tt36122656",
+    "type": "tv",
+    "title": "Wylde Pak",
+    "overview": "Lily and Jack are half-siblings thrown together for a summer who must learn how to navigate their new family dynamic while also helping with the Wylde Pak family's chaotic pet grooming business.",
+    "year": "2025",
+    "rating": 7.8,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jnrR6NqTxyNHARpth1glmA37vAo.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/asUoYapHJK4ndaH1Znj8ifzqt8X.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fGp6OPZgrlt7juITYEbF6uZpzwc.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 22,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "256585",
     "tmdbId": 256585,
     "imdbId": "tt32591211",
@@ -1156,27 +1177,6 @@
     "originalLanguage": "ko"
   },
   {
-    "id": "201877",
-    "tmdbId": 201877,
-    "imdbId": "tt16373746",
-    "type": "tv",
-    "title": "Walker Independence",
-    "overview": "Set in the late 1800s, this origin story follows Abby Walker, an affluent Bostonian whose husband is murdered before her eyes while on their journey out West, as she crosses paths with Hoyt Rawlins, a lovable rogue in search of purpose. Abby and Hoyt's journey takes them to Independence, Texas, a small town with a big future.",
-    "year": "2022",
-    "rating": 6.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/cxEg97JnsXNvNA33zR4cbZ0FJiX.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/y8i5wJw8Y1e5J6ccszNicSTByfj.png",
-    "certificate": "16",
-    "runTimeMinutes": 42,
-    "primaryGenre": "Western",
-    "secondaryGenre": "Crime",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "131532",
     "tmdbId": 131532,
     "imdbId": "tt14118188",
@@ -1423,69 +1423,6 @@
     "runTimeMinutes": 43,
     "primaryGenre": "Crime",
     "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "121658",
-    "tmdbId": 121658,
-    "imdbId": "tt14449470",
-    "type": "tv",
-    "title": "FBI: International",
-    "overview": "Follows the elite agents of the FBI's International Fly Team headquartered in Budapest as they travel the world with the mission of protecting Americans wherever they may be.",
-    "year": "2021",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1Ublm6D8zmqMroqrXkn3Fgd353q.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8JtKCIBzf3AYbsxBFSL74NoGH2u.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/a82550ZgeyuMY2jPSgaMGpJnvLu.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "124271",
-    "tmdbId": 124271,
-    "imdbId": "tt14218674",
-    "type": "tv",
-    "title": "NCIS: Hawaiʻi",
-    "overview": "Jane Tennant, the first female Special Agent in Charge of NCIS Pearl Harbor, and her unwavering team of specialists balance duty to family and country while investigating high-stakes crimes involving military personnel, national security and the mysteries of the sun-drenched island paradise itself.",
-    "year": "2021",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4R8xtDx2ge0GjEOnEwoR8V8X82q.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5j8IF8gWOTw2WgxYYvrAlGf9eJ6.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/6fqcWYqRmd40qYPhxcEmFArwEyg.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 44,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "133174",
-    "tmdbId": 133174,
-    "imdbId": "tt14321632",
-    "type": "tv",
-    "title": "All the Queen's Men",
-    "overview": "Marilyn \"Madam\" DeVille is at the top of her game in the Atlanta nightclub industry, and she won't let anyone or anything stand her in way as she rules a crew of male exotic dancers.",
-    "year": "2021",
-    "rating": 6.7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/4KeqUHmW16bBVYLGQnPSh01cmRM.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 50,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
@@ -1744,6 +1681,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "88947",
+    "tmdbId": 88947,
+    "imdbId": "tt8680948",
+    "type": "tv",
+    "title": "68 Whiskey",
+    "overview": "A dark comedy following a multicultural mix of men and women deployed as Army medics to a forward operating base in Afghanistan nicknamed “The Orphanage.” Together, they endure a dangerous and Kafkaesque world that leads to self-destructive appetites, outrageous behavior, intense camaraderie and occasionally, a profound sense of purpose.",
+    "year": "2020",
+    "rating": 6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3GoIajCpIUGLAFd3oCCSIoxpSU0.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/22qt8bbhbKvK4d7g96NkHz9KLGK.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/bHt0Nl3G6Kb1Dv6uanIIxCjOfHx.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 38,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "94372",
     "tmdbId": 94372,
     "imdbId": "tt9742936",
@@ -1865,27 +1823,6 @@
     "runTimeMinutes": 33,
     "primaryGenre": "Comedy",
     "secondaryGenre": "",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "88118",
-    "tmdbId": 88118,
-    "imdbId": "tt7712598",
-    "type": "tv",
-    "title": "Blood & Treasure",
-    "overview": "An antiquities expert teams up with an art thief to catch a terrorist who funds his attacks using stolen artifacts.",
-    "year": "2019",
-    "rating": 6.8,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/xbWqfPKBhqOZQEGq7HdDkX0Bjib.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/moexCQW5OchsmUL7mpSC2GhdmPT.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/tHAXYIyBHdW5JII2y3kmS3YOeuD.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "US"
     ],
@@ -2884,27 +2821,6 @@
     "originalLanguage": "en"
   },
   {
-    "id": "60839",
-    "tmdbId": 60839,
-    "imdbId": "tt2578560",
-    "type": "tv",
-    "title": "Broad City",
-    "overview": "Broad City follows two women throughout their daily lives in New York City, making the smallest and mundane events hysterical and disturbing to watch all at the same time.",
-    "year": "2014",
-    "rating": 8.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/fRu9zQFdWHjEVyHwnIYqm0LRoKA.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/r0Fx0BJn71eJLYGvojcgHRec2Lx.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/ara8E8GehYnCUoK9pUEAducauiV.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 25,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
     "id": "60998",
     "tmdbId": 60998,
     "imdbId": "tt3443274",
@@ -2920,27 +2836,6 @@
     "runTimeMinutes": 30,
     "primaryGenre": "Comedy",
     "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "48865",
-    "tmdbId": 48865,
-    "imdbId": "tt2710394",
-    "type": "tv",
-    "title": "Reign",
-    "overview": "Mary, Queen of Scots, faces political and sexual intrigue in the treacherous world of the French court.",
-    "year": "2013",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/epNfFs0gPyrpekecpzyX0XTkZgI.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/psWVLZDfiCA4qqoKaN2fpnzkNDs.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/aMFqFun1UjI88gMdmSC6IC7BXrX.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 42,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "",
     "originCountries": [
       "US"
     ],
@@ -3136,6 +3031,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "57607",
+    "tmdbId": 57607,
+    "imdbId": "tt1981538",
+    "type": "tv",
+    "title": "Kroll Show",
+    "overview": "Kroll Show is an American sketch comedy television series created by and starring comedian Nick Kroll.",
+    "year": "2013",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ge6QB1aUrOxWawe0ZsVfBdp9zNy.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7itt3K5Hq7UvKeNrzniLCC4DdKB.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/uKgvpdfjQHKOYJ0DPoUGjbCBBdu.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 21,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "59500",
     "tmdbId": 59500,
     "imdbId": "tt2382108",
@@ -3151,27 +3067,6 @@
     "runTimeMinutes": 20,
     "primaryGenre": "Family",
     "secondaryGenre": "Comedy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "1415",
-    "tmdbId": 1415,
-    "imdbId": "tt2191671",
-    "type": "tv",
-    "title": "Elementary",
-    "overview": "A modern-day drama about a crime-solving duo that cracks the NYPD's most impossible cases. Following his fall from grace in London and a stint in rehab, eccentric Sherlock escapes to Manhattan where his wealthy father forces him to live with his worst nightmare - a sober companion, Dr. Watson.",
-    "year": "2012",
-    "rating": 7.9,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/gk8BeMlC1ESfbNckbmYUtOUpwGF.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
     "originCountries": [
       "US"
     ],
@@ -3319,6 +3214,27 @@
     "runTimeMinutes": 42,
     "primaryGenre": "Drama",
     "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "39898",
+    "tmdbId": 39898,
+    "imdbId": "tt1545214",
+    "type": "tv",
+    "title": "Kung Fu Panda: Legends of Awesomeness",
+    "overview": "Now living in his permanent home at the Jade Palace with the rest of the Furious Five, Po the Panda trains, battles, learns, teaches, stumbles, gabs and \"geeks out\" as the newest hero in the Valley of Peace.",
+    "year": "2011",
+    "rating": 7,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rkq5Jt7boR5v65bDbELHz3DW7sv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/abmwQvkZh6yufaodYwnOV15EST0.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gcOiWUwzRie9MT3vrlndsMIY98V.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 21,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Animation",
     "originCountries": [
       "US"
     ],
@@ -3705,6 +3621,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "18014",
+    "tmdbId": 18014,
+    "imdbId": "tt1430587",
+    "type": "tv",
+    "title": "Tosh.0",
+    "overview": "A weekly topical series hosted by comedian Daniel Tosh that delves into all aspects of the Internet, from the ingenious to the absurd to the medically inadvisable.",
+    "year": "2009",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bkeBcpxQ6QprnBzVf2ClW8zdLRe.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/hwcp3YNuPIKqxqREmcaFrAJaQfO.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/33ZfxTf93fhbIkQAvrFnwkVjaHl.png",
+    "certificate": "15",
+    "runTimeMinutes": 21,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "7714",
     "tmdbId": 7714,
     "imdbId": "tt1131751",
@@ -3806,27 +3743,6 @@
     "secondaryGenre": "Action & Adventure",
     "originCountries": [
       "MX",
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2755",
-    "tmdbId": 2755,
-    "imdbId": "tt0790772",
-    "type": "tv",
-    "title": "Rules of Engagement",
-    "overview": "Rules of Engagement is a comedy about the different phases of male/female relationships, as seen through the eyes of a newly engaged couple, Adam and Jennifer, a long-time married pair, Jeff and Audrey, and a single guy on the prowl, Russell. As they find out, the often confusing stages of a relationship can seem like being on a roller coaster. People can describe the ride to you, but to really know what it's like you have to experience it for yourself.",
-    "year": "2007",
-    "rating": 7.4,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/tRma9RQCgwLXqkDrCPyrQwsazuJ.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xYnYBGtDsuduzIznvVKeLnpEtXt.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/xMevyAO56YALejqJFQTuwz2EQ1L.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 21,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "",
-    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"
@@ -3979,6 +3895,27 @@
     "originalLanguage": "en"
   },
   {
+    "id": "246",
+    "tmdbId": 246,
+    "imdbId": "tt0417299",
+    "type": "tv",
+    "title": "Avatar: The Last Airbender",
+    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+    "year": "2005",
+    "rating": 9.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/l0zXgxqmIgaHNp1xFAJ6XzCcdD3.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 24,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "1778",
     "tmdbId": 1778,
     "imdbId": "tt0415463",
@@ -4061,27 +3998,6 @@
     "secondaryGenre": "Animation",
     "originCountries": [
       "CA"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "2458",
-    "tmdbId": 2458,
-    "imdbId": "tt0395843",
-    "type": "tv",
-    "title": "CSI: NY",
-    "overview": "Follow the investigations of a team of NYPD forensic scientists and police officers identified as \"Crime Scene Investigators\".",
-    "year": "2004",
-    "rating": 7,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/qn4xPcrZnYUKk9gSQd1yuNn6xqk.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/2V8U8pFIq772Ji3r8qgp6xbVP9n.png",
-    "certificate": "TV-14",
-    "runTimeMinutes": 43,
-    "primaryGenre": "Crime",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
     ],
     "originalLanguage": "en"
   },
@@ -4187,6 +4103,90 @@
     "secondaryGenre": "Kids",
     "originCountries": [
       "KR",
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "130",
+    "tmdbId": 130,
+    "imdbId": "tt0387714",
+    "type": "tv",
+    "title": "All Grown Up!",
+    "overview": "The former \"Rugrats\" tots now face preteen issues and dilemmas.",
+    "year": "2003",
+    "rating": 5.6,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/e950CuuRk3MdRytXJ9cE905QrLS.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GMQBGCiDUOKAsJeldusezidedt.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rPX1sq5UwgIhyUTQqWYmm3BwAlZ.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 23,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Comedy",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2284",
+    "tmdbId": 2284,
+    "imdbId": "tt0318913",
+    "type": "tv",
+    "title": "Teenage Mutant Ninja Turtles",
+    "overview": "When four pet turtles were bathed in alien ooze, they began to mutate and became the Teenage Mutant Ninja Turtles. Raised in New York City sewers by their foster father and wise sensei, Master Splinter, Leonardo, Michelangelo, Donatello, and Raphael wage war against crime. Led by Master Splinter, the four turtles learn the ancient martial art of Ninjitsu, mastering skills of stealth, weapons, and fighting. They stop evildoers in all forms, whether barbaric gangs, lowlife crooks, deranged cyborgs, or even the crime syndicate The Foot, led by their archrival, The Shredder.",
+    "year": "2003",
+    "rating": 7.9,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/6xqMp5UfKUlYPSjwJ6jzRFxG5qR.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/4BtFgLXJzwWsc3eB3LvodpPmJPw.png",
+    "certificate": "TV-Y7",
+    "runTimeMinutes": 21,
+    "primaryGenre": "Action & Adventure",
+    "secondaryGenre": "Animation",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1620",
+    "tmdbId": 1620,
+    "imdbId": "tt0313043",
+    "type": "tv",
+    "title": "CSI: Miami",
+    "overview": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second.",
+    "year": "2002",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhG1XJ1fubbZkLnoBAxNrzzGXOg.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/gnThzFN5qgTW3vKLl5mVlqRBQ5T.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 44,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Mystery",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "619",
+    "tmdbId": 619,
+    "imdbId": "tt0320024",
+    "type": "tv",
+    "title": "Half & Half",
+    "overview": "Half & Half is an American sitcom that aired on UPN from September 23, 2002, to May 15, 2006. The show focuses on the lives of two paternal half-sisters in their twenties who were estranged throughout their childhood, and are finally developing a close relationship. The series is set in San Francisco.\n\nIt was the second-most-watched show on UPN's Monday night line-up and fourth overall on the network. The show was on The CW's first draft line-up in March 2006, but due to several circumstances—including The CW's contractual obligation to pick up Reba, the uncancelling of All of Us, and the pick-up of the Girlfriends spin-off The Game—Half & Half was left off the final Fall 2006 schedule and ended production. The series has aired in reruns on Global TV in Canada, Trouble in the UK and in local syndication in the United States. It also airs in the United States on TV One.",
+    "year": "2002",
+    "rating": 7.2,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8TVku3ieyStr4mJihUZal2gay9I.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/2PtQyFLTdpzr7MkxKCTBN5dmPpA.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/nZIyDG56SZFAzdt6HT1LWzl6roS.png",
+    "certificate": "PG",
+    "runTimeMinutes": 30,
+    "primaryGenre": "Comedy",
+    "secondaryGenre": "",
+    "originCountries": [
       "US"
     ],
     "originalLanguage": "en"

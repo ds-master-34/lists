@@ -378,6 +378,48 @@
     "originalLanguage": "en"
   },
   {
+    "id": "315610",
+    "tmdbId": 315610,
+    "imdbId": "tt41050785",
+    "type": "tv",
+    "title": "Proud",
+    "overview": "When his carefree life is upended by an unexpected family tragedy, Filip is forced to grow up or risk losing all that he has left.",
+    "year": "2026",
+    "rating": 7.4,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yCK9rvVWb2fjiLPTx36bVL1K3t4.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/xVdm4eAmypUH7gwGYqPARLKSaSb.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/z3MvPoFmZFRecujPA5GzStvtvsI.png",
+    "certificate": "16",
+    "runTimeMinutes": 38,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "",
+    "originCountries": [
+      "PL"
+    ],
+    "originalLanguage": "pl"
+  },
+  {
+    "id": "322974",
+    "tmdbId": 322974,
+    "imdbId": "tt42835175",
+    "type": "tv",
+    "title": "Bring Me the Beauties: A Model Cult",
+    "overview": "Learn how Hoyt Richards was drawn into the spiritual group Eternal Values by its enigmatic leader Frederick von Mierers.",
+    "year": "2026",
+    "rating": 6.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/afRnu3R75wLHyYdwlieK86BiV5d.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/wtiipa5mucHotfxO0cr1b7roqt4.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/unXKx5wqryIEEgdESNkkh9pGpa7.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 60,
+    "primaryGenre": "Documentary",
+    "secondaryGenre": "",
+    "originCountries": [
+      "US"
+    ],
+    "originalLanguage": "en"
+  },
+  {
     "id": "256695",
     "tmdbId": 256695,
     "imdbId": "tt32604054",
@@ -995,7 +1037,7 @@
     "title": "Rage (Furia)",
     "overview": "Five women face extreme situations that will unleash their rage.",
     "year": "2025",
-    "rating": 6.8,
+    "rating": 6.9,
     "posterUrl": "https://image.tmdb.org/t/p/w500/cLkEe6b7iiqDMEJ0EC8k7MfENEr.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/ry8SRujfnDF21lpCx1Ap3Lrupuy.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/akXo7LLU6Dnp7r0dSZVlYexxqRV.png",
@@ -2514,7 +2556,7 @@
     "title": "Jessica's Big Little World",
     "overview": "Jessica navigates her way through a world where everything seems much bigger than she is; inspired by the grown-ups around her, she persists in conquering monumental children's tasks.",
     "year": "2023",
-    "rating": 6.3,
+    "rating": 6.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/zrpQmt7Qtas0PkSfJOVzMMtzD96.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/rr4VeT9lAb7g47VsCXgMhx6Uv7m.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/syw6Cx6EwVMf89KweRzMn7bVpQ4.png",
@@ -4164,47 +4206,5 @@
       "RU"
     ],
     "originalLanguage": "ru"
-  },
-  {
-    "id": "106308",
-    "tmdbId": 106308,
-    "imdbId": "tt12759100",
-    "type": "tv",
-    "title": "Somebody Somewhere",
-    "overview": "Sam is a true Kansan on the surface but beneath it all struggles to fit the hometown mold. As she grapples with loss and acceptance, singing is Sam’s saving grace and leads her on a journey to discover herself and a community of outsiders that don’t fit in but don’t give up, showing that finding your people, and finding your voice, is possible. Anywhere. Somewhere.",
-    "year": "2022",
-    "rating": 8.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/1GkoExnlnyTcyGWIoHA4YG8mysc.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/thu4Jh90HdLmI0QXrGlMwyC3bUP.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/jO3SC8MvqBqPAqAcbyCT9rEXHMw.png",
-    "certificate": "NR",
-    "runTimeMinutes": 32,
-    "primaryGenre": "Comedy",
-    "secondaryGenre": "Drama",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
-  },
-  {
-    "id": "110492",
-    "tmdbId": 110492,
-    "imdbId": "tt13146488",
-    "type": "tv",
-    "title": "Peacemaker",
-    "overview": "The continuing story of Peacemaker, a vainglorious superhero/supervillain who believes in peace at any cost — no matter how many people he has to kill. After a miraculous recovery from his duel with Bloodsport, Peacemaker soon discovers that his freedom comes at a price.",
-    "year": "2022",
-    "rating": 8.2,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/9RtqlEs90CrsEWjBfsrLGDb5tGN.png",
-    "certificate": "TV-MA",
-    "runTimeMinutes": 58,
-    "primaryGenre": "Action & Adventure",
-    "secondaryGenre": "Sci-Fi & Fantasy",
-    "originCountries": [
-      "US"
-    ],
-    "originalLanguage": "en"
   }
 ]

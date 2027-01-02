@@ -1038,7 +1038,7 @@
     "title": "The Day",
     "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
     "year": "2026",
-    "rating": 10,
+    "rating": 5.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/qfQzzDKkwEqQMjkynmdZRwRSPye.png",
@@ -3375,7 +3375,7 @@
     "title": "SpongeBob SquarePants",
     "overview": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks.",
     "year": "1999",
-    "rating": 8.3,
+    "rating": 8.2,
     "posterUrl": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/imM7dqtVl070IIKyOqzOHmHFXqq.png",
@@ -4237,7 +4237,7 @@
     "title": "Devils' Crest",
     "overview": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
     "year": "2026",
-    "rating": 4.9,
+    "rating": 4.8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/27onkBjyvWdzAXjfaiUaYMYzQqN.png",
@@ -4363,7 +4363,7 @@
     "title": "The Fledgling Demon Lord's Starter Shop",
     "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
     "year": "2027",
-    "rating": 0,
+    "rating": 8,
     "posterUrl": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
     "backdropUrl": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/w500/nsmzoypLuH2fRKbmlIoOi2QQZXz.png",
@@ -4543,6 +4543,27 @@
       "US"
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "306120",
+    "tmdbId": 306120,
+    "imdbId": "tt48276204",
+    "type": "tv",
+    "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+    "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
+    "year": "2027",
+    "rating": 8.5,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vXrrw5FP3tP1Sa3PVQm9e3Pe1wr.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/fd8ZxWbKyFhWItj5mLEkAvmIr4l.png",
+    "certificate": "TV-14",
+    "runTimeMinutes": 0,
+    "primaryGenre": "Animation",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "JP"
+    ],
+    "originalLanguage": "ja"
   },
   {
     "id": "46648",
