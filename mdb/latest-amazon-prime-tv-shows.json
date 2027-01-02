@@ -1,5 +1,26 @@
 [
   {
+    "id": "258862",
+    "tmdbId": 258862,
+    "imdbId": "tt41939482",
+    "type": "tv",
+    "title": "Sacred Jewel",
+    "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+    "year": "2026",
+    "rating": 7.3,
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+    "backdropUrl": "https://image.tmdb.org/t/p/w1280/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
+    "logoUrl": "https://image.tmdb.org/t/p/w500/rheGLI0ZZpMs7kV0ZVe9ZjDiOWb.png",
+    "certificate": "TV-MA",
+    "runTimeMinutes": 74,
+    "primaryGenre": "Drama",
+    "secondaryGenre": "Action & Adventure",
+    "originCountries": [
+      "KR"
+    ],
+    "originalLanguage": "ko"
+  },
+  {
     "id": "171802",
     "tmdbId": 171802,
     "imdbId": "tt18224594",
@@ -4194,26 +4215,5 @@
       "PH"
     ],
     "originalLanguage": "tl"
-  },
-  {
-    "id": "209751",
-    "tmdbId": 209751,
-    "imdbId": "tt23860034",
-    "type": "tv",
-    "title": "Payback: Money and Power",
-    "overview": "Eun Yong, a money business titan and an affluent financial capitalist, has been living a life of a recluse in the pastures of Mongolia. Eun returns to Korea when his nephew Tae-chun and his late benefactor's daughter Joon-gyeong enlists his help. He prepares for war against corrupt powers to protect his beloved family and to avenge the death of a dear old friend.",
-    "year": "2023",
-    "rating": 7.3,
-    "posterUrl": "https://image.tmdb.org/t/p/w500/gYMPoSUPI0MQPMKUFPVa32aXxPb.jpg",
-    "backdropUrl": "https://image.tmdb.org/t/p/w1280/o7RHjxKydqkkzLrFpZtrnBBQUr0.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/w500/h1geSh2buHe6ED1pU7sQxMQdUab.png",
-    "certificate": "15",
-    "runTimeMinutes": 63,
-    "primaryGenre": "Drama",
-    "secondaryGenre": "Mystery",
-    "originCountries": [
-      "KR"
-    ],
-    "originalLanguage": "ko"
   }
 ]
